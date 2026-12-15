@@ -1,0 +1,76 @@
+[
+  {
+    "root": "celery@5.7.0",
+    "dependencies": 15,
+    "edges": 21,
+    "syft_package_difference": [],
+    "syft_edge_difference": [],
+    "only_in_reference": [],
+    "only_in_lock": []
+  },
+  {
+    "root": "django@6.1.4",
+    "dependencies": 3,
+    "edges": 3,
+    "syft_package_difference": [],
+    "syft_edge_difference": [],
+    "only_in_reference": [],
+    "only_in_lock": []
+  },
+  {
+    "root": "fastapi@0.168.0",
+    "dependencies": 10,
+    "edges": 17,
+    "syft_package_difference": [],
+    "syft_edge_difference": [],
+    "only_in_reference": [
+      "starlette@1.10.0 -> typing-extensions@4.16.0"
+    ],
+    "only_in_lock": []
+  },
+  {
+    "root": "flask@3.1.3",
+    "dependencies": 6,
+    "edges": 8,
+    "syft_package_difference": [],
+    "syft_edge_difference": [],
+    "only_in_reference": [],
+    "only_in_lock": []
+  },
+  {
+    "root": "httpx@0.29.0",
+    "dependencies": 6,
+    "edges": 8,
+    "syft_package_difference": [],
+    "syft_edge_difference": [],
+    "only_in_reference": [],
+    "only_in_lock": []
+  },
+  {
+    "root": "pytest@9.2.0",
+    "dependencies": 5,
+    "edges": 5,
+    "syft_package_difference": [],
+    "syft_edge_difference": [],
+    "only_in_reference": [],
+    "only_in_lock": []
+  },
+  {
+    "root": "requests@2.34.2",
+    "dependencies": 4,
+    "edges": 4,
+    "syft_package_difference": [],
+    "syft_edge_difference": [],
+    "only_in_reference": [],
+    "only_in_lock": []
+  },
+  {
+    "root": "sqlalchemy@2.1.10",
+    "dependencies": 1,
+    "edges": 1,
+    "syft_package_difference": [],
+    "syft_edge_difference": [],
+    "only_in_reference": [],
+    "only_in_lock": []
+  }
+]

@@ -1,0 +1,3578 @@
+{
+  "aiohttp-linux.cdx.json": {
+    "DIRECT": [
+      "aiohttp@3.14.5 -> aiohappyeyeballs@2.7.1",
+      "aiohttp@3.14.5 -> aiosignal@1.4.0",
+      "aiohttp@3.14.5 -> attrs@26.1.0",
+      "aiohttp@3.14.5 -> frozenlist@1.8.0",
+      "aiohttp@3.14.5 -> multidict@7.2.1",
+      "aiohttp@3.14.5 -> propcache@0.5.4",
+      "aiohttp@3.14.5 -> yarl@1.25.1",
+      "aiosignal@1.4.0 -> frozenlist@1.8.0",
+      "yarl@1.25.1 -> idna@3.22",
+      "yarl@1.25.1 -> multidict@7.2.1",
+      "yarl@1.25.1 -> propcache@0.5.4"
+    ],
+    "INDIRECT": [
+      "aiohttp@3.14.5 -> frozenlist@1.8.0",
+      "aiohttp@3.14.5 -> idna@3.22",
+      "aiohttp@3.14.5 -> multidict@7.2.1",
+      "aiohttp@3.14.5 -> propcache@0.5.4"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "aiohappyeyeballs@2.7.1",
+      "aiohttp@3.14.5",
+      "aiosignal@1.4.0",
+      "attrs@26.1.0",
+      "frozenlist@1.8.0",
+      "idna@3.22",
+      "multidict@7.2.1",
+      "propcache@0.5.4",
+      "yarl@1.25.1"
+    ],
+    "root": "aiohttp@3.14.5",
+    "sha256": "db04ab202067929ac18d5e28de011f7626fed0672454219457b5eaf2233b8c61"
+  },
+  "aiohttp-macos.cdx.json": {
+    "DIRECT": [
+      "aiohttp@3.14.5 -> aiohappyeyeballs@2.7.1",
+      "aiohttp@3.14.5 -> aiosignal@1.4.0",
+      "aiohttp@3.14.5 -> attrs@26.1.0",
+      "aiohttp@3.14.5 -> frozenlist@1.8.0",
+      "aiohttp@3.14.5 -> multidict@7.2.1",
+      "aiohttp@3.14.5 -> propcache@0.5.4",
+      "aiohttp@3.14.5 -> yarl@1.25.1",
+      "aiosignal@1.4.0 -> frozenlist@1.8.0",
+      "yarl@1.25.1 -> idna@3.22",
+      "yarl@1.25.1 -> multidict@7.2.1",
+      "yarl@1.25.1 -> propcache@0.5.4"
+    ],
+    "INDIRECT": [
+      "aiohttp@3.14.5 -> frozenlist@1.8.0",
+      "aiohttp@3.14.5 -> idna@3.22",
+      "aiohttp@3.14.5 -> multidict@7.2.1",
+      "aiohttp@3.14.5 -> propcache@0.5.4"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "aiohappyeyeballs@2.7.1",
+      "aiohttp@3.14.5",
+      "aiosignal@1.4.0",
+      "attrs@26.1.0",
+      "frozenlist@1.8.0",
+      "idna@3.22",
+      "multidict@7.2.1",
+      "propcache@0.5.4",
+      "yarl@1.25.1"
+    ],
+    "root": "aiohttp@3.14.5",
+    "sha256": "dd6395596ee2ded2ce7428c2b9a0ecbd2d2c6d75f1f09b4f78075090654b2af5"
+  },
+  "aiohttp-windows.cdx.json": {
+    "DIRECT": [
+      "aiohttp@3.14.5 -> aiohappyeyeballs@2.7.1",
+      "aiohttp@3.14.5 -> aiosignal@1.4.0",
+      "aiohttp@3.14.5 -> attrs@26.1.0",
+      "aiohttp@3.14.5 -> frozenlist@1.8.0",
+      "aiohttp@3.14.5 -> multidict@7.2.1",
+      "aiohttp@3.14.5 -> propcache@0.5.4",
+      "aiohttp@3.14.5 -> yarl@1.25.1",
+      "aiosignal@1.4.0 -> frozenlist@1.8.0",
+      "yarl@1.25.1 -> idna@3.22",
+      "yarl@1.25.1 -> multidict@7.2.1",
+      "yarl@1.25.1 -> propcache@0.5.4"
+    ],
+    "INDIRECT": [
+      "aiohttp@3.14.5 -> frozenlist@1.8.0",
+      "aiohttp@3.14.5 -> idna@3.22",
+      "aiohttp@3.14.5 -> multidict@7.2.1",
+      "aiohttp@3.14.5 -> propcache@0.5.4"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "aiohappyeyeballs@2.7.1",
+      "aiohttp@3.14.5",
+      "aiosignal@1.4.0",
+      "attrs@26.1.0",
+      "frozenlist@1.8.0",
+      "idna@3.22",
+      "multidict@7.2.1",
+      "propcache@0.5.4",
+      "yarl@1.25.1"
+    ],
+    "root": "aiohttp@3.14.5",
+    "sha256": "a802ee3cfbf12effbf6692d924de39f7c93cae0b165332703c59f00458e6b53d"
+  },
+  "beautifulsoup4-linux.cdx.json": {
+    "DIRECT": [
+      "beautifulsoup4@4.15.0 -> soupsieve@4.1.5",
+      "beautifulsoup4@4.15.0 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "beautifulsoup4@4.15.0",
+      "soupsieve@4.1.5",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "beautifulsoup4@4.15.0",
+    "sha256": "461435cb18a052f07ef5b9ed7f92425b95d4e30ab0da83fc3c6c5e93c905337a"
+  },
+  "beautifulsoup4-macos.cdx.json": {
+    "DIRECT": [
+      "beautifulsoup4@4.15.0 -> soupsieve@4.1.5",
+      "beautifulsoup4@4.15.0 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "beautifulsoup4@4.15.0",
+      "soupsieve@4.1.5",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "beautifulsoup4@4.15.0",
+    "sha256": "83beb2e1e33d2419a8c2767a579b62cfce8e59ce92630c917c0edb4281699bbb"
+  },
+  "beautifulsoup4-windows.cdx.json": {
+    "DIRECT": [
+      "beautifulsoup4@4.15.0 -> soupsieve@4.1.5",
+      "beautifulsoup4@4.15.0 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "beautifulsoup4@4.15.0",
+      "soupsieve@4.1.5",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "beautifulsoup4@4.15.0",
+    "sha256": "6622402c1c23b5172f4f1b3c746ae8599b31f16d188b71a214e56497c83b54e8"
+  },
+  "black-linux.cdx.json": {
+    "DIRECT": [
+      "black@26.12.0 -> click@8.5.1",
+      "black@26.12.0 -> mypy-extensions@1.2.0",
+      "black@26.12.0 -> packaging@26.4",
+      "black@26.12.0 -> pathspec@1.1.1",
+      "black@26.12.0 -> platformdirs@4.14.10",
+      "black@26.12.0 -> pytokens@0.4.1"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "black@26.12.0",
+      "click@8.5.1",
+      "mypy-extensions@1.2.0",
+      "packaging@26.4",
+      "pathspec@1.1.1",
+      "platformdirs@4.14.10",
+      "pytokens@0.4.1"
+    ],
+    "root": "black@26.12.0",
+    "sha256": "2456c4d151e398e03734eff31a6de00e9de841f8711ae7e8a115f1ef6708c9c6"
+  },
+  "black-macos.cdx.json": {
+    "DIRECT": [
+      "black@26.12.0 -> click@8.5.1",
+      "black@26.12.0 -> mypy-extensions@1.2.0",
+      "black@26.12.0 -> packaging@26.4",
+      "black@26.12.0 -> pathspec@1.1.1",
+      "black@26.12.0 -> platformdirs@4.14.10",
+      "black@26.12.0 -> pytokens@0.4.1"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "black@26.12.0",
+      "click@8.5.1",
+      "mypy-extensions@1.2.0",
+      "packaging@26.4",
+      "pathspec@1.1.1",
+      "platformdirs@4.14.10",
+      "pytokens@0.4.1"
+    ],
+    "root": "black@26.12.0",
+    "sha256": "113dfd15202ed54b6c0be7415aeab47024bc4ff60c3dac5a05e5b38772bfc67a"
+  },
+  "black-windows.cdx.json": {
+    "DIRECT": [
+      "black@26.12.0 -> click@8.5.1",
+      "black@26.12.0 -> mypy-extensions@1.2.0",
+      "black@26.12.0 -> packaging@26.4",
+      "black@26.12.0 -> pathspec@1.1.1",
+      "black@26.12.0 -> platformdirs@4.14.10",
+      "black@26.12.0 -> pytokens@0.4.1"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "black@26.12.0",
+      "click@8.5.1",
+      "mypy-extensions@1.2.0",
+      "packaging@26.4",
+      "pathspec@1.1.1",
+      "platformdirs@4.14.10",
+      "pytokens@0.4.1"
+    ],
+    "root": "black@26.12.0",
+    "sha256": "b36d246baaa21bd3cfa242d4bf58bdd1b280ccad2e5301d0ae8d39fb972966dd"
+  },
+  "boto3-linux.cdx.json": {
+    "DIRECT": [
+      "boto3@1.44.23 -> botocore@1.44.23",
+      "boto3@1.44.23 -> jmespath@1.1.0",
+      "boto3@1.44.23 -> s3transfer@0.19.3",
+      "botocore@1.44.23 -> jmespath@1.1.0",
+      "botocore@1.44.23 -> python-dateutil@2.9.0.post0",
+      "botocore@1.44.23 -> urllib3@2.8.0",
+      "python-dateutil@2.9.0.post0 -> six@1.17.0",
+      "s3transfer@0.19.3 -> botocore@1.44.23"
+    ],
+    "INDIRECT": [
+      "boto3@1.44.23 -> botocore@1.44.23",
+      "boto3@1.44.23 -> jmespath@1.1.0",
+      "boto3@1.44.23 -> python-dateutil@2.9.0.post0",
+      "boto3@1.44.23 -> six@1.17.0",
+      "boto3@1.44.23 -> urllib3@2.8.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "boto3@1.44.23",
+      "botocore@1.44.23",
+      "jmespath@1.1.0",
+      "python-dateutil@2.9.0.post0",
+      "s3transfer@0.19.3",
+      "six@1.17.0",
+      "urllib3@2.8.0"
+    ],
+    "root": "boto3@1.44.23",
+    "sha256": "8ed9170cc94142dd7911a5766f083845878064eb012e5836d9dfb8c9c645b178"
+  },
+  "boto3-macos.cdx.json": {
+    "DIRECT": [
+      "boto3@1.44.23 -> botocore@1.44.23",
+      "boto3@1.44.23 -> jmespath@1.1.0",
+      "boto3@1.44.23 -> s3transfer@0.19.3",
+      "botocore@1.44.23 -> jmespath@1.1.0",
+      "botocore@1.44.23 -> python-dateutil@2.9.0.post0",
+      "botocore@1.44.23 -> urllib3@2.8.0",
+      "python-dateutil@2.9.0.post0 -> six@1.17.0",
+      "s3transfer@0.19.3 -> botocore@1.44.23"
+    ],
+    "INDIRECT": [
+      "boto3@1.44.23 -> botocore@1.44.23",
+      "boto3@1.44.23 -> jmespath@1.1.0",
+      "boto3@1.44.23 -> python-dateutil@2.9.0.post0",
+      "boto3@1.44.23 -> six@1.17.0",
+      "boto3@1.44.23 -> urllib3@2.8.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "boto3@1.44.23",
+      "botocore@1.44.23",
+      "jmespath@1.1.0",
+      "python-dateutil@2.9.0.post0",
+      "s3transfer@0.19.3",
+      "six@1.17.0",
+      "urllib3@2.8.0"
+    ],
+    "root": "boto3@1.44.23",
+    "sha256": "e85d88ce6715be5f67d8c2d2e951c6cbff134e4796bb1405d764c5c3a583c4b8"
+  },
+  "boto3-windows.cdx.json": {
+    "DIRECT": [
+      "boto3@1.44.23 -> botocore@1.44.23",
+      "boto3@1.44.23 -> jmespath@1.1.0",
+      "boto3@1.44.23 -> s3transfer@0.19.3",
+      "botocore@1.44.23 -> jmespath@1.1.0",
+      "botocore@1.44.23 -> python-dateutil@2.9.0.post0",
+      "botocore@1.44.23 -> urllib3@2.8.0",
+      "python-dateutil@2.9.0.post0 -> six@1.17.0",
+      "s3transfer@0.19.3 -> botocore@1.44.23"
+    ],
+    "INDIRECT": [
+      "boto3@1.44.23 -> botocore@1.44.23",
+      "boto3@1.44.23 -> jmespath@1.1.0",
+      "boto3@1.44.23 -> python-dateutil@2.9.0.post0",
+      "boto3@1.44.23 -> six@1.17.0",
+      "boto3@1.44.23 -> urllib3@2.8.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "boto3@1.44.23",
+      "botocore@1.44.23",
+      "jmespath@1.1.0",
+      "python-dateutil@2.9.0.post0",
+      "s3transfer@0.19.3",
+      "six@1.17.0",
+      "urllib3@2.8.0"
+    ],
+    "root": "boto3@1.44.23",
+    "sha256": "7ab5532d5cce827ee6f62cec0c299fbaa63f7f02580c52d6cf37d5a9faa03318"
+  },
+  "build-linux.cdx.json": {
+    "DIRECT": [
+      "build@1.6.1 -> packaging@26.4",
+      "build@1.6.1 -> pyproject-hooks@1.3.3"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "build@1.6.1",
+      "packaging@26.4",
+      "pyproject-hooks@1.3.3"
+    ],
+    "root": "build@1.6.1",
+    "sha256": "fb8072c8cf5a4cb00696c83afbd5d3f3ee5f95a4f77f00425cd27ec0e02cd467"
+  },
+  "build-macos.cdx.json": {
+    "DIRECT": [
+      "build@1.6.1 -> packaging@26.4",
+      "build@1.6.1 -> pyproject-hooks@1.3.3"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "build@1.6.1",
+      "packaging@26.4",
+      "pyproject-hooks@1.3.3"
+    ],
+    "root": "build@1.6.1",
+    "sha256": "41cc6ab2159dc3ca28bf6c2e6f69d17230a7b9707c418ab3cb8e2cd46f9c376a"
+  },
+  "build-windows.cdx.json": {
+    "DIRECT": [
+      "build@1.6.1 -> colorama@0.4.6",
+      "build@1.6.1 -> packaging@26.4",
+      "build@1.6.1 -> pyproject-hooks@1.3.3"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "build@1.6.1",
+      "colorama@0.4.6",
+      "packaging@26.4",
+      "pyproject-hooks@1.3.3"
+    ],
+    "root": "build@1.6.1",
+    "sha256": "5e663d1f1291c77316afe823931ef4c7325f18fce254225f19e4b34b8eaefa52"
+  },
+  "celery-linux.cdx.json": {
+    "DIRECT": [
+      "amqp@5.4.2 -> vine@5.1.0",
+      "celery@5.7.0 -> billiard@4.3.2",
+      "celery@5.7.0 -> click-didyoumean@0.3.1",
+      "celery@5.7.0 -> click-plugins@1.1.1.2",
+      "celery@5.7.0 -> click-repl@0.4.1",
+      "celery@5.7.0 -> click@8.5.1",
+      "celery@5.7.0 -> kombu@5.7.0",
+      "celery@5.7.0 -> python-dateutil@2.9.0.post0",
+      "celery@5.7.0 -> tzlocal@5.4.5",
+      "celery@5.7.0 -> vine@5.1.0",
+      "click-didyoumean@0.3.1 -> click@8.5.1",
+      "click-plugins@1.1.1.2 -> click@8.5.1",
+      "click-repl@0.4.1 -> click@8.5.1",
+      "click-repl@0.4.1 -> prompt-toolkit@3.0.53",
+      "click-repl@0.4.1 -> typing-extensions@4.16.0",
+      "kombu@5.7.0 -> amqp@5.4.2",
+      "kombu@5.7.0 -> vine@5.1.0",
+      "prompt-toolkit@3.0.53 -> wcwidth@0.9.6",
+      "python-dateutil@2.9.0.post0 -> six@1.17.0"
+    ],
+    "INDIRECT": [
+      "celery@5.7.0 -> amqp@5.4.2",
+      "celery@5.7.0 -> click@8.5.1",
+      "celery@5.7.0 -> prompt-toolkit@3.0.53",
+      "celery@5.7.0 -> six@1.17.0",
+      "celery@5.7.0 -> typing-extensions@4.16.0",
+      "celery@5.7.0 -> vine@5.1.0",
+      "celery@5.7.0 -> wcwidth@0.9.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "amqp@5.4.2",
+      "billiard@4.3.2",
+      "celery@5.7.0",
+      "click-didyoumean@0.3.1",
+      "click-plugins@1.1.1.2",
+      "click-repl@0.4.1",
+      "click@8.5.1",
+      "kombu@5.7.0",
+      "prompt-toolkit@3.0.53",
+      "python-dateutil@2.9.0.post0",
+      "six@1.17.0",
+      "typing-extensions@4.16.0",
+      "tzlocal@5.4.5",
+      "vine@5.1.0",
+      "wcwidth@0.9.6"
+    ],
+    "root": "celery@5.7.0",
+    "sha256": "6aba1391874817c90badbdb73f3aa86131c692fe51ba5b1904d8000ad709eb30"
+  },
+  "celery-macos.cdx.json": {
+    "DIRECT": [
+      "amqp@5.4.2 -> vine@5.1.0",
+      "celery@5.7.0 -> billiard@4.3.2",
+      "celery@5.7.0 -> click-didyoumean@0.3.1",
+      "celery@5.7.0 -> click-plugins@1.1.1.2",
+      "celery@5.7.0 -> click-repl@0.4.1",
+      "celery@5.7.0 -> click@8.5.1",
+      "celery@5.7.0 -> kombu@5.7.0",
+      "celery@5.7.0 -> python-dateutil@2.9.0.post0",
+      "celery@5.7.0 -> tzlocal@5.4.5",
+      "celery@5.7.0 -> vine@5.1.0",
+      "click-didyoumean@0.3.1 -> click@8.5.1",
+      "click-plugins@1.1.1.2 -> click@8.5.1",
+      "click-repl@0.4.1 -> click@8.5.1",
+      "click-repl@0.4.1 -> prompt-toolkit@3.0.53",
+      "click-repl@0.4.1 -> typing-extensions@4.16.0",
+      "kombu@5.7.0 -> amqp@5.4.2",
+      "kombu@5.7.0 -> vine@5.1.0",
+      "prompt-toolkit@3.0.53 -> wcwidth@0.9.6",
+      "python-dateutil@2.9.0.post0 -> six@1.17.0"
+    ],
+    "INDIRECT": [
+      "celery@5.7.0 -> amqp@5.4.2",
+      "celery@5.7.0 -> click@8.5.1",
+      "celery@5.7.0 -> prompt-toolkit@3.0.53",
+      "celery@5.7.0 -> six@1.17.0",
+      "celery@5.7.0 -> typing-extensions@4.16.0",
+      "celery@5.7.0 -> vine@5.1.0",
+      "celery@5.7.0 -> wcwidth@0.9.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "amqp@5.4.2",
+      "billiard@4.3.2",
+      "celery@5.7.0",
+      "click-didyoumean@0.3.1",
+      "click-plugins@1.1.1.2",
+      "click-repl@0.4.1",
+      "click@8.5.1",
+      "kombu@5.7.0",
+      "prompt-toolkit@3.0.53",
+      "python-dateutil@2.9.0.post0",
+      "six@1.17.0",
+      "typing-extensions@4.16.0",
+      "tzlocal@5.4.5",
+      "vine@5.1.0",
+      "wcwidth@0.9.6"
+    ],
+    "root": "celery@5.7.0",
+    "sha256": "a19722b3f0aa4cf8fc9fe7d50b58d4cbc894b1072d9ca906e6340bf263cc874b"
+  },
+  "celery-windows.cdx.json": {
+    "DIRECT": [
+      "amqp@5.4.2 -> vine@5.1.0",
+      "celery@5.7.0 -> billiard@4.3.2",
+      "celery@5.7.0 -> click-didyoumean@0.3.1",
+      "celery@5.7.0 -> click-plugins@1.1.1.2",
+      "celery@5.7.0 -> click-repl@0.4.1",
+      "celery@5.7.0 -> click@8.5.1",
+      "celery@5.7.0 -> kombu@5.7.0",
+      "celery@5.7.0 -> python-dateutil@2.9.0.post0",
+      "celery@5.7.0 -> tzlocal@5.4.5",
+      "celery@5.7.0 -> vine@5.1.0",
+      "click-didyoumean@0.3.1 -> click@8.5.1",
+      "click-plugins@1.1.1.2 -> click@8.5.1",
+      "click-repl@0.4.1 -> click@8.5.1",
+      "click-repl@0.4.1 -> prompt-toolkit@3.0.53",
+      "click-repl@0.4.1 -> typing-extensions@4.16.0",
+      "kombu@5.7.0 -> amqp@5.4.2",
+      "kombu@5.7.0 -> tzdata@2026.6",
+      "kombu@5.7.0 -> vine@5.1.0",
+      "prompt-toolkit@3.0.53 -> wcwidth@0.9.6",
+      "python-dateutil@2.9.0.post0 -> six@1.17.0",
+      "tzlocal@5.4.5 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [
+      "celery@5.7.0 -> amqp@5.4.2",
+      "celery@5.7.0 -> click@8.5.1",
+      "celery@5.7.0 -> prompt-toolkit@3.0.53",
+      "celery@5.7.0 -> six@1.17.0",
+      "celery@5.7.0 -> typing-extensions@4.16.0",
+      "celery@5.7.0 -> tzdata@2026.6",
+      "celery@5.7.0 -> vine@5.1.0",
+      "celery@5.7.0 -> wcwidth@0.9.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "amqp@5.4.2",
+      "billiard@4.3.2",
+      "celery@5.7.0",
+      "click-didyoumean@0.3.1",
+      "click-plugins@1.1.1.2",
+      "click-repl@0.4.1",
+      "click@8.5.1",
+      "kombu@5.7.0",
+      "prompt-toolkit@3.0.53",
+      "python-dateutil@2.9.0.post0",
+      "six@1.17.0",
+      "typing-extensions@4.16.0",
+      "tzdata@2026.6",
+      "tzlocal@5.4.5",
+      "vine@5.1.0",
+      "wcwidth@0.9.6"
+    ],
+    "root": "celery@5.7.0",
+    "sha256": "b1bef6ca7d18b1b70956acc8e9caa6fc8a165ba2659a83c9dc4a496b0d598558"
+  },
+  "certifi-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "certifi@2026.11.20"
+    ],
+    "root": "certifi@2026.11.20",
+    "sha256": "f930f74a353bdcc4ec96066c1b9e462032b5fde056db4ccbc8eee2c153dccbeb"
+  },
+  "certifi-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "certifi@2026.11.20"
+    ],
+    "root": "certifi@2026.11.20",
+    "sha256": "10cdd1e545483b1fac28f83afadf9dd35fc2e0bad9dc610260d2fa640bfc8878"
+  },
+  "certifi-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "certifi@2026.11.20"
+    ],
+    "root": "certifi@2026.11.20",
+    "sha256": "986bd1193944b2980e03e1fa20aa2b581de1a847f034c771ce3e774000dcb594"
+  },
+  "click-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "click@8.5.1"
+    ],
+    "root": "click@8.5.1",
+    "sha256": "a75ccb825904187d71044edbf01af9b5db3767f68f76054e78722b6e353c3262"
+  },
+  "click-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "click@8.5.1"
+    ],
+    "root": "click@8.5.1",
+    "sha256": "a9b75c0557fb34c7a553d66e15269912ff49e9a2593b26367df80c104c56e178"
+  },
+  "click-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "click@8.5.1"
+    ],
+    "root": "click@8.5.1",
+    "sha256": "52ce1f3a5516eadf122a6e1f7170e0412cfa00a966fc536ab761600d74d5f522"
+  },
+  "colorama-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "colorama@0.4.6"
+    ],
+    "root": "colorama@0.4.6",
+    "sha256": "7c76bb9cd455d939a949cc1642b3b966cb83548f5db4aff7ecf2209d29efc986"
+  },
+  "colorama-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "colorama@0.4.6"
+    ],
+    "root": "colorama@0.4.6",
+    "sha256": "ec59b597cad81456a192f3f5ea27773619aaabb5d2299193edd61f6718a690c3"
+  },
+  "colorama-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "colorama@0.4.6"
+    ],
+    "root": "colorama@0.4.6",
+    "sha256": "07a47a958941af8a67cac0667c188e7eb68350634362207a37dc0ca9e2661b9f"
+  },
+  "coverage-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "coverage@7.18.0"
+    ],
+    "root": "coverage@7.18.0",
+    "sha256": "c80bc08d9603dffecc052665465f71a61cf60826d7e5dbd45c31afcb01b994e0"
+  },
+  "coverage-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "coverage@7.18.0"
+    ],
+    "root": "coverage@7.18.0",
+    "sha256": "8d3670ef4052041c9886069859327dac6332f57b825838318491610780470708"
+  },
+  "coverage-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "coverage@7.18.0"
+    ],
+    "root": "coverage@7.18.0",
+    "sha256": "993d59cc09a4f26da73eca7842005e4e67e3106a0e0e226d7300910a37e5baa9"
+  },
+  "cryptography-linux.cdx.json": {
+    "DIRECT": [
+      "cffi@2.1.1 -> pycparser@3.12",
+      "cryptography@51.0.1 -> cffi@2.1.1"
+    ],
+    "INDIRECT": [
+      "cryptography@51.0.1 -> pycparser@3.12"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cffi@2.1.1",
+      "cryptography@51.0.1",
+      "pycparser@3.12"
+    ],
+    "root": "cryptography@51.0.1",
+    "sha256": "e1a29ae02712ba6d09f7e5fb8d397ca2527d5f8df121e48540614dfca5a95ba8"
+  },
+  "cryptography-macos.cdx.json": {
+    "DIRECT": [
+      "cffi@2.1.1 -> pycparser@3.12",
+      "cryptography@51.0.1 -> cffi@2.1.1"
+    ],
+    "INDIRECT": [
+      "cryptography@51.0.1 -> pycparser@3.12"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cffi@2.1.1",
+      "cryptography@51.0.1",
+      "pycparser@3.12"
+    ],
+    "root": "cryptography@51.0.1",
+    "sha256": "d46da1e3b2fcb2320291cf4d1496705e3e791196de29b23ca94d08e6b6b0ce46"
+  },
+  "cryptography-windows.cdx.json": {
+    "DIRECT": [
+      "cffi@2.1.1 -> pycparser@3.12",
+      "cryptography@51.0.1 -> cffi@2.1.1"
+    ],
+    "INDIRECT": [
+      "cryptography@51.0.1 -> pycparser@3.12"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cffi@2.1.1",
+      "cryptography@51.0.1",
+      "pycparser@3.12"
+    ],
+    "root": "cryptography@51.0.1",
+    "sha256": "7a31a012524a2250eda09fc358b1a5d2f157c095c068af07611bc484d101e21c"
+  },
+  "django-linux.cdx.json": {
+    "DIRECT": [
+      "django@6.1.4 -> asgiref@3.13.0",
+      "django@6.1.4 -> sqlparse@0.6.1"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "asgiref@3.13.0",
+      "django@6.1.4",
+      "sqlparse@0.6.1"
+    ],
+    "root": "django@6.1.4",
+    "sha256": "9fd0adebd2bc6cee31f920841752a0d8e0b18b86c73ff917e5a0b566e6cb5e32"
+  },
+  "django-macos.cdx.json": {
+    "DIRECT": [
+      "django@6.1.4 -> asgiref@3.13.0",
+      "django@6.1.4 -> sqlparse@0.6.1"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "asgiref@3.13.0",
+      "django@6.1.4",
+      "sqlparse@0.6.1"
+    ],
+    "root": "django@6.1.4",
+    "sha256": "135d775c01d0f5534ba5dd964b10381ec9a37e163744eb5223bb8dc9f385ca48"
+  },
+  "django-windows.cdx.json": {
+    "DIRECT": [
+      "django@6.1.4 -> asgiref@3.13.0",
+      "django@6.1.4 -> sqlparse@0.6.1",
+      "django@6.1.4 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "asgiref@3.13.0",
+      "django@6.1.4",
+      "sqlparse@0.6.1",
+      "tzdata@2026.6"
+    ],
+    "root": "django@6.1.4",
+    "sha256": "a3838b977ba3cc4ea9e0e373b3c51efe38ff456f63fbb3c418abe1da74cfa859"
+  },
+  "fastapi-linux.cdx.json": {
+    "DIRECT": [
+      "anyio@4.16.0 -> idna@3.22",
+      "anyio@4.16.0 -> typing-extensions@4.16.0",
+      "fastapi@0.168.0 -> annotated-doc@0.0.7",
+      "fastapi@0.168.0 -> anyio@4.16.0",
+      "fastapi@0.168.0 -> opentelemetry-api@1.46.1",
+      "fastapi@0.168.0 -> pydantic@2.14.4",
+      "fastapi@0.168.0 -> starlette@1.10.0",
+      "fastapi@0.168.0 -> typing-extensions@4.16.0",
+      "fastapi@0.168.0 -> typing-inspection@0.4.5",
+      "opentelemetry-api@1.46.1 -> typing-extensions@4.16.0",
+      "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> annotated-types@0.8.0",
+      "pydantic@2.14.4 -> pydantic-core@2.50.5",
+      "pydantic@2.14.4 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> typing-inspection@0.4.5",
+      "starlette@1.10.0 -> anyio@4.16.0",
+      "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "fastapi@0.168.0 -> annotated-types@0.8.0",
+      "fastapi@0.168.0 -> anyio@4.16.0",
+      "fastapi@0.168.0 -> idna@3.22",
+      "fastapi@0.168.0 -> pydantic-core@2.50.5",
+      "fastapi@0.168.0 -> typing-extensions@4.16.0",
+      "fastapi@0.168.0 -> typing-inspection@0.4.5"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "annotated-doc@0.0.7",
+      "annotated-types@0.8.0",
+      "anyio@4.16.0",
+      "fastapi@0.168.0",
+      "idna@3.22",
+      "opentelemetry-api@1.46.1",
+      "pydantic-core@2.50.5",
+      "pydantic@2.14.4",
+      "starlette@1.10.0",
+      "typing-extensions@4.16.0",
+      "typing-inspection@0.4.5"
+    ],
+    "root": "fastapi@0.168.0",
+    "sha256": "d1aba10626deff0993f0614b4289b57271e3b3aba9150d7edc72c79599be4fe8"
+  },
+  "fastapi-macos.cdx.json": {
+    "DIRECT": [
+      "anyio@4.16.0 -> idna@3.22",
+      "anyio@4.16.0 -> typing-extensions@4.16.0",
+      "fastapi@0.168.0 -> annotated-doc@0.0.7",
+      "fastapi@0.168.0 -> anyio@4.16.0",
+      "fastapi@0.168.0 -> opentelemetry-api@1.46.1",
+      "fastapi@0.168.0 -> pydantic@2.14.4",
+      "fastapi@0.168.0 -> starlette@1.10.0",
+      "fastapi@0.168.0 -> typing-extensions@4.16.0",
+      "fastapi@0.168.0 -> typing-inspection@0.4.5",
+      "opentelemetry-api@1.46.1 -> typing-extensions@4.16.0",
+      "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> annotated-types@0.8.0",
+      "pydantic@2.14.4 -> pydantic-core@2.50.5",
+      "pydantic@2.14.4 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> typing-inspection@0.4.5",
+      "starlette@1.10.0 -> anyio@4.16.0",
+      "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "fastapi@0.168.0 -> annotated-types@0.8.0",
+      "fastapi@0.168.0 -> anyio@4.16.0",
+      "fastapi@0.168.0 -> idna@3.22",
+      "fastapi@0.168.0 -> pydantic-core@2.50.5",
+      "fastapi@0.168.0 -> typing-extensions@4.16.0",
+      "fastapi@0.168.0 -> typing-inspection@0.4.5"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "annotated-doc@0.0.7",
+      "annotated-types@0.8.0",
+      "anyio@4.16.0",
+      "fastapi@0.168.0",
+      "idna@3.22",
+      "opentelemetry-api@1.46.1",
+      "pydantic-core@2.50.5",
+      "pydantic@2.14.4",
+      "starlette@1.10.0",
+      "typing-extensions@4.16.0",
+      "typing-inspection@0.4.5"
+    ],
+    "root": "fastapi@0.168.0",
+    "sha256": "e6b1ebb448c4baee4ecee721d0be672afa28901822c0bc062bba4df17e49afe5"
+  },
+  "fastapi-windows.cdx.json": {
+    "DIRECT": [
+      "anyio@4.16.0 -> idna@3.22",
+      "anyio@4.16.0 -> typing-extensions@4.16.0",
+      "fastapi@0.168.0 -> annotated-doc@0.0.7",
+      "fastapi@0.168.0 -> anyio@4.16.0",
+      "fastapi@0.168.0 -> opentelemetry-api@1.46.1",
+      "fastapi@0.168.0 -> pydantic@2.14.4",
+      "fastapi@0.168.0 -> starlette@1.10.0",
+      "fastapi@0.168.0 -> typing-extensions@4.16.0",
+      "fastapi@0.168.0 -> typing-inspection@0.4.5",
+      "opentelemetry-api@1.46.1 -> typing-extensions@4.16.0",
+      "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> annotated-types@0.8.0",
+      "pydantic@2.14.4 -> pydantic-core@2.50.5",
+      "pydantic@2.14.4 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> typing-inspection@0.4.5",
+      "starlette@1.10.0 -> anyio@4.16.0",
+      "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "fastapi@0.168.0 -> annotated-types@0.8.0",
+      "fastapi@0.168.0 -> anyio@4.16.0",
+      "fastapi@0.168.0 -> idna@3.22",
+      "fastapi@0.168.0 -> pydantic-core@2.50.5",
+      "fastapi@0.168.0 -> typing-extensions@4.16.0",
+      "fastapi@0.168.0 -> typing-inspection@0.4.5"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "annotated-doc@0.0.7",
+      "annotated-types@0.8.0",
+      "anyio@4.16.0",
+      "fastapi@0.168.0",
+      "idna@3.22",
+      "opentelemetry-api@1.46.1",
+      "pydantic-core@2.50.5",
+      "pydantic@2.14.4",
+      "starlette@1.10.0",
+      "typing-extensions@4.16.0",
+      "typing-inspection@0.4.5"
+    ],
+    "root": "fastapi@0.168.0",
+    "sha256": "4cb47475bd5649f73e7c87edd555470a8c19df01dcc0d4a7f1e65b7faaae4334"
+  },
+  "flake8-linux.cdx.json": {
+    "DIRECT": [
+      "flake8@7.5.0 -> mccabe@0.7.0",
+      "flake8@7.5.0 -> pycodestyle@2.15.0",
+      "flake8@7.5.0 -> pyflakes@4.1.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "flake8@7.5.0",
+      "mccabe@0.7.0",
+      "pycodestyle@2.15.0",
+      "pyflakes@4.1.0"
+    ],
+    "root": "flake8@7.5.0",
+    "sha256": "bbfb62d703d4ca0ec846652b63ba18c2a240e38f9b2bece4cf8fb582ea00b475"
+  },
+  "flake8-macos.cdx.json": {
+    "DIRECT": [
+      "flake8@7.5.0 -> mccabe@0.7.0",
+      "flake8@7.5.0 -> pycodestyle@2.15.0",
+      "flake8@7.5.0 -> pyflakes@4.1.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "flake8@7.5.0",
+      "mccabe@0.7.0",
+      "pycodestyle@2.15.0",
+      "pyflakes@4.1.0"
+    ],
+    "root": "flake8@7.5.0",
+    "sha256": "f3d5058bd3310af1d3501d7015f4623f8122245b0f9323a954d86c79d5f825b8"
+  },
+  "flake8-windows.cdx.json": {
+    "DIRECT": [
+      "flake8@7.5.0 -> mccabe@0.7.0",
+      "flake8@7.5.0 -> pycodestyle@2.15.0",
+      "flake8@7.5.0 -> pyflakes@4.1.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "flake8@7.5.0",
+      "mccabe@0.7.0",
+      "pycodestyle@2.15.0",
+      "pyflakes@4.1.0"
+    ],
+    "root": "flake8@7.5.0",
+    "sha256": "3b19100ff0fc8d2315cd909f3add3234bd1e1b4087105e90c4d271e10e068f41"
+  },
+  "flask-linux.cdx.json": {
+    "DIRECT": [
+      "flask@3.1.3 -> blinker@1.9.0",
+      "flask@3.1.3 -> click@8.5.1",
+      "flask@3.1.3 -> itsdangerous@2.2.0",
+      "flask@3.1.3 -> jinja2@3.1.6",
+      "flask@3.1.3 -> markupsafe@3.0.4",
+      "flask@3.1.3 -> werkzeug@3.1.9",
+      "jinja2@3.1.6 -> markupsafe@3.0.4",
+      "werkzeug@3.1.9 -> markupsafe@3.0.4"
+    ],
+    "INDIRECT": [
+      "flask@3.1.3 -> markupsafe@3.0.4"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "blinker@1.9.0",
+      "click@8.5.1",
+      "flask@3.1.3",
+      "itsdangerous@2.2.0",
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4",
+      "werkzeug@3.1.9"
+    ],
+    "root": "flask@3.1.3",
+    "sha256": "88a7430e3c61f411c8dbad77ab68677593904db5a1807a5adc6c9827d697bd70"
+  },
+  "flask-macos.cdx.json": {
+    "DIRECT": [
+      "flask@3.1.3 -> blinker@1.9.0",
+      "flask@3.1.3 -> click@8.5.1",
+      "flask@3.1.3 -> itsdangerous@2.2.0",
+      "flask@3.1.3 -> jinja2@3.1.6",
+      "flask@3.1.3 -> markupsafe@3.0.4",
+      "flask@3.1.3 -> werkzeug@3.1.9",
+      "jinja2@3.1.6 -> markupsafe@3.0.4",
+      "werkzeug@3.1.9 -> markupsafe@3.0.4"
+    ],
+    "INDIRECT": [
+      "flask@3.1.3 -> markupsafe@3.0.4"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "blinker@1.9.0",
+      "click@8.5.1",
+      "flask@3.1.3",
+      "itsdangerous@2.2.0",
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4",
+      "werkzeug@3.1.9"
+    ],
+    "root": "flask@3.1.3",
+    "sha256": "76ae87a952d5e6a6d07e582788161fea656212951894a3eb06848ed81c0b5096"
+  },
+  "flask-windows.cdx.json": {
+    "DIRECT": [
+      "flask@3.1.3 -> blinker@1.9.0",
+      "flask@3.1.3 -> click@8.5.1",
+      "flask@3.1.3 -> itsdangerous@2.2.0",
+      "flask@3.1.3 -> jinja2@3.1.6",
+      "flask@3.1.3 -> markupsafe@3.0.4",
+      "flask@3.1.3 -> werkzeug@3.1.9",
+      "jinja2@3.1.6 -> markupsafe@3.0.4",
+      "werkzeug@3.1.9 -> markupsafe@3.0.4"
+    ],
+    "INDIRECT": [
+      "flask@3.1.3 -> markupsafe@3.0.4"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "blinker@1.9.0",
+      "click@8.5.1",
+      "flask@3.1.3",
+      "itsdangerous@2.2.0",
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4",
+      "werkzeug@3.1.9"
+    ],
+    "root": "flask@3.1.3",
+    "sha256": "132bb6f7c85e1926b7df4ac684f6eae644da4940bf39223423b01884c25996e4"
+  },
+  "httpx-linux.cdx.json": {
+    "DIRECT": [
+      "anyio@4.16.0 -> idna@3.22",
+      "anyio@4.16.0 -> typing-extensions@4.16.0",
+      "httpcore@1.0.9 -> certifi@2026.11.20",
+      "httpcore@1.0.9 -> h11@0.16.0",
+      "httpx@0.29.0 -> anyio@4.16.0",
+      "httpx@0.29.0 -> certifi@2026.11.20",
+      "httpx@0.29.0 -> httpcore@1.0.9",
+      "httpx@0.29.0 -> idna@3.22"
+    ],
+    "INDIRECT": [
+      "httpx@0.29.0 -> certifi@2026.11.20",
+      "httpx@0.29.0 -> h11@0.16.0",
+      "httpx@0.29.0 -> idna@3.22",
+      "httpx@0.29.0 -> typing-extensions@4.16.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "anyio@4.16.0",
+      "certifi@2026.11.20",
+      "h11@0.16.0",
+      "httpcore@1.0.9",
+      "httpx@0.29.0",
+      "idna@3.22",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "httpx@0.29.0",
+    "sha256": "746a62e5134ac04f9268f63e8b689638bcf3138a7895728675ef6464dc60c027"
+  },
+  "httpx-macos.cdx.json": {
+    "DIRECT": [
+      "anyio@4.16.0 -> idna@3.22",
+      "anyio@4.16.0 -> typing-extensions@4.16.0",
+      "httpcore@1.0.9 -> certifi@2026.11.20",
+      "httpcore@1.0.9 -> h11@0.16.0",
+      "httpx@0.29.0 -> anyio@4.16.0",
+      "httpx@0.29.0 -> certifi@2026.11.20",
+      "httpx@0.29.0 -> httpcore@1.0.9",
+      "httpx@0.29.0 -> idna@3.22"
+    ],
+    "INDIRECT": [
+      "httpx@0.29.0 -> certifi@2026.11.20",
+      "httpx@0.29.0 -> h11@0.16.0",
+      "httpx@0.29.0 -> idna@3.22",
+      "httpx@0.29.0 -> typing-extensions@4.16.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "anyio@4.16.0",
+      "certifi@2026.11.20",
+      "h11@0.16.0",
+      "httpcore@1.0.9",
+      "httpx@0.29.0",
+      "idna@3.22",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "httpx@0.29.0",
+    "sha256": "a352e717c82d04842115caf002455ed5e744e1306327492e29a6fe972f025d33"
+  },
+  "httpx-windows.cdx.json": {
+    "DIRECT": [
+      "anyio@4.16.0 -> idna@3.22",
+      "anyio@4.16.0 -> typing-extensions@4.16.0",
+      "httpcore@1.0.9 -> certifi@2026.11.20",
+      "httpcore@1.0.9 -> h11@0.16.0",
+      "httpx@0.29.0 -> anyio@4.16.0",
+      "httpx@0.29.0 -> certifi@2026.11.20",
+      "httpx@0.29.0 -> httpcore@1.0.9",
+      "httpx@0.29.0 -> idna@3.22"
+    ],
+    "INDIRECT": [
+      "httpx@0.29.0 -> certifi@2026.11.20",
+      "httpx@0.29.0 -> h11@0.16.0",
+      "httpx@0.29.0 -> idna@3.22",
+      "httpx@0.29.0 -> typing-extensions@4.16.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "anyio@4.16.0",
+      "certifi@2026.11.20",
+      "h11@0.16.0",
+      "httpcore@1.0.9",
+      "httpx@0.29.0",
+      "idna@3.22",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "httpx@0.29.0",
+    "sha256": "e8ee12b8650ca3eb0db0ed1610740202db639cd0fb5659a5365aee2537a70e6e"
+  },
+  "importlib-metadata-linux.cdx.json": {
+    "DIRECT": [
+      "importlib-metadata@10.2.0 -> lazy-importer@0.1.0",
+      "importlib-metadata@10.2.0 -> zipp@4.1.2"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "importlib-metadata@10.2.0",
+      "lazy-importer@0.1.0",
+      "zipp@4.1.2"
+    ],
+    "root": "importlib-metadata@10.2.0",
+    "sha256": "6adf8c2aeebde9a6d450ecf04ba86bd2029a16243795bc90519d26df5131b6e5"
+  },
+  "importlib-metadata-macos.cdx.json": {
+    "DIRECT": [
+      "importlib-metadata@10.2.0 -> lazy-importer@0.1.0",
+      "importlib-metadata@10.2.0 -> zipp@4.1.2"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "importlib-metadata@10.2.0",
+      "lazy-importer@0.1.0",
+      "zipp@4.1.2"
+    ],
+    "root": "importlib-metadata@10.2.0",
+    "sha256": "8ade0bdeb8a3188fa4645249e38797187c4b08dd0a9305ceba8cded6164cc174"
+  },
+  "importlib-metadata-windows.cdx.json": {
+    "DIRECT": [
+      "importlib-metadata@10.2.0 -> lazy-importer@0.1.0",
+      "importlib-metadata@10.2.0 -> zipp@4.1.2"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "importlib-metadata@10.2.0",
+      "lazy-importer@0.1.0",
+      "zipp@4.1.2"
+    ],
+    "root": "importlib-metadata@10.2.0",
+    "sha256": "3a1f8d35b2d6efe103843400bbbf470aa7ce390a861b50d9dee7c75ecbc4c7ee"
+  },
+  "isort-linux.cdx.json": {
+    "DIRECT": [
+      "isort@9.0.2 -> mypy-extensions@1.2.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "isort@9.0.2",
+      "mypy-extensions@1.2.0"
+    ],
+    "root": "isort@9.0.2",
+    "sha256": "3cae695ce830a3b063f172d5e2f8f9c2e10bbdb69e37f3cd7fdaaa9b48b3802c"
+  },
+  "isort-macos.cdx.json": {
+    "DIRECT": [
+      "isort@9.0.2 -> mypy-extensions@1.2.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "isort@9.0.2",
+      "mypy-extensions@1.2.0"
+    ],
+    "root": "isort@9.0.2",
+    "sha256": "5fb5cf6b2cbde9c0dda61a31d9c6baa1c259983fc16f871475af0048c2e9bdf8"
+  },
+  "isort-windows.cdx.json": {
+    "DIRECT": [
+      "isort@9.0.2 -> mypy-extensions@1.2.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "isort@9.0.2",
+      "mypy-extensions@1.2.0"
+    ],
+    "root": "isort@9.0.2",
+    "sha256": "e656c3188127be275c8f53326a3802982fe1a9599687af21f43866adb8a87a2c"
+  },
+  "jinja2-linux.cdx.json": {
+    "DIRECT": [
+      "jinja2@3.1.6 -> markupsafe@3.0.4"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4"
+    ],
+    "root": "jinja2@3.1.6",
+    "sha256": "84faa3ea34456a7f5e975541b39993d25ee8b63fe1b12046afbd6ddea9637265"
+  },
+  "jinja2-macos.cdx.json": {
+    "DIRECT": [
+      "jinja2@3.1.6 -> markupsafe@3.0.4"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4"
+    ],
+    "root": "jinja2@3.1.6",
+    "sha256": "c400326d10f31df25dae01f1173e066dfcd7e9fef0da05806bbc62f82c089373"
+  },
+  "jinja2-windows.cdx.json": {
+    "DIRECT": [
+      "jinja2@3.1.6 -> markupsafe@3.0.4"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4"
+    ],
+    "root": "jinja2@3.1.6",
+    "sha256": "a6cd14b610589eec7561e247f3974562a07c8401fe22c73e76186df399023a3a"
+  },
+  "lxml-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "lxml@6.2.1"
+    ],
+    "root": "lxml@6.2.1",
+    "sha256": "6c0236ae56477c394a61825394c71c0ad1ce88b9a381dfce548512a58c0f94d7"
+  },
+  "lxml-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "lxml@6.2.1"
+    ],
+    "root": "lxml@6.2.1",
+    "sha256": "f719cccc7a4a5e096cc3aa3c72494c12c69e3b7f7dd755e1c3a409eecafe0ebd"
+  },
+  "lxml-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "lxml@6.2.1"
+    ],
+    "root": "lxml@6.2.1",
+    "sha256": "f9c00081fe1b2c0a29d85001dd4c1bdaf1f7a9ffc14b63bd61994a18bb7c5f3c"
+  },
+  "matplotlib-linux.cdx.json": {
+    "DIRECT": [
+      "contourpy@1.4.0 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> contourpy@1.4.0",
+      "matplotlib@3.11.2 -> cycler@0.12.1",
+      "matplotlib@3.11.2 -> fonttools@4.69.1",
+      "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+      "matplotlib@3.11.2 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> packaging@26.4",
+      "matplotlib@3.11.2 -> pillow@13.0.0",
+      "matplotlib@3.11.2 -> pyparsing@3.3.3",
+      "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+      "python-dateutil@4.0.0 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [
+      "matplotlib@3.11.2 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> tzdata@2026.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "contourpy@1.4.0",
+      "cycler@0.12.1",
+      "fonttools@4.69.1",
+      "kiwisolver@1.5.1",
+      "matplotlib@3.11.2",
+      "numpy@2.5.5",
+      "packaging@26.4",
+      "pillow@13.0.0",
+      "pyparsing@3.3.3",
+      "python-dateutil@4.0.0",
+      "tzdata@2026.6"
+    ],
+    "root": "matplotlib@3.11.2",
+    "sha256": "6e01f1efb1ce1e10e4b9a5cf7b9cf04e42a661b934946008552758b71dfc4a08"
+  },
+  "matplotlib-macos.cdx.json": {
+    "DIRECT": [
+      "contourpy@1.4.0 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> contourpy@1.4.0",
+      "matplotlib@3.11.2 -> cycler@0.12.1",
+      "matplotlib@3.11.2 -> fonttools@4.69.1",
+      "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+      "matplotlib@3.11.2 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> packaging@26.4",
+      "matplotlib@3.11.2 -> pillow@13.0.0",
+      "matplotlib@3.11.2 -> pyparsing@3.3.3",
+      "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+      "python-dateutil@4.0.0 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [
+      "matplotlib@3.11.2 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> tzdata@2026.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "contourpy@1.4.0",
+      "cycler@0.12.1",
+      "fonttools@4.69.1",
+      "kiwisolver@1.5.1",
+      "matplotlib@3.11.2",
+      "numpy@2.5.5",
+      "packaging@26.4",
+      "pillow@13.0.0",
+      "pyparsing@3.3.3",
+      "python-dateutil@4.0.0",
+      "tzdata@2026.6"
+    ],
+    "root": "matplotlib@3.11.2",
+    "sha256": "5a5348dae2c7fa2512f4487afe3a4f0165f9662efec68e2c973042b788c6aae8"
+  },
+  "matplotlib-windows.cdx.json": {
+    "DIRECT": [
+      "contourpy@1.4.0 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> contourpy@1.4.0",
+      "matplotlib@3.11.2 -> cycler@0.12.1",
+      "matplotlib@3.11.2 -> fonttools@4.69.1",
+      "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+      "matplotlib@3.11.2 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> packaging@26.4",
+      "matplotlib@3.11.2 -> pillow@13.0.0",
+      "matplotlib@3.11.2 -> pyparsing@3.3.3",
+      "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+      "python-dateutil@4.0.0 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [
+      "matplotlib@3.11.2 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> tzdata@2026.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "contourpy@1.4.0",
+      "cycler@0.12.1",
+      "fonttools@4.69.1",
+      "kiwisolver@1.5.1",
+      "matplotlib@3.11.2",
+      "numpy@2.5.5",
+      "packaging@26.4",
+      "pillow@13.0.0",
+      "pyparsing@3.3.3",
+      "python-dateutil@4.0.0",
+      "tzdata@2026.6"
+    ],
+    "root": "matplotlib@3.11.2",
+    "sha256": "88f006adbfc484ed5d705a08f9b24bfe9de34099344511150f34d2f4cb355255"
+  },
+  "mypy-linux.cdx.json": {
+    "DIRECT": [
+      "librt@0.17.0 -> mypy-extensions@1.2.0",
+      "mypy@2.4.1 -> ast-serialize@0.13.1",
+      "mypy@2.4.1 -> librt@0.17.0",
+      "mypy@2.4.1 -> mypy-extensions@1.2.0",
+      "mypy@2.4.1 -> pathspec@1.1.1",
+      "mypy@2.4.1 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "mypy@2.4.1 -> mypy-extensions@1.2.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "ast-serialize@0.13.1",
+      "librt@0.17.0",
+      "mypy-extensions@1.2.0",
+      "mypy@2.4.1",
+      "pathspec@1.1.1",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "mypy@2.4.1",
+    "sha256": "1a0518684d911ea85ce0e1254c0055eef825324855e7fde5a71baa3bc504c517"
+  },
+  "mypy-macos.cdx.json": {
+    "DIRECT": [
+      "librt@0.17.0 -> mypy-extensions@1.2.0",
+      "mypy@2.4.1 -> ast-serialize@0.13.1",
+      "mypy@2.4.1 -> librt@0.17.0",
+      "mypy@2.4.1 -> mypy-extensions@1.2.0",
+      "mypy@2.4.1 -> pathspec@1.1.1",
+      "mypy@2.4.1 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "mypy@2.4.1 -> mypy-extensions@1.2.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "ast-serialize@0.13.1",
+      "librt@0.17.0",
+      "mypy-extensions@1.2.0",
+      "mypy@2.4.1",
+      "pathspec@1.1.1",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "mypy@2.4.1",
+    "sha256": "f39c25f84b1b93cb7501969e01e9e5e99829a875e29fa4928a2d612faf676db3"
+  },
+  "mypy-windows.cdx.json": {
+    "DIRECT": [
+      "librt@0.17.0 -> mypy-extensions@1.2.0",
+      "mypy@2.4.1 -> ast-serialize@0.13.1",
+      "mypy@2.4.1 -> librt@0.17.0",
+      "mypy@2.4.1 -> mypy-extensions@1.2.0",
+      "mypy@2.4.1 -> pathspec@1.1.1",
+      "mypy@2.4.1 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "mypy@2.4.1 -> mypy-extensions@1.2.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "ast-serialize@0.13.1",
+      "librt@0.17.0",
+      "mypy-extensions@1.2.0",
+      "mypy@2.4.1",
+      "pathspec@1.1.1",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "mypy@2.4.1",
+    "sha256": "fca8d4aa3efe6d8234ca28479b52dd581bed0e8e604edeef6ec194c3adb3b7a8"
+  },
+  "numpy-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5"
+    ],
+    "root": "numpy@2.5.5",
+    "sha256": "2a4dbc71c03d6006ea18b16840404cc60f33607ba708413ba7659206af4b75a0"
+  },
+  "numpy-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5"
+    ],
+    "root": "numpy@2.5.5",
+    "sha256": "4cd1f2ceb7c300d48c282bbba6776943fc293ffa71d33003669abb89a89fc279"
+  },
+  "numpy-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5"
+    ],
+    "root": "numpy@2.5.5",
+    "sha256": "f603173a340a1833346f0c0f58ec1318168d590ed3b793578a4c91866d613336"
+  },
+  "opencv-python-linux.cdx.json": {
+    "DIRECT": [
+      "opencv-python@5.1.0.95 -> numpy@2.5.5"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5",
+      "opencv-python@5.1.0.95"
+    ],
+    "root": "opencv-python@5.1.0.95",
+    "sha256": "aebfe20a65a5b9fb4f74bdd16218ff0dd3365e0dddd1a7e2e9886c3a5198aec3"
+  },
+  "opencv-python-macos.cdx.json": {
+    "DIRECT": [
+      "opencv-python@5.1.0.95 -> numpy@2.5.5"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5",
+      "opencv-python@5.1.0.95"
+    ],
+    "root": "opencv-python@5.1.0.95",
+    "sha256": "bdefa6b6948ffafd9953d1af05843a14a44ec55bb0c988fcbe850b1abbc56587"
+  },
+  "opencv-python-windows.cdx.json": {
+    "DIRECT": [
+      "opencv-python@5.1.0.95 -> numpy@2.5.5"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5",
+      "opencv-python@5.1.0.95"
+    ],
+    "root": "opencv-python@5.1.0.95",
+    "sha256": "64e3a8f1961cbed810f39a9870d312aaccb293679ab6aba84b37ca30e8e4c4ba"
+  },
+  "packaging-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "packaging@26.4"
+    ],
+    "root": "packaging@26.4",
+    "sha256": "60b0219de021988d93678b68b48d1fb458fcdcaf6123b06bff3d25b2b444f46b"
+  },
+  "packaging-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "packaging@26.4"
+    ],
+    "root": "packaging@26.4",
+    "sha256": "577f46031ed3f47b7ff80025b2139f112dddf61c505ffa2198176de448d285cf"
+  },
+  "packaging-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "packaging@26.4"
+    ],
+    "root": "packaging@26.4",
+    "sha256": "73c63447afad57cfda6524f0f18953eaf2b3fb7e376370d4f411814462b6f053"
+  },
+  "pandas-linux.cdx.json": {
+    "DIRECT": [
+      "pandas@3.1.2 -> numpy@2.5.5",
+      "pandas@3.1.2 -> python-dateutil@4.0.0",
+      "python-dateutil@4.0.0 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [
+      "pandas@3.1.2 -> tzdata@2026.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5",
+      "pandas@3.1.2",
+      "python-dateutil@4.0.0",
+      "tzdata@2026.6"
+    ],
+    "root": "pandas@3.1.2",
+    "sha256": "8cca0fe3271095ae2e74204d8450b869cda497b8cad84c40a0e7a45418217e5f"
+  },
+  "pandas-macos.cdx.json": {
+    "DIRECT": [
+      "pandas@3.1.2 -> numpy@2.5.5",
+      "pandas@3.1.2 -> python-dateutil@4.0.0",
+      "python-dateutil@4.0.0 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [
+      "pandas@3.1.2 -> tzdata@2026.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5",
+      "pandas@3.1.2",
+      "python-dateutil@4.0.0",
+      "tzdata@2026.6"
+    ],
+    "root": "pandas@3.1.2",
+    "sha256": "1efaddef5a6fedea7e81546ab78dfd1cbe1b91465ed2532c07f1d59c9be4fb0f"
+  },
+  "pandas-windows.cdx.json": {
+    "DIRECT": [
+      "pandas@3.1.2 -> numpy@2.5.5",
+      "pandas@3.1.2 -> python-dateutil@4.0.0",
+      "pandas@3.1.2 -> tzdata@2026.6",
+      "python-dateutil@4.0.0 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [
+      "pandas@3.1.2 -> tzdata@2026.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5",
+      "pandas@3.1.2",
+      "python-dateutil@4.0.0",
+      "tzdata@2026.6"
+    ],
+    "root": "pandas@3.1.2",
+    "sha256": "fc472cc2bfc7e734a2b937c8cae787bb67749dd4df5a53b00ac856e95d17b75f"
+  },
+  "pillow-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "pillow@13.0.0"
+    ],
+    "root": "pillow@13.0.0",
+    "sha256": "febca81a58e534bd17e5dbefaa371dc7b33459ba074420b2a72e25f5d418ddda"
+  },
+  "pillow-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "pillow@13.0.0"
+    ],
+    "root": "pillow@13.0.0",
+    "sha256": "4e3c84122bc01b5b1d55b77275ef82e5fd97b859418507761c68bcdab589783b"
+  },
+  "pillow-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "pillow@13.0.0"
+    ],
+    "root": "pillow@13.0.0",
+    "sha256": "7ec187b76835801350789ebe4f27ef7b9660525f78cbe16c927b2beaa6d9da1a"
+  },
+  "pre-commit-linux.cdx.json": {
+    "DIRECT": [
+      "pre-commit@4.7.0 -> cfgv@3.5.0",
+      "pre-commit@4.7.0 -> identify@2.6.20",
+      "pre-commit@4.7.0 -> nodeenv@1.12.0",
+      "pre-commit@4.7.0 -> pyyaml@6.0.4",
+      "pre-commit@4.7.0 -> virtualenv@21.17.5",
+      "python-discovery@1.9.12 -> filelock@4.5.3",
+      "virtualenv@21.17.5 -> distlib@0.4.5",
+      "virtualenv@21.17.5 -> filelock@4.5.3",
+      "virtualenv@21.17.5 -> packaging@26.4",
+      "virtualenv@21.17.5 -> platformdirs@4.14.10",
+      "virtualenv@21.17.5 -> python-discovery@1.9.12"
+    ],
+    "INDIRECT": [
+      "pre-commit@4.7.0 -> distlib@0.4.5",
+      "pre-commit@4.7.0 -> filelock@4.5.3",
+      "pre-commit@4.7.0 -> packaging@26.4",
+      "pre-commit@4.7.0 -> platformdirs@4.14.10",
+      "pre-commit@4.7.0 -> python-discovery@1.9.12"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cfgv@3.5.0",
+      "distlib@0.4.5",
+      "filelock@4.5.3",
+      "identify@2.6.20",
+      "nodeenv@1.12.0",
+      "packaging@26.4",
+      "platformdirs@4.14.10",
+      "pre-commit@4.7.0",
+      "python-discovery@1.9.12",
+      "pyyaml@6.0.4",
+      "virtualenv@21.17.5"
+    ],
+    "root": "pre-commit@4.7.0",
+    "sha256": "5ee295865ce9474acc99aeb9d8071d735c164567f1a0534c0db24036026c8c29"
+  },
+  "pre-commit-macos.cdx.json": {
+    "DIRECT": [
+      "pre-commit@4.7.0 -> cfgv@3.5.0",
+      "pre-commit@4.7.0 -> identify@2.6.20",
+      "pre-commit@4.7.0 -> nodeenv@1.12.0",
+      "pre-commit@4.7.0 -> pyyaml@6.0.4",
+      "pre-commit@4.7.0 -> virtualenv@21.17.5",
+      "python-discovery@1.9.12 -> filelock@4.5.3",
+      "virtualenv@21.17.5 -> distlib@0.4.5",
+      "virtualenv@21.17.5 -> filelock@4.5.3",
+      "virtualenv@21.17.5 -> packaging@26.4",
+      "virtualenv@21.17.5 -> platformdirs@4.14.10",
+      "virtualenv@21.17.5 -> python-discovery@1.9.12"
+    ],
+    "INDIRECT": [
+      "pre-commit@4.7.0 -> distlib@0.4.5",
+      "pre-commit@4.7.0 -> filelock@4.5.3",
+      "pre-commit@4.7.0 -> packaging@26.4",
+      "pre-commit@4.7.0 -> platformdirs@4.14.10",
+      "pre-commit@4.7.0 -> python-discovery@1.9.12"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cfgv@3.5.0",
+      "distlib@0.4.5",
+      "filelock@4.5.3",
+      "identify@2.6.20",
+      "nodeenv@1.12.0",
+      "packaging@26.4",
+      "platformdirs@4.14.10",
+      "pre-commit@4.7.0",
+      "python-discovery@1.9.12",
+      "pyyaml@6.0.4",
+      "virtualenv@21.17.5"
+    ],
+    "root": "pre-commit@4.7.0",
+    "sha256": "5c4a6b7dad7b3583304bba4096ba11399e9b98896b864afa1b523d871c5f09e0"
+  },
+  "pre-commit-windows.cdx.json": {
+    "DIRECT": [
+      "pre-commit@4.7.0 -> cfgv@3.5.0",
+      "pre-commit@4.7.0 -> identify@2.6.20",
+      "pre-commit@4.7.0 -> nodeenv@1.12.0",
+      "pre-commit@4.7.0 -> pyyaml@6.0.4",
+      "pre-commit@4.7.0 -> virtualenv@21.17.5",
+      "python-discovery@1.9.12 -> filelock@4.5.3",
+      "virtualenv@21.17.5 -> distlib@0.4.5",
+      "virtualenv@21.17.5 -> filelock@4.5.3",
+      "virtualenv@21.17.5 -> packaging@26.4",
+      "virtualenv@21.17.5 -> platformdirs@4.14.10",
+      "virtualenv@21.17.5 -> python-discovery@1.9.12"
+    ],
+    "INDIRECT": [
+      "pre-commit@4.7.0 -> distlib@0.4.5",
+      "pre-commit@4.7.0 -> filelock@4.5.3",
+      "pre-commit@4.7.0 -> packaging@26.4",
+      "pre-commit@4.7.0 -> platformdirs@4.14.10",
+      "pre-commit@4.7.0 -> python-discovery@1.9.12"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cfgv@3.5.0",
+      "distlib@0.4.5",
+      "filelock@4.5.3",
+      "identify@2.6.20",
+      "nodeenv@1.12.0",
+      "packaging@26.4",
+      "platformdirs@4.14.10",
+      "pre-commit@4.7.0",
+      "python-discovery@1.9.12",
+      "pyyaml@6.0.4",
+      "virtualenv@21.17.5"
+    ],
+    "root": "pre-commit@4.7.0",
+    "sha256": "bebf7e0db34b89cb0a8dff01f1d5c57132087d475d2bc4067727031c8a7c0dae"
+  },
+  "psutil-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "psutil@7.2.2"
+    ],
+    "root": "psutil@7.2.2",
+    "sha256": "cc6eb74e1059926b9249ffa7c1f630857257a8cdf6e9fe1120dbc66139d5b7e6"
+  },
+  "psutil-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "psutil@7.2.2"
+    ],
+    "root": "psutil@7.2.2",
+    "sha256": "5c48f3c18c8dd6438b5b4046f7fc6103a2c7e67463ac0e6ecace0b4ea3dce751"
+  },
+  "psutil-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "psutil@7.2.2"
+    ],
+    "root": "psutil@7.2.2",
+    "sha256": "09e59cbf0b218ef4015c5dfd51ae0db7a683499d32d3f196c6a02764901fe649"
+  },
+  "pydantic-linux.cdx.json": {
+    "DIRECT": [
+      "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> annotated-types@0.8.0",
+      "pydantic@2.14.4 -> pydantic-core@2.50.5",
+      "pydantic@2.14.4 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> typing-inspection@0.4.5",
+      "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "pydantic@2.14.4 -> typing-extensions@4.16.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "annotated-types@0.8.0",
+      "pydantic-core@2.50.5",
+      "pydantic@2.14.4",
+      "typing-extensions@4.16.0",
+      "typing-inspection@0.4.5"
+    ],
+    "root": "pydantic@2.14.4",
+    "sha256": "84d1e39f933155d940606838fcca54f83cf8fcfa19118d28225acb9306fd369c"
+  },
+  "pydantic-macos.cdx.json": {
+    "DIRECT": [
+      "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> annotated-types@0.8.0",
+      "pydantic@2.14.4 -> pydantic-core@2.50.5",
+      "pydantic@2.14.4 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> typing-inspection@0.4.5",
+      "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "pydantic@2.14.4 -> typing-extensions@4.16.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "annotated-types@0.8.0",
+      "pydantic-core@2.50.5",
+      "pydantic@2.14.4",
+      "typing-extensions@4.16.0",
+      "typing-inspection@0.4.5"
+    ],
+    "root": "pydantic@2.14.4",
+    "sha256": "500a14ba614b3016128e289306faf1e8cbce4791f53ad962c74fbd8a3dafdd8d"
+  },
+  "pydantic-windows.cdx.json": {
+    "DIRECT": [
+      "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> annotated-types@0.8.0",
+      "pydantic@2.14.4 -> pydantic-core@2.50.5",
+      "pydantic@2.14.4 -> typing-extensions@4.16.0",
+      "pydantic@2.14.4 -> typing-inspection@0.4.5",
+      "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "pydantic@2.14.4 -> typing-extensions@4.16.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "annotated-types@0.8.0",
+      "pydantic-core@2.50.5",
+      "pydantic@2.14.4",
+      "typing-extensions@4.16.0",
+      "typing-inspection@0.4.5"
+    ],
+    "root": "pydantic@2.14.4",
+    "sha256": "d8a3cf868bf76e916ea6207b31f04d232361cce74248f5d094c13e43cb31f140"
+  },
+  "pylint-linux.cdx.json": {
+    "DIRECT": [
+      "isort@9.0.2 -> mypy-extensions@1.2.0",
+      "pylint@4.2.0 -> astroid@4.4.1",
+      "pylint@4.2.0 -> dill@0.4.1",
+      "pylint@4.2.0 -> isort@9.0.2",
+      "pylint@4.2.0 -> mccabe@0.7.0",
+      "pylint@4.2.0 -> platformdirs@4.14.10",
+      "pylint@4.2.0 -> tomlkit@0.15.3"
+    ],
+    "INDIRECT": [
+      "pylint@4.2.0 -> mypy-extensions@1.2.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "astroid@4.4.1",
+      "dill@0.4.1",
+      "isort@9.0.2",
+      "mccabe@0.7.0",
+      "mypy-extensions@1.2.0",
+      "platformdirs@4.14.10",
+      "pylint@4.2.0",
+      "tomlkit@0.15.3"
+    ],
+    "root": "pylint@4.2.0",
+    "sha256": "d04a5756db729d7e0263377be5a4e4f8416ac695911fd70cd735bf890d749f2a"
+  },
+  "pylint-macos.cdx.json": {
+    "DIRECT": [
+      "isort@9.0.2 -> mypy-extensions@1.2.0",
+      "pylint@4.2.0 -> astroid@4.4.1",
+      "pylint@4.2.0 -> dill@0.4.1",
+      "pylint@4.2.0 -> isort@9.0.2",
+      "pylint@4.2.0 -> mccabe@0.7.0",
+      "pylint@4.2.0 -> platformdirs@4.14.10",
+      "pylint@4.2.0 -> tomlkit@0.15.3"
+    ],
+    "INDIRECT": [
+      "pylint@4.2.0 -> mypy-extensions@1.2.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "astroid@4.4.1",
+      "dill@0.4.1",
+      "isort@9.0.2",
+      "mccabe@0.7.0",
+      "mypy-extensions@1.2.0",
+      "platformdirs@4.14.10",
+      "pylint@4.2.0",
+      "tomlkit@0.15.3"
+    ],
+    "root": "pylint@4.2.0",
+    "sha256": "d976d98343e6369e50729158cae09561ff966dfc622676dc92fed7d7fe1a8756"
+  },
+  "pylint-windows.cdx.json": {
+    "DIRECT": [
+      "isort@9.0.2 -> mypy-extensions@1.2.0",
+      "pylint@4.2.0 -> astroid@4.4.1",
+      "pylint@4.2.0 -> colorama@0.4.6",
+      "pylint@4.2.0 -> dill@0.4.1",
+      "pylint@4.2.0 -> isort@9.0.2",
+      "pylint@4.2.0 -> mccabe@0.7.0",
+      "pylint@4.2.0 -> platformdirs@4.14.10",
+      "pylint@4.2.0 -> tomlkit@0.15.3"
+    ],
+    "INDIRECT": [
+      "pylint@4.2.0 -> mypy-extensions@1.2.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "astroid@4.4.1",
+      "colorama@0.4.6",
+      "dill@0.4.1",
+      "isort@9.0.2",
+      "mccabe@0.7.0",
+      "mypy-extensions@1.2.0",
+      "platformdirs@4.14.10",
+      "pylint@4.2.0",
+      "tomlkit@0.15.3"
+    ],
+    "root": "pylint@4.2.0",
+    "sha256": "2004e21d6c28218ae7688f4976020b4f24fca8db69f159956da8814271c8baee"
+  },
+  "pytest-cov-linux.cdx.json": {
+    "DIRECT": [
+      "pytest-cov@7.1.0 -> coverage@7.18.0",
+      "pytest-cov@7.1.0 -> pluggy@1.7.0",
+      "pytest-cov@7.1.0 -> pytest@9.2.0",
+      "pytest@9.2.0 -> iniconfig@2.3.1",
+      "pytest@9.2.0 -> packaging@26.4",
+      "pytest@9.2.0 -> pluggy@1.7.0",
+      "pytest@9.2.0 -> pygments@2.21.0"
+    ],
+    "INDIRECT": [
+      "pytest-cov@7.1.0 -> iniconfig@2.3.1",
+      "pytest-cov@7.1.0 -> packaging@26.4",
+      "pytest-cov@7.1.0 -> pluggy@1.7.0",
+      "pytest-cov@7.1.0 -> pygments@2.21.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "coverage@7.18.0",
+      "iniconfig@2.3.1",
+      "packaging@26.4",
+      "pluggy@1.7.0",
+      "pygments@2.21.0",
+      "pytest-cov@7.1.0",
+      "pytest@9.2.0"
+    ],
+    "root": "pytest-cov@7.1.0",
+    "sha256": "9daf4aed4be167e1f2ff8e665bd8e65507281fe0ef61eb06becd8bd1d8b287e0"
+  },
+  "pytest-cov-macos.cdx.json": {
+    "DIRECT": [
+      "pytest-cov@7.1.0 -> coverage@7.18.0",
+      "pytest-cov@7.1.0 -> pluggy@1.7.0",
+      "pytest-cov@7.1.0 -> pytest@9.2.0",
+      "pytest@9.2.0 -> iniconfig@2.3.1",
+      "pytest@9.2.0 -> packaging@26.4",
+      "pytest@9.2.0 -> pluggy@1.7.0",
+      "pytest@9.2.0 -> pygments@2.21.0"
+    ],
+    "INDIRECT": [
+      "pytest-cov@7.1.0 -> iniconfig@2.3.1",
+      "pytest-cov@7.1.0 -> packaging@26.4",
+      "pytest-cov@7.1.0 -> pluggy@1.7.0",
+      "pytest-cov@7.1.0 -> pygments@2.21.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "coverage@7.18.0",
+      "iniconfig@2.3.1",
+      "packaging@26.4",
+      "pluggy@1.7.0",
+      "pygments@2.21.0",
+      "pytest-cov@7.1.0",
+      "pytest@9.2.0"
+    ],
+    "root": "pytest-cov@7.1.0",
+    "sha256": "1381163dff267d4d09c60b77ac066238c880be73165e71c08ca017d0a1e79b1d"
+  },
+  "pytest-cov-windows.cdx.json": {
+    "DIRECT": [
+      "pytest-cov@7.1.0 -> coverage@7.18.0",
+      "pytest-cov@7.1.0 -> pluggy@1.7.0",
+      "pytest-cov@7.1.0 -> pytest@9.2.0",
+      "pytest@9.2.0 -> colorama@0.4.6",
+      "pytest@9.2.0 -> iniconfig@2.3.1",
+      "pytest@9.2.0 -> packaging@26.4",
+      "pytest@9.2.0 -> pluggy@1.7.0",
+      "pytest@9.2.0 -> pygments@2.21.0"
+    ],
+    "INDIRECT": [
+      "pytest-cov@7.1.0 -> colorama@0.4.6",
+      "pytest-cov@7.1.0 -> iniconfig@2.3.1",
+      "pytest-cov@7.1.0 -> packaging@26.4",
+      "pytest-cov@7.1.0 -> pluggy@1.7.0",
+      "pytest-cov@7.1.0 -> pygments@2.21.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "colorama@0.4.6",
+      "coverage@7.18.0",
+      "iniconfig@2.3.1",
+      "packaging@26.4",
+      "pluggy@1.7.0",
+      "pygments@2.21.0",
+      "pytest-cov@7.1.0",
+      "pytest@9.2.0"
+    ],
+    "root": "pytest-cov@7.1.0",
+    "sha256": "b12304e51a8c22bd72efdbcb786c9673ed46107c19539aa871ed95089a915d08"
+  },
+  "pytest-linux.cdx.json": {
+    "DIRECT": [
+      "pytest@9.2.0 -> iniconfig@2.3.1",
+      "pytest@9.2.0 -> packaging@26.4",
+      "pytest@9.2.0 -> pluggy@1.7.0",
+      "pytest@9.2.0 -> pygments@2.21.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "iniconfig@2.3.1",
+      "packaging@26.4",
+      "pluggy@1.7.0",
+      "pygments@2.21.0",
+      "pytest@9.2.0"
+    ],
+    "root": "pytest@9.2.0",
+    "sha256": "e4681605655a0bf5becfe4997fd4afcac8c85fdc868ff11a627e77758133a3ee"
+  },
+  "pytest-macos.cdx.json": {
+    "DIRECT": [
+      "pytest@9.2.0 -> iniconfig@2.3.1",
+      "pytest@9.2.0 -> packaging@26.4",
+      "pytest@9.2.0 -> pluggy@1.7.0",
+      "pytest@9.2.0 -> pygments@2.21.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "iniconfig@2.3.1",
+      "packaging@26.4",
+      "pluggy@1.7.0",
+      "pygments@2.21.0",
+      "pytest@9.2.0"
+    ],
+    "root": "pytest@9.2.0",
+    "sha256": "c09b81d1785edc66d706e3ad54dc90a0bbec9a3507e979126278d0a0c85eeb27"
+  },
+  "pytest-windows.cdx.json": {
+    "DIRECT": [
+      "pytest@9.2.0 -> colorama@0.4.6",
+      "pytest@9.2.0 -> iniconfig@2.3.1",
+      "pytest@9.2.0 -> packaging@26.4",
+      "pytest@9.2.0 -> pluggy@1.7.0",
+      "pytest@9.2.0 -> pygments@2.21.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "colorama@0.4.6",
+      "iniconfig@2.3.1",
+      "packaging@26.4",
+      "pluggy@1.7.0",
+      "pygments@2.21.0",
+      "pytest@9.2.0"
+    ],
+    "root": "pytest@9.2.0",
+    "sha256": "37fcec8a6d3bf136bae5b772d0d8944ea8d11f4c0545cb94cf0b3aff4c52f117"
+  },
+  "python-dateutil-linux.cdx.json": {
+    "DIRECT": [
+      "python-dateutil@4.0.0 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "python-dateutil@4.0.0",
+      "tzdata@2026.6"
+    ],
+    "root": "python-dateutil@4.0.0",
+    "sha256": "8d13be40b1e7480f566fe587407ef4b7475a9245b2f5d17d5cd3d3f06aa23a48"
+  },
+  "python-dateutil-macos.cdx.json": {
+    "DIRECT": [
+      "python-dateutil@4.0.0 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "python-dateutil@4.0.0",
+      "tzdata@2026.6"
+    ],
+    "root": "python-dateutil@4.0.0",
+    "sha256": "07c8faa17f0276a81ea1409e595e0aa0baa09f5b4f7aae2d2d34aa9a8f498d2a"
+  },
+  "python-dateutil-windows.cdx.json": {
+    "DIRECT": [
+      "python-dateutil@4.0.0 -> tzdata@2026.6"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "python-dateutil@4.0.0",
+      "tzdata@2026.6"
+    ],
+    "root": "python-dateutil@4.0.0",
+    "sha256": "43e42a786be0e458e8fb57bff054916a9329cb5d0274cb005c2357873f7c6c68"
+  },
+  "python-dotenv-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "python-dotenv@1.2.4"
+    ],
+    "root": "python-dotenv@1.2.4",
+    "sha256": "854f862d7bae374d558cab639ee61d9d1a065aaef61b9fea131f2bebaf0f68be"
+  },
+  "python-dotenv-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "python-dotenv@1.2.4"
+    ],
+    "root": "python-dotenv@1.2.4",
+    "sha256": "4158c764d2ba7fc93b1805df25de756f1d2decfc66b8a5bfdb237398a3bbddd3"
+  },
+  "python-dotenv-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "python-dotenv@1.2.4"
+    ],
+    "root": "python-dotenv@1.2.4",
+    "sha256": "d858934b6e18fbb22b75e08b1c7a39d804998d84776ca5ac7236707786f0eb32"
+  },
+  "pytz-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "pytz@2026.6"
+    ],
+    "root": "pytz@2026.6",
+    "sha256": "e4bba55666c48fb96929d96cfc335c0ae3f391f2879339c9d6e0d53ee364e425"
+  },
+  "pytz-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "pytz@2026.6"
+    ],
+    "root": "pytz@2026.6",
+    "sha256": "9b921d98286877dd982037bb2f50fe56b71ba7f46e9a85c96870da6997191541"
+  },
+  "pytz-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "pytz@2026.6"
+    ],
+    "root": "pytz@2026.6",
+    "sha256": "25658762005f1dac07ead7ea595305b01d1ff5068ab73149f01f3c9cb1982eaa"
+  },
+  "pyyaml-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "pyyaml@6.0.4"
+    ],
+    "root": "pyyaml@6.0.4",
+    "sha256": "f580dfc14d74025ab2d731692694fc151f1e9d35849dcbbb53c37dd44d7d14eb"
+  },
+  "pyyaml-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "pyyaml@6.0.4"
+    ],
+    "root": "pyyaml@6.0.4",
+    "sha256": "aa7e90e1c5836e3832e125b73df97772f1bbfd3a00924ed2dcc43e65d1101602"
+  },
+  "pyyaml-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "pyyaml@6.0.4"
+    ],
+    "root": "pyyaml@6.0.4",
+    "sha256": "05cf6c75a2d5f6d62d40e88bc09fd54f85d111730b5ac4f391633ec0df9d8e37"
+  },
+  "requests-linux.cdx.json": {
+    "DIRECT": [
+      "requests@2.34.2 -> certifi@2026.11.20",
+      "requests@2.34.2 -> charset-normalizer@3.5.3",
+      "requests@2.34.2 -> idna@3.22",
+      "requests@2.34.2 -> urllib3@2.8.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "certifi@2026.11.20",
+      "charset-normalizer@3.5.3",
+      "idna@3.22",
+      "requests@2.34.2",
+      "urllib3@2.8.0"
+    ],
+    "root": "requests@2.34.2",
+    "sha256": "bef55f14e22bc6a0d536eaa4748d8973f76e4806fbffb231d3fa19d3a27af4ad"
+  },
+  "requests-macos.cdx.json": {
+    "DIRECT": [
+      "requests@2.34.2 -> certifi@2026.11.20",
+      "requests@2.34.2 -> charset-normalizer@3.5.3",
+      "requests@2.34.2 -> idna@3.22",
+      "requests@2.34.2 -> urllib3@2.8.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "certifi@2026.11.20",
+      "charset-normalizer@3.5.3",
+      "idna@3.22",
+      "requests@2.34.2",
+      "urllib3@2.8.0"
+    ],
+    "root": "requests@2.34.2",
+    "sha256": "327d5c6f6bace30a12ebcbbfb29eec1daecf76d844150790bc204a22d01bf732"
+  },
+  "requests-windows.cdx.json": {
+    "DIRECT": [
+      "requests@2.34.2 -> certifi@2026.11.20",
+      "requests@2.34.2 -> charset-normalizer@3.5.3",
+      "requests@2.34.2 -> idna@3.22",
+      "requests@2.34.2 -> urllib3@2.8.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "certifi@2026.11.20",
+      "charset-normalizer@3.5.3",
+      "idna@3.22",
+      "requests@2.34.2",
+      "urllib3@2.8.0"
+    ],
+    "root": "requests@2.34.2",
+    "sha256": "439f46e49a3c63676e212a4e91804b4ea81ac83ede5f0eeb358973d7102c25b9"
+  },
+  "rich-linux.cdx.json": {
+    "DIRECT": [
+      "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+      "rich@15.0.0 -> markdown-it-py@4.3.0",
+      "rich@15.0.0 -> pygments@2.21.0"
+    ],
+    "INDIRECT": [
+      "rich@15.0.0 -> mdurl@0.1.2"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "markdown-it-py@4.3.0",
+      "mdurl@0.1.2",
+      "pygments@2.21.0",
+      "rich@15.0.0"
+    ],
+    "root": "rich@15.0.0",
+    "sha256": "21d36a0805d2e447caf4ca1949da80afbad495dcd6a236bc6d0d16c404424c40"
+  },
+  "rich-macos.cdx.json": {
+    "DIRECT": [
+      "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+      "rich@15.0.0 -> markdown-it-py@4.3.0",
+      "rich@15.0.0 -> pygments@2.21.0"
+    ],
+    "INDIRECT": [
+      "rich@15.0.0 -> mdurl@0.1.2"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "markdown-it-py@4.3.0",
+      "mdurl@0.1.2",
+      "pygments@2.21.0",
+      "rich@15.0.0"
+    ],
+    "root": "rich@15.0.0",
+    "sha256": "f6659b9dcbd936dc5f7bab84952e8965652a681b71c7b32f8a25b26870d3b463"
+  },
+  "rich-windows.cdx.json": {
+    "DIRECT": [
+      "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+      "rich@15.0.0 -> markdown-it-py@4.3.0",
+      "rich@15.0.0 -> pygments@2.21.0"
+    ],
+    "INDIRECT": [
+      "rich@15.0.0 -> mdurl@0.1.2"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "markdown-it-py@4.3.0",
+      "mdurl@0.1.2",
+      "pygments@2.21.0",
+      "rich@15.0.0"
+    ],
+    "root": "rich@15.0.0",
+    "sha256": "3211afee61ba2c4248244e3672a9bb112ad9e790366dc8762a06db11b0941c28"
+  },
+  "scikit-learn-linux.cdx.json": {
+    "DIRECT": [
+      "joblib@1.6.0 -> cloudpickle@3.1.3",
+      "scikit-learn@1.10.0 -> joblib@1.6.0",
+      "scikit-learn@1.10.0 -> narwhals@2.31.0",
+      "scikit-learn@1.10.0 -> numpy@2.5.5",
+      "scikit-learn@1.10.0 -> scipy@1.18.1",
+      "scikit-learn@1.10.0 -> threadpoolctl@3.8.0",
+      "scipy@1.18.1 -> numpy@2.5.5"
+    ],
+    "INDIRECT": [
+      "scikit-learn@1.10.0 -> cloudpickle@3.1.3",
+      "scikit-learn@1.10.0 -> numpy@2.5.5"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cloudpickle@3.1.3",
+      "joblib@1.6.0",
+      "narwhals@2.31.0",
+      "numpy@2.5.5",
+      "scikit-learn@1.10.0",
+      "scipy@1.18.1",
+      "threadpoolctl@3.8.0"
+    ],
+    "root": "scikit-learn@1.10.0",
+    "sha256": "e574e641890ad12effa368a1018522e5743fd580f7efb0237383ff3f71781435"
+  },
+  "scikit-learn-macos.cdx.json": {
+    "DIRECT": [
+      "joblib@1.6.0 -> cloudpickle@3.1.3",
+      "scikit-learn@1.10.0 -> joblib@1.6.0",
+      "scikit-learn@1.10.0 -> narwhals@2.31.0",
+      "scikit-learn@1.10.0 -> numpy@2.5.5",
+      "scikit-learn@1.10.0 -> scipy@1.18.1",
+      "scikit-learn@1.10.0 -> threadpoolctl@3.8.0",
+      "scipy@1.18.1 -> numpy@2.5.5"
+    ],
+    "INDIRECT": [
+      "scikit-learn@1.10.0 -> cloudpickle@3.1.3",
+      "scikit-learn@1.10.0 -> numpy@2.5.5"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cloudpickle@3.1.3",
+      "joblib@1.6.0",
+      "narwhals@2.31.0",
+      "numpy@2.5.5",
+      "scikit-learn@1.10.0",
+      "scipy@1.18.1",
+      "threadpoolctl@3.8.0"
+    ],
+    "root": "scikit-learn@1.10.0",
+    "sha256": "2fe25ee7219709cbb8758c5f23d6f944fbfc3585e1054173249a414affda8565"
+  },
+  "scikit-learn-windows.cdx.json": {
+    "DIRECT": [
+      "joblib@1.6.0 -> cloudpickle@3.1.3",
+      "scikit-learn@1.10.0 -> joblib@1.6.0",
+      "scikit-learn@1.10.0 -> narwhals@2.31.0",
+      "scikit-learn@1.10.0 -> numpy@2.5.5",
+      "scikit-learn@1.10.0 -> scipy@1.18.1",
+      "scikit-learn@1.10.0 -> threadpoolctl@3.8.0",
+      "scipy@1.18.1 -> numpy@2.5.5"
+    ],
+    "INDIRECT": [
+      "scikit-learn@1.10.0 -> cloudpickle@3.1.3",
+      "scikit-learn@1.10.0 -> numpy@2.5.5"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cloudpickle@3.1.3",
+      "joblib@1.6.0",
+      "narwhals@2.31.0",
+      "numpy@2.5.5",
+      "scikit-learn@1.10.0",
+      "scipy@1.18.1",
+      "threadpoolctl@3.8.0"
+    ],
+    "root": "scikit-learn@1.10.0",
+    "sha256": "76a244bdb6ae513f2e22b268e6a5ab05ab5e26336526644d92b8f4aca9f8f9af"
+  },
+  "scipy-linux.cdx.json": {
+    "DIRECT": [
+      "scipy@1.18.1 -> numpy@2.5.5"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5",
+      "scipy@1.18.1"
+    ],
+    "root": "scipy@1.18.1",
+    "sha256": "79ea7eb38685e217ff51cb521362db56f17a93da680c21ca7fb4752893ce4da0"
+  },
+  "scipy-macos.cdx.json": {
+    "DIRECT": [
+      "scipy@1.18.1 -> numpy@2.5.5"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5",
+      "scipy@1.18.1"
+    ],
+    "root": "scipy@1.18.1",
+    "sha256": "9da2b1e6c15608dfae82bc4282e99497ebb8ae57609ad154beee3b31041e4fcb"
+  },
+  "scipy-windows.cdx.json": {
+    "DIRECT": [
+      "scipy@1.18.1 -> numpy@2.5.5"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "numpy@2.5.5",
+      "scipy@1.18.1"
+    ],
+    "root": "scipy@1.18.1",
+    "sha256": "4a2ce8dd46681cee747518ac9970a24416928fb6f50ff16bd50c6f3527782afe"
+  },
+  "seaborn-linux.cdx.json": {
+    "DIRECT": [
+      "contourpy@1.4.0 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> contourpy@1.4.0",
+      "matplotlib@3.11.2 -> cycler@0.12.1",
+      "matplotlib@3.11.2 -> fonttools@4.69.1",
+      "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+      "matplotlib@3.11.2 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> packaging@26.4",
+      "matplotlib@3.11.2 -> pillow@13.0.0",
+      "matplotlib@3.11.2 -> pyparsing@3.3.3",
+      "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+      "pandas@3.1.2 -> numpy@2.5.5",
+      "pandas@3.1.2 -> python-dateutil@4.0.0",
+      "python-dateutil@4.0.0 -> tzdata@2026.6",
+      "seaborn@0.13.2 -> matplotlib@3.11.2",
+      "seaborn@0.13.2 -> numpy@2.5.5",
+      "seaborn@0.13.2 -> pandas@3.1.2"
+    ],
+    "INDIRECT": [
+      "seaborn@0.13.2 -> contourpy@1.4.0",
+      "seaborn@0.13.2 -> cycler@0.12.1",
+      "seaborn@0.13.2 -> fonttools@4.69.1",
+      "seaborn@0.13.2 -> kiwisolver@1.5.1",
+      "seaborn@0.13.2 -> numpy@2.5.5",
+      "seaborn@0.13.2 -> packaging@26.4",
+      "seaborn@0.13.2 -> pillow@13.0.0",
+      "seaborn@0.13.2 -> pyparsing@3.3.3",
+      "seaborn@0.13.2 -> python-dateutil@4.0.0",
+      "seaborn@0.13.2 -> tzdata@2026.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "contourpy@1.4.0",
+      "cycler@0.12.1",
+      "fonttools@4.69.1",
+      "kiwisolver@1.5.1",
+      "matplotlib@3.11.2",
+      "numpy@2.5.5",
+      "packaging@26.4",
+      "pandas@3.1.2",
+      "pillow@13.0.0",
+      "pyparsing@3.3.3",
+      "python-dateutil@4.0.0",
+      "seaborn@0.13.2",
+      "tzdata@2026.6"
+    ],
+    "root": "seaborn@0.13.2",
+    "sha256": "a5bc8805371d24e3b8c12ef0cae2a785a1afcf766a4dc71d33108ab30640e3dc"
+  },
+  "seaborn-macos.cdx.json": {
+    "DIRECT": [
+      "contourpy@1.4.0 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> contourpy@1.4.0",
+      "matplotlib@3.11.2 -> cycler@0.12.1",
+      "matplotlib@3.11.2 -> fonttools@4.69.1",
+      "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+      "matplotlib@3.11.2 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> packaging@26.4",
+      "matplotlib@3.11.2 -> pillow@13.0.0",
+      "matplotlib@3.11.2 -> pyparsing@3.3.3",
+      "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+      "pandas@3.1.2 -> numpy@2.5.5",
+      "pandas@3.1.2 -> python-dateutil@4.0.0",
+      "python-dateutil@4.0.0 -> tzdata@2026.6",
+      "seaborn@0.13.2 -> matplotlib@3.11.2",
+      "seaborn@0.13.2 -> numpy@2.5.5",
+      "seaborn@0.13.2 -> pandas@3.1.2"
+    ],
+    "INDIRECT": [
+      "seaborn@0.13.2 -> contourpy@1.4.0",
+      "seaborn@0.13.2 -> cycler@0.12.1",
+      "seaborn@0.13.2 -> fonttools@4.69.1",
+      "seaborn@0.13.2 -> kiwisolver@1.5.1",
+      "seaborn@0.13.2 -> numpy@2.5.5",
+      "seaborn@0.13.2 -> packaging@26.4",
+      "seaborn@0.13.2 -> pillow@13.0.0",
+      "seaborn@0.13.2 -> pyparsing@3.3.3",
+      "seaborn@0.13.2 -> python-dateutil@4.0.0",
+      "seaborn@0.13.2 -> tzdata@2026.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "contourpy@1.4.0",
+      "cycler@0.12.1",
+      "fonttools@4.69.1",
+      "kiwisolver@1.5.1",
+      "matplotlib@3.11.2",
+      "numpy@2.5.5",
+      "packaging@26.4",
+      "pandas@3.1.2",
+      "pillow@13.0.0",
+      "pyparsing@3.3.3",
+      "python-dateutil@4.0.0",
+      "seaborn@0.13.2",
+      "tzdata@2026.6"
+    ],
+    "root": "seaborn@0.13.2",
+    "sha256": "b16dc0172e3082ba8e09764cc4aa722cadf2558778e3f27b4564c73f24923f73"
+  },
+  "seaborn-windows.cdx.json": {
+    "DIRECT": [
+      "contourpy@1.4.0 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> contourpy@1.4.0",
+      "matplotlib@3.11.2 -> cycler@0.12.1",
+      "matplotlib@3.11.2 -> fonttools@4.69.1",
+      "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+      "matplotlib@3.11.2 -> numpy@2.5.5",
+      "matplotlib@3.11.2 -> packaging@26.4",
+      "matplotlib@3.11.2 -> pillow@13.0.0",
+      "matplotlib@3.11.2 -> pyparsing@3.3.3",
+      "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+      "pandas@3.1.2 -> numpy@2.5.5",
+      "pandas@3.1.2 -> python-dateutil@4.0.0",
+      "pandas@3.1.2 -> tzdata@2026.6",
+      "python-dateutil@4.0.0 -> tzdata@2026.6",
+      "seaborn@0.13.2 -> matplotlib@3.11.2",
+      "seaborn@0.13.2 -> numpy@2.5.5",
+      "seaborn@0.13.2 -> pandas@3.1.2"
+    ],
+    "INDIRECT": [
+      "seaborn@0.13.2 -> contourpy@1.4.0",
+      "seaborn@0.13.2 -> cycler@0.12.1",
+      "seaborn@0.13.2 -> fonttools@4.69.1",
+      "seaborn@0.13.2 -> kiwisolver@1.5.1",
+      "seaborn@0.13.2 -> numpy@2.5.5",
+      "seaborn@0.13.2 -> packaging@26.4",
+      "seaborn@0.13.2 -> pillow@13.0.0",
+      "seaborn@0.13.2 -> pyparsing@3.3.3",
+      "seaborn@0.13.2 -> python-dateutil@4.0.0",
+      "seaborn@0.13.2 -> tzdata@2026.6"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "contourpy@1.4.0",
+      "cycler@0.12.1",
+      "fonttools@4.69.1",
+      "kiwisolver@1.5.1",
+      "matplotlib@3.11.2",
+      "numpy@2.5.5",
+      "packaging@26.4",
+      "pandas@3.1.2",
+      "pillow@13.0.0",
+      "pyparsing@3.3.3",
+      "python-dateutil@4.0.0",
+      "seaborn@0.13.2",
+      "tzdata@2026.6"
+    ],
+    "root": "seaborn@0.13.2",
+    "sha256": "e007ea05dcc555522d667917241554cb6c38922c3e9e415f4b673b954c280be4"
+  },
+  "setuptools-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "setuptools@84.2.1"
+    ],
+    "root": "setuptools@84.2.1",
+    "sha256": "230379f7ee8f74c27617ac54a2aeaa49544371595eef0bb920465c55ad282fe0"
+  },
+  "setuptools-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "setuptools@84.2.1"
+    ],
+    "root": "setuptools@84.2.1",
+    "sha256": "15da93b3b2f6d5ac8e7c10e3f4a6e05032b31668bbf6f7342a87fbc036288c24"
+  },
+  "setuptools-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "setuptools@84.2.1"
+    ],
+    "root": "setuptools@84.2.1",
+    "sha256": "e2b59834f6e7d8a831176b7ff5d6f1cfa2c29e6b96fa6e875659086513db7cdc"
+  },
+  "six-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "six@1.17.0"
+    ],
+    "root": "six@1.17.0",
+    "sha256": "91bdc635724a2635d762157ada120b02c543ac98b953ae498d6c59a315fb3ec5"
+  },
+  "six-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "six@1.17.0"
+    ],
+    "root": "six@1.17.0",
+    "sha256": "770a59a25c418338aa9f269b95a0dc450ae22911fd370b060e8872ad8ca734a8"
+  },
+  "six-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "six@1.17.0"
+    ],
+    "root": "six@1.17.0",
+    "sha256": "f1e923f4dba55e6fb5e3d0ec381ecf8a04fadbf8249174f7c3e8b8bf0664116f"
+  },
+  "sphinx-rtd-theme-linux.cdx.json": {
+    "DIRECT": [
+      "jinja2@3.1.6 -> markupsafe@3.0.4",
+      "requests@2.34.2 -> certifi@2026.11.20",
+      "requests@2.34.2 -> charset-normalizer@3.5.3",
+      "requests@2.34.2 -> idna@3.22",
+      "requests@2.34.2 -> urllib3@2.8.0",
+      "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+      "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jquery@4.1",
+      "sphinx@9.2.0 -> alabaster@1.0.0",
+      "sphinx@9.2.0 -> babel@2.19.0",
+      "sphinx@9.2.0 -> docutils@0.22.4",
+      "sphinx@9.2.0 -> imagesize@2.0.1",
+      "sphinx@9.2.0 -> jinja2@3.1.6",
+      "sphinx@9.2.0 -> packaging@26.4",
+      "sphinx@9.2.0 -> pygments@2.21.0",
+      "sphinx@9.2.0 -> requests@2.34.2",
+      "sphinx@9.2.0 -> roman-numerals@4.1.0",
+      "sphinx@9.2.0 -> snowballstemmer@3.2.1",
+      "sphinx@9.2.0 -> sphinxcontrib-applehelp@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-devhelp@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-htmlhelp@2.1.0",
+      "sphinx@9.2.0 -> sphinxcontrib-jsmath@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-qthelp@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-serializinghtml@2.0.0",
+      "sphinxcontrib-jquery@4.1 -> sphinx@9.2.0"
+    ],
+    "INDIRECT": [
+      "sphinx-rtd-theme@3.1.0 -> alabaster@1.0.0",
+      "sphinx-rtd-theme@3.1.0 -> babel@2.19.0",
+      "sphinx-rtd-theme@3.1.0 -> certifi@2026.11.20",
+      "sphinx-rtd-theme@3.1.0 -> charset-normalizer@3.5.3",
+      "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+      "sphinx-rtd-theme@3.1.0 -> idna@3.22",
+      "sphinx-rtd-theme@3.1.0 -> imagesize@2.0.1",
+      "sphinx-rtd-theme@3.1.0 -> jinja2@3.1.6",
+      "sphinx-rtd-theme@3.1.0 -> markupsafe@3.0.4",
+      "sphinx-rtd-theme@3.1.0 -> packaging@26.4",
+      "sphinx-rtd-theme@3.1.0 -> pygments@2.21.0",
+      "sphinx-rtd-theme@3.1.0 -> requests@2.34.2",
+      "sphinx-rtd-theme@3.1.0 -> roman-numerals@4.1.0",
+      "sphinx-rtd-theme@3.1.0 -> snowballstemmer@3.2.1",
+      "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-applehelp@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-devhelp@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-htmlhelp@2.1.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jsmath@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-qthelp@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-serializinghtml@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> urllib3@2.8.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "alabaster@1.0.0",
+      "babel@2.19.0",
+      "certifi@2026.11.20",
+      "charset-normalizer@3.5.3",
+      "docutils@0.22.4",
+      "idna@3.22",
+      "imagesize@2.0.1",
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4",
+      "packaging@26.4",
+      "pygments@2.21.0",
+      "requests@2.34.2",
+      "roman-numerals@4.1.0",
+      "snowballstemmer@3.2.1",
+      "sphinx-rtd-theme@3.1.0",
+      "sphinx@9.2.0",
+      "sphinxcontrib-applehelp@2.0.0",
+      "sphinxcontrib-devhelp@2.0.0",
+      "sphinxcontrib-htmlhelp@2.1.0",
+      "sphinxcontrib-jquery@4.1",
+      "sphinxcontrib-jsmath@2.0.0",
+      "sphinxcontrib-qthelp@2.0.0",
+      "sphinxcontrib-serializinghtml@2.0.0",
+      "urllib3@2.8.0"
+    ],
+    "root": "sphinx-rtd-theme@3.1.0",
+    "sha256": "e0ce097441d13893072ef3c9dbd2d4be239d159f9182473897fbb6eb3c099526"
+  },
+  "sphinx-rtd-theme-macos.cdx.json": {
+    "DIRECT": [
+      "jinja2@3.1.6 -> markupsafe@3.0.4",
+      "requests@2.34.2 -> certifi@2026.11.20",
+      "requests@2.34.2 -> charset-normalizer@3.5.3",
+      "requests@2.34.2 -> idna@3.22",
+      "requests@2.34.2 -> urllib3@2.8.0",
+      "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+      "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jquery@4.1",
+      "sphinx@9.2.0 -> alabaster@1.0.0",
+      "sphinx@9.2.0 -> babel@2.19.0",
+      "sphinx@9.2.0 -> docutils@0.22.4",
+      "sphinx@9.2.0 -> imagesize@2.0.1",
+      "sphinx@9.2.0 -> jinja2@3.1.6",
+      "sphinx@9.2.0 -> packaging@26.4",
+      "sphinx@9.2.0 -> pygments@2.21.0",
+      "sphinx@9.2.0 -> requests@2.34.2",
+      "sphinx@9.2.0 -> roman-numerals@4.1.0",
+      "sphinx@9.2.0 -> snowballstemmer@3.2.1",
+      "sphinx@9.2.0 -> sphinxcontrib-applehelp@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-devhelp@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-htmlhelp@2.1.0",
+      "sphinx@9.2.0 -> sphinxcontrib-jsmath@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-qthelp@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-serializinghtml@2.0.0",
+      "sphinxcontrib-jquery@4.1 -> sphinx@9.2.0"
+    ],
+    "INDIRECT": [
+      "sphinx-rtd-theme@3.1.0 -> alabaster@1.0.0",
+      "sphinx-rtd-theme@3.1.0 -> babel@2.19.0",
+      "sphinx-rtd-theme@3.1.0 -> certifi@2026.11.20",
+      "sphinx-rtd-theme@3.1.0 -> charset-normalizer@3.5.3",
+      "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+      "sphinx-rtd-theme@3.1.0 -> idna@3.22",
+      "sphinx-rtd-theme@3.1.0 -> imagesize@2.0.1",
+      "sphinx-rtd-theme@3.1.0 -> jinja2@3.1.6",
+      "sphinx-rtd-theme@3.1.0 -> markupsafe@3.0.4",
+      "sphinx-rtd-theme@3.1.0 -> packaging@26.4",
+      "sphinx-rtd-theme@3.1.0 -> pygments@2.21.0",
+      "sphinx-rtd-theme@3.1.0 -> requests@2.34.2",
+      "sphinx-rtd-theme@3.1.0 -> roman-numerals@4.1.0",
+      "sphinx-rtd-theme@3.1.0 -> snowballstemmer@3.2.1",
+      "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-applehelp@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-devhelp@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-htmlhelp@2.1.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jsmath@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-qthelp@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-serializinghtml@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> urllib3@2.8.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "alabaster@1.0.0",
+      "babel@2.19.0",
+      "certifi@2026.11.20",
+      "charset-normalizer@3.5.3",
+      "docutils@0.22.4",
+      "idna@3.22",
+      "imagesize@2.0.1",
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4",
+      "packaging@26.4",
+      "pygments@2.21.0",
+      "requests@2.34.2",
+      "roman-numerals@4.1.0",
+      "snowballstemmer@3.2.1",
+      "sphinx-rtd-theme@3.1.0",
+      "sphinx@9.2.0",
+      "sphinxcontrib-applehelp@2.0.0",
+      "sphinxcontrib-devhelp@2.0.0",
+      "sphinxcontrib-htmlhelp@2.1.0",
+      "sphinxcontrib-jquery@4.1",
+      "sphinxcontrib-jsmath@2.0.0",
+      "sphinxcontrib-qthelp@2.0.0",
+      "sphinxcontrib-serializinghtml@2.0.0",
+      "urllib3@2.8.0"
+    ],
+    "root": "sphinx-rtd-theme@3.1.0",
+    "sha256": "d74ccdf914a908480e1241a41b8cb82ee2b343777d540ed7923ae9d3b7d7b019"
+  },
+  "sphinx-rtd-theme-windows.cdx.json": {
+    "DIRECT": [
+      "jinja2@3.1.6 -> markupsafe@3.0.4",
+      "requests@2.34.2 -> certifi@2026.11.20",
+      "requests@2.34.2 -> charset-normalizer@3.5.3",
+      "requests@2.34.2 -> idna@3.22",
+      "requests@2.34.2 -> urllib3@2.8.0",
+      "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+      "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jquery@4.1",
+      "sphinx@9.2.0 -> alabaster@1.0.0",
+      "sphinx@9.2.0 -> babel@2.19.0",
+      "sphinx@9.2.0 -> colorama@0.4.6",
+      "sphinx@9.2.0 -> docutils@0.22.4",
+      "sphinx@9.2.0 -> imagesize@2.0.1",
+      "sphinx@9.2.0 -> jinja2@3.1.6",
+      "sphinx@9.2.0 -> packaging@26.4",
+      "sphinx@9.2.0 -> pygments@2.21.0",
+      "sphinx@9.2.0 -> requests@2.34.2",
+      "sphinx@9.2.0 -> roman-numerals@4.1.0",
+      "sphinx@9.2.0 -> snowballstemmer@3.2.1",
+      "sphinx@9.2.0 -> sphinxcontrib-applehelp@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-devhelp@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-htmlhelp@2.1.0",
+      "sphinx@9.2.0 -> sphinxcontrib-jsmath@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-qthelp@2.0.0",
+      "sphinx@9.2.0 -> sphinxcontrib-serializinghtml@2.0.0",
+      "sphinxcontrib-jquery@4.1 -> sphinx@9.2.0"
+    ],
+    "INDIRECT": [
+      "sphinx-rtd-theme@3.1.0 -> alabaster@1.0.0",
+      "sphinx-rtd-theme@3.1.0 -> babel@2.19.0",
+      "sphinx-rtd-theme@3.1.0 -> certifi@2026.11.20",
+      "sphinx-rtd-theme@3.1.0 -> charset-normalizer@3.5.3",
+      "sphinx-rtd-theme@3.1.0 -> colorama@0.4.6",
+      "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+      "sphinx-rtd-theme@3.1.0 -> idna@3.22",
+      "sphinx-rtd-theme@3.1.0 -> imagesize@2.0.1",
+      "sphinx-rtd-theme@3.1.0 -> jinja2@3.1.6",
+      "sphinx-rtd-theme@3.1.0 -> markupsafe@3.0.4",
+      "sphinx-rtd-theme@3.1.0 -> packaging@26.4",
+      "sphinx-rtd-theme@3.1.0 -> pygments@2.21.0",
+      "sphinx-rtd-theme@3.1.0 -> requests@2.34.2",
+      "sphinx-rtd-theme@3.1.0 -> roman-numerals@4.1.0",
+      "sphinx-rtd-theme@3.1.0 -> snowballstemmer@3.2.1",
+      "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-applehelp@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-devhelp@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-htmlhelp@2.1.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jsmath@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-qthelp@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-serializinghtml@2.0.0",
+      "sphinx-rtd-theme@3.1.0 -> urllib3@2.8.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "alabaster@1.0.0",
+      "babel@2.19.0",
+      "certifi@2026.11.20",
+      "charset-normalizer@3.5.3",
+      "colorama@0.4.6",
+      "docutils@0.22.4",
+      "idna@3.22",
+      "imagesize@2.0.1",
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4",
+      "packaging@26.4",
+      "pygments@2.21.0",
+      "requests@2.34.2",
+      "roman-numerals@4.1.0",
+      "snowballstemmer@3.2.1",
+      "sphinx-rtd-theme@3.1.0",
+      "sphinx@9.2.0",
+      "sphinxcontrib-applehelp@2.0.0",
+      "sphinxcontrib-devhelp@2.0.0",
+      "sphinxcontrib-htmlhelp@2.1.0",
+      "sphinxcontrib-jquery@4.1",
+      "sphinxcontrib-jsmath@2.0.0",
+      "sphinxcontrib-qthelp@2.0.0",
+      "sphinxcontrib-serializinghtml@2.0.0",
+      "urllib3@2.8.0"
+    ],
+    "root": "sphinx-rtd-theme@3.1.0",
+    "sha256": "0db20be8d6da10efcca37ab97e1c57a0b9305799d5f1ff223d780c96e838f4eb"
+  },
+  "sqlalchemy-linux.cdx.json": {
+    "DIRECT": [
+      "sqlalchemy@2.1.10 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "sqlalchemy@2.1.10",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "sqlalchemy@2.1.10",
+    "sha256": "0972f77e631100b9a784385be3a0adf021d460e4292f296f5b034d2d9bb42d96"
+  },
+  "sqlalchemy-macos.cdx.json": {
+    "DIRECT": [
+      "sqlalchemy@2.1.10 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "sqlalchemy@2.1.10",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "sqlalchemy@2.1.10",
+    "sha256": "5985408e3d854cece559b85a079d57f718db7d255e65b3fbd0d5c69b09beb7ee"
+  },
+  "sqlalchemy-windows.cdx.json": {
+    "DIRECT": [
+      "sqlalchemy@2.1.10 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "sqlalchemy@2.1.10",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "sqlalchemy@2.1.10",
+    "sha256": "7d41a160a62b4143ee323385fe6c1d018f21ad8107eb958a171f3049f9f5d5a1"
+  },
+  "torch-linux.cdx.json": {
+    "DIRECT": [
+      "cuda-bindings@13.5.1 -> cuda-pathfinder@1.9.1",
+      "cuda-toolkit@13.2.2 -> nvidia-cublas@13.4.1.3",
+      "cuda-toolkit@13.2.2 -> nvidia-cuda-cupti@13.2.86",
+      "cuda-toolkit@13.2.2 -> nvidia-cuda-nvrtc@13.2.86",
+      "cuda-toolkit@13.2.2 -> nvidia-cuda-runtime@13.2.86",
+      "cuda-toolkit@13.2.2 -> nvidia-cufft@12.2.0.57",
+      "cuda-toolkit@13.2.2 -> nvidia-cufile@1.17.1.22",
+      "cuda-toolkit@13.2.2 -> nvidia-cusolver@12.2.0.11",
+      "cuda-toolkit@13.2.2 -> nvidia-cusparse@12.7.10.12",
+      "cuda-toolkit@13.2.2 -> nvidia-nvjitlink@13.5.79",
+      "cuda-toolkit@13.2.2 -> nvidia-nvtx@13.2.86",
+      "jinja2@3.1.6 -> markupsafe@3.0.4",
+      "nvidia-cublas@13.4.1.3 -> nvidia-cuda-nvrtc@13.2.86",
+      "nvidia-cudnn-cu13@9.26.0.51 -> nvidia-cublas@13.4.1.3",
+      "nvidia-cufft@12.2.0.57 -> nvidia-nvjitlink@13.5.79",
+      "nvidia-cusolver@12.2.0.11 -> nvidia-cublas@13.4.1.3",
+      "nvidia-cusolver@12.2.0.11 -> nvidia-cusparse@12.7.10.12",
+      "nvidia-cusolver@12.2.0.11 -> nvidia-nvjitlink@13.5.79",
+      "nvidia-cusparse@12.7.10.12 -> nvidia-nvjitlink@13.5.79",
+      "nvidia-nvshmem-cu13@3.7.2 -> nvidia-cuda-cccl@13.3.5.0.6",
+      "sympy@1.14.0 -> mpmath@1.3.0",
+      "torch@2.15.0 -> cuda-bindings@13.5.1",
+      "torch@2.15.0 -> cuda-toolkit@13.2.2",
+      "torch@2.15.0 -> filelock@4.5.3",
+      "torch@2.15.0 -> fsspec@2026.9.0",
+      "torch@2.15.0 -> jinja2@3.1.6",
+      "torch@2.15.0 -> networkx@3.7",
+      "torch@2.15.0 -> nvidia-cudnn-cu13@9.26.0.51",
+      "torch@2.15.0 -> nvidia-cusparselt-cu13@0.8.1",
+      "torch@2.15.0 -> nvidia-nccl-cu13@2.30.7",
+      "torch@2.15.0 -> nvidia-nvshmem-cu13@3.7.2",
+      "torch@2.15.0 -> setuptools@84.2.1",
+      "torch@2.15.0 -> sympy@1.14.0",
+      "torch@2.15.0 -> triton@3.9.0",
+      "torch@2.15.0 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "torch@2.15.0 -> cuda-pathfinder@1.9.1",
+      "torch@2.15.0 -> markupsafe@3.0.4",
+      "torch@2.15.0 -> mpmath@1.3.0",
+      "torch@2.15.0 -> nvidia-cublas@13.4.1.3",
+      "torch@2.15.0 -> nvidia-cuda-cccl@13.3.5.0.6",
+      "torch@2.15.0 -> nvidia-cuda-cupti@13.2.86",
+      "torch@2.15.0 -> nvidia-cuda-nvrtc@13.2.86",
+      "torch@2.15.0 -> nvidia-cuda-runtime@13.2.86",
+      "torch@2.15.0 -> nvidia-cufft@12.2.0.57",
+      "torch@2.15.0 -> nvidia-cufile@1.17.1.22",
+      "torch@2.15.0 -> nvidia-cusolver@12.2.0.11",
+      "torch@2.15.0 -> nvidia-cusparse@12.7.10.12",
+      "torch@2.15.0 -> nvidia-nvjitlink@13.5.79",
+      "torch@2.15.0 -> nvidia-nvtx@13.2.86"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cuda-bindings@13.5.1",
+      "cuda-pathfinder@1.9.1",
+      "cuda-toolkit@13.2.2",
+      "filelock@4.5.3",
+      "fsspec@2026.9.0",
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4",
+      "mpmath@1.3.0",
+      "networkx@3.7",
+      "nvidia-cublas@13.4.1.3",
+      "nvidia-cuda-cccl@13.3.5.0.6",
+      "nvidia-cuda-cupti@13.2.86",
+      "nvidia-cuda-nvrtc@13.2.86",
+      "nvidia-cuda-runtime@13.2.86",
+      "nvidia-cudnn-cu13@9.26.0.51",
+      "nvidia-cufft@12.2.0.57",
+      "nvidia-cufile@1.17.1.22",
+      "nvidia-cusolver@12.2.0.11",
+      "nvidia-cusparse@12.7.10.12",
+      "nvidia-cusparselt-cu13@0.8.1",
+      "nvidia-nccl-cu13@2.30.7",
+      "nvidia-nvjitlink@13.5.79",
+      "nvidia-nvshmem-cu13@3.7.2",
+      "nvidia-nvtx@13.2.86",
+      "setuptools@84.2.1",
+      "sympy@1.14.0",
+      "torch@2.15.0",
+      "triton@3.9.0",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "torch@2.15.0",
+    "sha256": "8f5b89ecc570352d3cad9cf69f98d3bab46dd3c11a8f5b1f7e6be88af0fd2cf0"
+  },
+  "torch-macos.cdx.json": {
+    "DIRECT": [
+      "jinja2@3.1.6 -> markupsafe@3.0.4",
+      "sympy@1.14.0 -> mpmath@1.3.0",
+      "torch@2.15.0 -> filelock@4.5.3",
+      "torch@2.15.0 -> fsspec@2026.9.0",
+      "torch@2.15.0 -> jinja2@3.1.6",
+      "torch@2.15.0 -> networkx@3.7",
+      "torch@2.15.0 -> setuptools@84.2.1",
+      "torch@2.15.0 -> sympy@1.14.0",
+      "torch@2.15.0 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "torch@2.15.0 -> markupsafe@3.0.4",
+      "torch@2.15.0 -> mpmath@1.3.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "filelock@4.5.3",
+      "fsspec@2026.9.0",
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4",
+      "mpmath@1.3.0",
+      "networkx@3.7",
+      "setuptools@84.2.1",
+      "sympy@1.14.0",
+      "torch@2.15.0",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "torch@2.15.0",
+    "sha256": "ae0eddec9837071bce17ff5a793cc834dad7406c05edf2ea38a43181b0b263c2"
+  },
+  "torch-windows.cdx.json": {
+    "DIRECT": [
+      "jinja2@3.1.6 -> markupsafe@3.0.4",
+      "sympy@1.14.0 -> mpmath@1.3.0",
+      "torch@2.15.0 -> filelock@4.5.3",
+      "torch@2.15.0 -> fsspec@2026.9.0",
+      "torch@2.15.0 -> jinja2@3.1.6",
+      "torch@2.15.0 -> networkx@3.7",
+      "torch@2.15.0 -> setuptools@84.2.1",
+      "torch@2.15.0 -> sympy@1.14.0",
+      "torch@2.15.0 -> typing-extensions@4.16.0"
+    ],
+    "INDIRECT": [
+      "torch@2.15.0 -> markupsafe@3.0.4",
+      "torch@2.15.0 -> mpmath@1.3.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "filelock@4.5.3",
+      "fsspec@2026.9.0",
+      "jinja2@3.1.6",
+      "markupsafe@3.0.4",
+      "mpmath@1.3.0",
+      "networkx@3.7",
+      "setuptools@84.2.1",
+      "sympy@1.14.0",
+      "torch@2.15.0",
+      "typing-extensions@4.16.0"
+    ],
+    "root": "torch@2.15.0",
+    "sha256": "1c1e52254208faee22847185b15eed1376e6358990b4924ea665f6af7833d3fd"
+  },
+  "tox-linux.cdx.json": {
+    "DIRECT": [
+      "pyproject-api@1.14.0 -> packaging@26.4",
+      "python-discovery@1.9.12 -> filelock@4.5.3",
+      "tox@4.68.3 -> cachetools@8.0.5",
+      "tox@4.68.3 -> colorama@0.4.6",
+      "tox@4.68.3 -> filelock@4.5.3",
+      "tox@4.68.3 -> packaging@26.4",
+      "tox@4.68.3 -> platformdirs@4.14.10",
+      "tox@4.68.3 -> pluggy@1.7.0",
+      "tox@4.68.3 -> pyproject-api@1.14.0",
+      "tox@4.68.3 -> python-discovery@1.9.12",
+      "tox@4.68.3 -> tomli-w@1.2.0",
+      "tox@4.68.3 -> virtualenv@21.17.5",
+      "virtualenv@21.17.5 -> distlib@0.4.5",
+      "virtualenv@21.17.5 -> filelock@4.5.3",
+      "virtualenv@21.17.5 -> packaging@26.4",
+      "virtualenv@21.17.5 -> platformdirs@4.14.10",
+      "virtualenv@21.17.5 -> python-discovery@1.9.12"
+    ],
+    "INDIRECT": [
+      "tox@4.68.3 -> distlib@0.4.5",
+      "tox@4.68.3 -> filelock@4.5.3",
+      "tox@4.68.3 -> packaging@26.4",
+      "tox@4.68.3 -> platformdirs@4.14.10",
+      "tox@4.68.3 -> python-discovery@1.9.12"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cachetools@8.0.5",
+      "colorama@0.4.6",
+      "distlib@0.4.5",
+      "filelock@4.5.3",
+      "packaging@26.4",
+      "platformdirs@4.14.10",
+      "pluggy@1.7.0",
+      "pyproject-api@1.14.0",
+      "python-discovery@1.9.12",
+      "tomli-w@1.2.0",
+      "tox@4.68.3",
+      "virtualenv@21.17.5"
+    ],
+    "root": "tox@4.68.3",
+    "sha256": "53c12b1049ad944bc5b9f1fda7455525820126a56299630d59bdb4e72c181830"
+  },
+  "tox-macos.cdx.json": {
+    "DIRECT": [
+      "pyproject-api@1.14.0 -> packaging@26.4",
+      "python-discovery@1.9.12 -> filelock@4.5.3",
+      "tox@4.68.3 -> cachetools@8.0.5",
+      "tox@4.68.3 -> colorama@0.4.6",
+      "tox@4.68.3 -> filelock@4.5.3",
+      "tox@4.68.3 -> packaging@26.4",
+      "tox@4.68.3 -> platformdirs@4.14.10",
+      "tox@4.68.3 -> pluggy@1.7.0",
+      "tox@4.68.3 -> pyproject-api@1.14.0",
+      "tox@4.68.3 -> python-discovery@1.9.12",
+      "tox@4.68.3 -> tomli-w@1.2.0",
+      "tox@4.68.3 -> virtualenv@21.17.5",
+      "virtualenv@21.17.5 -> distlib@0.4.5",
+      "virtualenv@21.17.5 -> filelock@4.5.3",
+      "virtualenv@21.17.5 -> packaging@26.4",
+      "virtualenv@21.17.5 -> platformdirs@4.14.10",
+      "virtualenv@21.17.5 -> python-discovery@1.9.12"
+    ],
+    "INDIRECT": [
+      "tox@4.68.3 -> distlib@0.4.5",
+      "tox@4.68.3 -> filelock@4.5.3",
+      "tox@4.68.3 -> packaging@26.4",
+      "tox@4.68.3 -> platformdirs@4.14.10",
+      "tox@4.68.3 -> python-discovery@1.9.12"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cachetools@8.0.5",
+      "colorama@0.4.6",
+      "distlib@0.4.5",
+      "filelock@4.5.3",
+      "packaging@26.4",
+      "platformdirs@4.14.10",
+      "pluggy@1.7.0",
+      "pyproject-api@1.14.0",
+      "python-discovery@1.9.12",
+      "tomli-w@1.2.0",
+      "tox@4.68.3",
+      "virtualenv@21.17.5"
+    ],
+    "root": "tox@4.68.3",
+    "sha256": "135e185808e6c0647686f5d66aba3b04a76f7e9bce337dbd89d993fae2a78cbd"
+  },
+  "tox-windows.cdx.json": {
+    "DIRECT": [
+      "pyproject-api@1.14.0 -> packaging@26.4",
+      "python-discovery@1.9.12 -> filelock@4.5.3",
+      "tox@4.68.3 -> cachetools@8.0.5",
+      "tox@4.68.3 -> colorama@0.4.6",
+      "tox@4.68.3 -> filelock@4.5.3",
+      "tox@4.68.3 -> packaging@26.4",
+      "tox@4.68.3 -> platformdirs@4.14.10",
+      "tox@4.68.3 -> pluggy@1.7.0",
+      "tox@4.68.3 -> pyproject-api@1.14.0",
+      "tox@4.68.3 -> python-discovery@1.9.12",
+      "tox@4.68.3 -> tomli-w@1.2.0",
+      "tox@4.68.3 -> virtualenv@21.17.5",
+      "virtualenv@21.17.5 -> distlib@0.4.5",
+      "virtualenv@21.17.5 -> filelock@4.5.3",
+      "virtualenv@21.17.5 -> packaging@26.4",
+      "virtualenv@21.17.5 -> platformdirs@4.14.10",
+      "virtualenv@21.17.5 -> python-discovery@1.9.12"
+    ],
+    "INDIRECT": [
+      "tox@4.68.3 -> distlib@0.4.5",
+      "tox@4.68.3 -> filelock@4.5.3",
+      "tox@4.68.3 -> packaging@26.4",
+      "tox@4.68.3 -> platformdirs@4.14.10",
+      "tox@4.68.3 -> python-discovery@1.9.12"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "cachetools@8.0.5",
+      "colorama@0.4.6",
+      "distlib@0.4.5",
+      "filelock@4.5.3",
+      "packaging@26.4",
+      "platformdirs@4.14.10",
+      "pluggy@1.7.0",
+      "pyproject-api@1.14.0",
+      "python-discovery@1.9.12",
+      "tomli-w@1.2.0",
+      "tox@4.68.3",
+      "virtualenv@21.17.5"
+    ],
+    "root": "tox@4.68.3",
+    "sha256": "e49d678b43068c5f5b8d5156a7fe799efbd95c7d66f711847d859541bd27e75f"
+  },
+  "tqdm-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "tqdm@4.70.1"
+    ],
+    "root": "tqdm@4.70.1",
+    "sha256": "767d3680398014e89d24bddeaf102843004c56f7b49358a14e2d70c88c9b671a"
+  },
+  "tqdm-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "tqdm@4.70.1"
+    ],
+    "root": "tqdm@4.70.1",
+    "sha256": "7fc808c223e58f7bc3da4476815d488cd210c347fb2edf821a5756e263d1772a"
+  },
+  "tqdm-windows.cdx.json": {
+    "DIRECT": [
+      "tqdm@4.70.1 -> colorama@0.4.6"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "colorama@0.4.6",
+      "tqdm@4.70.1"
+    ],
+    "root": "tqdm@4.70.1",
+    "sha256": "7542c14d506e22c713bd28510e29c96908f62c19cdcca0f7b45654c2a716ed2c"
+  },
+  "twine-linux.cdx.json": {
+    "DIRECT": [
+      "cffi@2.1.1 -> pycparser@3.12",
+      "cryptography@51.0.1 -> cffi@2.1.1",
+      "id@1.6.1 -> urllib3@2.8.0",
+      "jaraco-classes@3.4.0 -> more-itertools@11.2.1",
+      "jaraco-functools@4.6.0 -> more-itertools@11.2.1",
+      "keyring@25.7.0 -> jaraco-classes@3.4.0",
+      "keyring@25.7.0 -> jaraco-context@6.1.2",
+      "keyring@25.7.0 -> jaraco-functools@4.6.0",
+      "keyring@25.7.0 -> jeepney@0.9.0",
+      "keyring@25.7.0 -> secretstorage@3.5.0",
+      "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+      "readme-renderer@46.0 -> docutils@0.23.1",
+      "readme-renderer@46.0 -> nh3@0.3.8",
+      "readme-renderer@46.0 -> pygments@2.21.0",
+      "requests-toolbelt@1.0.0 -> requests@2.34.2",
+      "requests@2.34.2 -> certifi@2026.11.20",
+      "requests@2.34.2 -> charset-normalizer@3.5.3",
+      "requests@2.34.2 -> idna@3.22",
+      "requests@2.34.2 -> urllib3@2.8.0",
+      "rich@15.0.0 -> markdown-it-py@4.3.0",
+      "rich@15.0.0 -> pygments@2.21.0",
+      "secretstorage@3.5.0 -> cryptography@51.0.1",
+      "secretstorage@3.5.0 -> jeepney@0.9.0",
+      "twine@7.0.0 -> id@1.6.1",
+      "twine@7.0.0 -> keyring@25.7.0",
+      "twine@7.0.0 -> packaging@26.4",
+      "twine@7.0.0 -> readme-renderer@46.0",
+      "twine@7.0.0 -> requests-toolbelt@1.0.0",
+      "twine@7.0.0 -> requests@2.34.2",
+      "twine@7.0.0 -> rfc3986@2.0.0",
+      "twine@7.0.0 -> rich@15.0.0",
+      "twine@7.0.0 -> urllib3@2.8.0"
+    ],
+    "INDIRECT": [
+      "twine@7.0.0 -> certifi@2026.11.20",
+      "twine@7.0.0 -> cffi@2.1.1",
+      "twine@7.0.0 -> charset-normalizer@3.5.3",
+      "twine@7.0.0 -> cryptography@51.0.1",
+      "twine@7.0.0 -> docutils@0.23.1",
+      "twine@7.0.0 -> idna@3.22",
+      "twine@7.0.0 -> jaraco-classes@3.4.0",
+      "twine@7.0.0 -> jaraco-context@6.1.2",
+      "twine@7.0.0 -> jaraco-functools@4.6.0",
+      "twine@7.0.0 -> jeepney@0.9.0",
+      "twine@7.0.0 -> markdown-it-py@4.3.0",
+      "twine@7.0.0 -> mdurl@0.1.2",
+      "twine@7.0.0 -> more-itertools@11.2.1",
+      "twine@7.0.0 -> nh3@0.3.8",
+      "twine@7.0.0 -> pycparser@3.12",
+      "twine@7.0.0 -> pygments@2.21.0",
+      "twine@7.0.0 -> requests@2.34.2",
+      "twine@7.0.0 -> secretstorage@3.5.0",
+      "twine@7.0.0 -> urllib3@2.8.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "certifi@2026.11.20",
+      "cffi@2.1.1",
+      "charset-normalizer@3.5.3",
+      "cryptography@51.0.1",
+      "docutils@0.23.1",
+      "id@1.6.1",
+      "idna@3.22",
+      "jaraco-classes@3.4.0",
+      "jaraco-context@6.1.2",
+      "jaraco-functools@4.6.0",
+      "jeepney@0.9.0",
+      "keyring@25.7.0",
+      "markdown-it-py@4.3.0",
+      "mdurl@0.1.2",
+      "more-itertools@11.2.1",
+      "nh3@0.3.8",
+      "packaging@26.4",
+      "pycparser@3.12",
+      "pygments@2.21.0",
+      "readme-renderer@46.0",
+      "requests-toolbelt@1.0.0",
+      "requests@2.34.2",
+      "rfc3986@2.0.0",
+      "rich@15.0.0",
+      "secretstorage@3.5.0",
+      "twine@7.0.0",
+      "urllib3@2.8.0"
+    ],
+    "root": "twine@7.0.0",
+    "sha256": "e1329618e4202959b64495710f7c47c48cfd48e0d99cd45cfa7308a77c15dd7a"
+  },
+  "twine-macos.cdx.json": {
+    "DIRECT": [
+      "id@1.6.1 -> urllib3@2.8.0",
+      "jaraco-classes@3.4.0 -> more-itertools@11.2.1",
+      "jaraco-functools@4.6.0 -> more-itertools@11.2.1",
+      "keyring@25.7.0 -> jaraco-classes@3.4.0",
+      "keyring@25.7.0 -> jaraco-context@6.1.2",
+      "keyring@25.7.0 -> jaraco-functools@4.6.0",
+      "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+      "readme-renderer@46.0 -> docutils@0.23.1",
+      "readme-renderer@46.0 -> nh3@0.3.8",
+      "readme-renderer@46.0 -> pygments@2.21.0",
+      "requests-toolbelt@1.0.0 -> requests@2.34.2",
+      "requests@2.34.2 -> certifi@2026.11.20",
+      "requests@2.34.2 -> charset-normalizer@3.5.3",
+      "requests@2.34.2 -> idna@3.22",
+      "requests@2.34.2 -> urllib3@2.8.0",
+      "rich@15.0.0 -> markdown-it-py@4.3.0",
+      "rich@15.0.0 -> pygments@2.21.0",
+      "twine@7.0.0 -> id@1.6.1",
+      "twine@7.0.0 -> keyring@25.7.0",
+      "twine@7.0.0 -> packaging@26.4",
+      "twine@7.0.0 -> readme-renderer@46.0",
+      "twine@7.0.0 -> requests-toolbelt@1.0.0",
+      "twine@7.0.0 -> requests@2.34.2",
+      "twine@7.0.0 -> rfc3986@2.0.0",
+      "twine@7.0.0 -> rich@15.0.0",
+      "twine@7.0.0 -> urllib3@2.8.0"
+    ],
+    "INDIRECT": [
+      "twine@7.0.0 -> certifi@2026.11.20",
+      "twine@7.0.0 -> charset-normalizer@3.5.3",
+      "twine@7.0.0 -> docutils@0.23.1",
+      "twine@7.0.0 -> idna@3.22",
+      "twine@7.0.0 -> jaraco-classes@3.4.0",
+      "twine@7.0.0 -> jaraco-context@6.1.2",
+      "twine@7.0.0 -> jaraco-functools@4.6.0",
+      "twine@7.0.0 -> markdown-it-py@4.3.0",
+      "twine@7.0.0 -> mdurl@0.1.2",
+      "twine@7.0.0 -> more-itertools@11.2.1",
+      "twine@7.0.0 -> nh3@0.3.8",
+      "twine@7.0.0 -> pygments@2.21.0",
+      "twine@7.0.0 -> requests@2.34.2",
+      "twine@7.0.0 -> urllib3@2.8.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "certifi@2026.11.20",
+      "charset-normalizer@3.5.3",
+      "docutils@0.23.1",
+      "id@1.6.1",
+      "idna@3.22",
+      "jaraco-classes@3.4.0",
+      "jaraco-context@6.1.2",
+      "jaraco-functools@4.6.0",
+      "keyring@25.7.0",
+      "markdown-it-py@4.3.0",
+      "mdurl@0.1.2",
+      "more-itertools@11.2.1",
+      "nh3@0.3.8",
+      "packaging@26.4",
+      "pygments@2.21.0",
+      "readme-renderer@46.0",
+      "requests-toolbelt@1.0.0",
+      "requests@2.34.2",
+      "rfc3986@2.0.0",
+      "rich@15.0.0",
+      "twine@7.0.0",
+      "urllib3@2.8.0"
+    ],
+    "root": "twine@7.0.0",
+    "sha256": "968015c1eed5a8465c4e9c7f5a9581ef31a2395b56001eaaffe762b1ab7d9bbc"
+  },
+  "twine-windows.cdx.json": {
+    "DIRECT": [
+      "id@1.6.1 -> urllib3@2.8.0",
+      "jaraco-classes@3.4.0 -> more-itertools@11.2.1",
+      "jaraco-functools@4.6.0 -> more-itertools@11.2.1",
+      "keyring@25.7.0 -> jaraco-classes@3.4.0",
+      "keyring@25.7.0 -> jaraco-context@6.1.2",
+      "keyring@25.7.0 -> jaraco-functools@4.6.0",
+      "keyring@25.7.0 -> pywin32-ctypes@0.2.3",
+      "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+      "readme-renderer@46.0 -> docutils@0.23.1",
+      "readme-renderer@46.0 -> nh3@0.3.8",
+      "readme-renderer@46.0 -> pygments@2.21.0",
+      "requests-toolbelt@1.0.0 -> requests@2.34.2",
+      "requests@2.34.2 -> certifi@2026.11.20",
+      "requests@2.34.2 -> charset-normalizer@3.5.3",
+      "requests@2.34.2 -> idna@3.22",
+      "requests@2.34.2 -> urllib3@2.8.0",
+      "rich@15.0.0 -> markdown-it-py@4.3.0",
+      "rich@15.0.0 -> pygments@2.21.0",
+      "twine@7.0.0 -> id@1.6.1",
+      "twine@7.0.0 -> keyring@25.7.0",
+      "twine@7.0.0 -> packaging@26.4",
+      "twine@7.0.0 -> readme-renderer@46.0",
+      "twine@7.0.0 -> requests-toolbelt@1.0.0",
+      "twine@7.0.0 -> requests@2.34.2",
+      "twine@7.0.0 -> rfc3986@2.0.0",
+      "twine@7.0.0 -> rich@15.0.0",
+      "twine@7.0.0 -> urllib3@2.8.0"
+    ],
+    "INDIRECT": [
+      "twine@7.0.0 -> certifi@2026.11.20",
+      "twine@7.0.0 -> charset-normalizer@3.5.3",
+      "twine@7.0.0 -> docutils@0.23.1",
+      "twine@7.0.0 -> idna@3.22",
+      "twine@7.0.0 -> jaraco-classes@3.4.0",
+      "twine@7.0.0 -> jaraco-context@6.1.2",
+      "twine@7.0.0 -> jaraco-functools@4.6.0",
+      "twine@7.0.0 -> markdown-it-py@4.3.0",
+      "twine@7.0.0 -> mdurl@0.1.2",
+      "twine@7.0.0 -> more-itertools@11.2.1",
+      "twine@7.0.0 -> nh3@0.3.8",
+      "twine@7.0.0 -> pygments@2.21.0",
+      "twine@7.0.0 -> pywin32-ctypes@0.2.3",
+      "twine@7.0.0 -> requests@2.34.2",
+      "twine@7.0.0 -> urllib3@2.8.0"
+    ],
+    "UNKNOWN": [],
+    "packages": [
+      "certifi@2026.11.20",
+      "charset-normalizer@3.5.3",
+      "docutils@0.23.1",
+      "id@1.6.1",
+      "idna@3.22",
+      "jaraco-classes@3.4.0",
+      "jaraco-context@6.1.2",
+      "jaraco-functools@4.6.0",
+      "keyring@25.7.0",
+      "markdown-it-py@4.3.0",
+      "mdurl@0.1.2",
+      "more-itertools@11.2.1",
+      "nh3@0.3.8",
+      "packaging@26.4",
+      "pygments@2.21.0",
+      "pywin32-ctypes@0.2.3",
+      "readme-renderer@46.0",
+      "requests-toolbelt@1.0.0",
+      "requests@2.34.2",
+      "rfc3986@2.0.0",
+      "rich@15.0.0",
+      "twine@7.0.0",
+      "urllib3@2.8.0"
+    ],
+    "root": "twine@7.0.0",
+    "sha256": "eeee315242ac107097b5b8fe471b84d19bb336c33fa58293ca5652a692080301"
+  },
+  "typing-extensions-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "typing-extensions@4.16.0"
+    ],
+    "root": "typing-extensions@4.16.0",
+    "sha256": "d5738da7af86d249c97c3b00f26f18ed095cef1a68af8c63de64916344545a1a"
+  },
+  "typing-extensions-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "typing-extensions@4.16.0"
+    ],
+    "root": "typing-extensions@4.16.0",
+    "sha256": "5fe128fddb80c90e06b73773597e16ebb09627e96d5d5ccec400815c5c9655cf"
+  },
+  "typing-extensions-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "typing-extensions@4.16.0"
+    ],
+    "root": "typing-extensions@4.16.0",
+    "sha256": "30ec9fa4a12f72e42395ff40b849c55074660e097ef3f1442c1ccc029f8ae22c"
+  },
+  "urllib3-linux.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "urllib3@2.8.0"
+    ],
+    "root": "urllib3@2.8.0",
+    "sha256": "8d30fc4dd26bd105c5626ed765ff4de39ce2cd7f7446dccda862f069eec1e165"
+  },
+  "urllib3-macos.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "urllib3@2.8.0"
+    ],
+    "root": "urllib3@2.8.0",
+    "sha256": "5d65c532c98ade1a700db6e0722342865aee2ce2f110cc9dfde4ce3618e09645"
+  },
+  "urllib3-windows.cdx.json": {
+    "DIRECT": [],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "urllib3@2.8.0"
+    ],
+    "root": "urllib3@2.8.0",
+    "sha256": "c7dd5d4e8b7001e91df57fc486c55048777c789f024bb0ddc0070c95cbb8af5f"
+  },
+  "wheel-linux.cdx.json": {
+    "DIRECT": [
+      "wheel@0.48.0 -> packaging@26.4"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "packaging@26.4",
+      "wheel@0.48.0"
+    ],
+    "root": "wheel@0.48.0",
+    "sha256": "ec45d72266de40ef24a3590b249b56632d2ad3002ba6aad9bbbdce02a5e11bc3"
+  },
+  "wheel-macos.cdx.json": {
+    "DIRECT": [
+      "wheel@0.48.0 -> packaging@26.4"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "packaging@26.4",
+      "wheel@0.48.0"
+    ],
+    "root": "wheel@0.48.0",
+    "sha256": "762a655dd85e44b8e2326e131090113e1c6b8754f4632ad487d9a01ccf2d2845"
+  },
+  "wheel-windows.cdx.json": {
+    "DIRECT": [
+      "wheel@0.48.0 -> packaging@26.4"
+    ],
+    "INDIRECT": [],
+    "UNKNOWN": [],
+    "packages": [
+      "packaging@26.4",
+      "wheel@0.48.0"
+    ],
+    "root": "wheel@0.48.0",
+    "sha256": "aaeab2acab4ca414d3b488fe841e9f7a3b05a3af6c3c752a18b61624bb7f67b5"
+  }
+}

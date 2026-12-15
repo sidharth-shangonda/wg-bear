@@ -1,0 +1,81 @@
+root,target,parent,child,marker,child_absent,depth
+build@1.6.1,linux,build@1.6.1,colorama@0.4.6,os_name == 'nt',True,1
+build@1.6.1,macos,build@1.6.1,colorama@0.4.6,os_name == 'nt',True,1
+pandas@3.1.2,linux,pandas@3.1.2,tzdata@2026.6,sys_platform == 'emscripten' or sys_platform == 'win32',False,1
+pandas@3.1.2,macos,pandas@3.1.2,tzdata@2026.6,sys_platform == 'emscripten' or sys_platform == 'win32',False,1
+pylint@4.2.0,linux,pylint@4.2.0,colorama@0.4.6,sys_platform == 'win32',True,1
+pylint@4.2.0,macos,pylint@4.2.0,colorama@0.4.6,sys_platform == 'win32',True,1
+pytest-cov@7.1.0,linux,pytest@9.2.0,colorama@0.4.6,sys_platform == 'win32',True,2
+pytest-cov@7.1.0,macos,pytest@9.2.0,colorama@0.4.6,sys_platform == 'win32',True,2
+seaborn@0.13.2,linux,pandas@3.1.2,tzdata@2026.6,sys_platform == 'emscripten' or sys_platform == 'win32',False,2
+seaborn@0.13.2,macos,pandas@3.1.2,tzdata@2026.6,sys_platform == 'emscripten' or sys_platform == 'win32',False,2
+sphinx-rtd-theme@3.1.0,linux,sphinx@9.2.0,colorama@0.4.6,sys_platform == 'win32',True,2
+sphinx-rtd-theme@3.1.0,macos,sphinx@9.2.0,colorama@0.4.6,sys_platform == 'win32',True,2
+torch@2.15.0,macos,cuda-bindings@13.5.1,cuda-pathfinder@1.9.1,,True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-cublas@13.4.1.3,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-cuda-cupti@13.2.86,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-cuda-nvrtc@13.2.86,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-cuda-runtime@13.2.86,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-cufft@12.2.0.57,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-cufile@1.17.1.22,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-cusolver@12.2.0.11,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-cusparse@12.7.10.12,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-nvjitlink@13.5.79,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,cuda-toolkit@13.2.2,nvidia-nvtx@13.2.86,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,macos,nvidia-cublas@13.4.1.3,nvidia-cuda-nvrtc@13.2.86,,True,2
+torch@2.15.0,macos,nvidia-cudnn-cu13@9.26.0.51,nvidia-cublas@13.4.1.3,,True,2
+torch@2.15.0,macos,nvidia-cufft@12.2.0.57,nvidia-nvjitlink@13.5.79,,True,2
+torch@2.15.0,macos,nvidia-cusolver@12.2.0.11,nvidia-cublas@13.4.1.3,,True,2
+torch@2.15.0,macos,nvidia-cusolver@12.2.0.11,nvidia-cusparse@12.7.10.12,,True,2
+torch@2.15.0,macos,nvidia-cusolver@12.2.0.11,nvidia-nvjitlink@13.5.79,,True,2
+torch@2.15.0,macos,nvidia-cusparse@12.7.10.12,nvidia-nvjitlink@13.5.79,,True,2
+torch@2.15.0,macos,nvidia-nvshmem-cu13@3.7.2,nvidia-cuda-cccl@13.3.5.0.6,,True,2
+torch@2.15.0,macos,torch@2.15.0,cuda-bindings@13.5.1,sys_platform == 'linux',True,1
+torch@2.15.0,macos,torch@2.15.0,cuda-toolkit@13.2.2,sys_platform == 'linux',True,1
+torch@2.15.0,macos,torch@2.15.0,nvidia-cudnn-cu13@9.26.0.51,sys_platform == 'linux',True,1
+torch@2.15.0,macos,torch@2.15.0,nvidia-cusparselt-cu13@0.8.1,sys_platform == 'linux',True,1
+torch@2.15.0,macos,torch@2.15.0,nvidia-nccl-cu13@2.30.7,sys_platform == 'linux',True,1
+torch@2.15.0,macos,torch@2.15.0,nvidia-nvshmem-cu13@3.7.2,sys_platform == 'linux',True,1
+torch@2.15.0,macos,torch@2.15.0,triton@3.9.0,sys_platform == 'linux',True,1
+torch@2.15.0,windows,cuda-bindings@13.5.1,cuda-pathfinder@1.9.1,,True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-cublas@13.4.1.3,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-cuda-cupti@13.2.86,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-cuda-nvrtc@13.2.86,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-cuda-runtime@13.2.86,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-cufft@12.2.0.57,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-cufile@1.17.1.22,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-cusolver@12.2.0.11,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-cusparse@12.7.10.12,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-nvjitlink@13.5.79,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,cuda-toolkit@13.2.2,nvidia-nvtx@13.2.86,platform_machine == 'aarch64' or platform_machine == 'x86_64',True,2
+torch@2.15.0,windows,nvidia-cublas@13.4.1.3,nvidia-cuda-nvrtc@13.2.86,,True,2
+torch@2.15.0,windows,nvidia-cudnn-cu13@9.26.0.51,nvidia-cublas@13.4.1.3,,True,2
+torch@2.15.0,windows,nvidia-cufft@12.2.0.57,nvidia-nvjitlink@13.5.79,,True,2
+torch@2.15.0,windows,nvidia-cusolver@12.2.0.11,nvidia-cublas@13.4.1.3,,True,2
+torch@2.15.0,windows,nvidia-cusolver@12.2.0.11,nvidia-cusparse@12.7.10.12,,True,2
+torch@2.15.0,windows,nvidia-cusolver@12.2.0.11,nvidia-nvjitlink@13.5.79,,True,2
+torch@2.15.0,windows,nvidia-cusparse@12.7.10.12,nvidia-nvjitlink@13.5.79,,True,2
+torch@2.15.0,windows,nvidia-nvshmem-cu13@3.7.2,nvidia-cuda-cccl@13.3.5.0.6,,True,2
+torch@2.15.0,windows,torch@2.15.0,cuda-bindings@13.5.1,sys_platform == 'linux',True,1
+torch@2.15.0,windows,torch@2.15.0,cuda-toolkit@13.2.2,sys_platform == 'linux',True,1
+torch@2.15.0,windows,torch@2.15.0,nvidia-cudnn-cu13@9.26.0.51,sys_platform == 'linux',True,1
+torch@2.15.0,windows,torch@2.15.0,nvidia-cusparselt-cu13@0.8.1,sys_platform == 'linux',True,1
+torch@2.15.0,windows,torch@2.15.0,nvidia-nccl-cu13@2.30.7,sys_platform == 'linux',True,1
+torch@2.15.0,windows,torch@2.15.0,nvidia-nvshmem-cu13@3.7.2,sys_platform == 'linux',True,1
+torch@2.15.0,windows,torch@2.15.0,triton@3.9.0,sys_platform == 'linux',True,1
+tqdm@4.70.1,linux,tqdm@4.70.1,colorama@0.4.6,sys_platform == 'win32',True,1
+tqdm@4.70.1,macos,tqdm@4.70.1,colorama@0.4.6,sys_platform == 'win32',True,1
+twine@7.0.0,linux,keyring@25.7.0,pywin32-ctypes@0.2.3,sys_platform == 'win32',True,2
+twine@7.0.0,macos,cffi@2.1.1,pycparser@3.12,implementation_name != 'PyPy',True,5
+twine@7.0.0,macos,cryptography@51.0.1,cffi@2.1.1,platform_python_implementation != 'PyPy',True,4
+twine@7.0.0,macos,keyring@25.7.0,jeepney@0.9.0,sys_platform == 'linux',True,2
+twine@7.0.0,macos,keyring@25.7.0,pywin32-ctypes@0.2.3,sys_platform == 'win32',True,2
+twine@7.0.0,macos,keyring@25.7.0,secretstorage@3.5.0,sys_platform == 'linux',True,2
+twine@7.0.0,macos,secretstorage@3.5.0,cryptography@51.0.1,,True,3
+twine@7.0.0,macos,secretstorage@3.5.0,jeepney@0.9.0,,True,2
+twine@7.0.0,windows,cffi@2.1.1,pycparser@3.12,implementation_name != 'PyPy',True,5
+twine@7.0.0,windows,cryptography@51.0.1,cffi@2.1.1,platform_python_implementation != 'PyPy',True,4
+twine@7.0.0,windows,keyring@25.7.0,jeepney@0.9.0,sys_platform == 'linux',True,2
+twine@7.0.0,windows,keyring@25.7.0,secretstorage@3.5.0,sys_platform == 'linux',True,2
+twine@7.0.0,windows,secretstorage@3.5.0,cryptography@51.0.1,,True,3
+twine@7.0.0,windows,secretstorage@3.5.0,jeepney@0.9.0,,True,2

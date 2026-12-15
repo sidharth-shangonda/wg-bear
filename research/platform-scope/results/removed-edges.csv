@@ -1,0 +1,9 @@
+root,target,parent,child,marker,child_absent,depth
+celery@5.7.0,linux,kombu@5.7.0,tzdata@2026.6,sys_platform == 'win32',True,2
+celery@5.7.0,linux,tzlocal@5.4.5,tzdata@2026.6,sys_platform == 'win32',True,2
+celery@5.7.0,macos,kombu@5.7.0,tzdata@2026.6,sys_platform == 'win32',True,2
+celery@5.7.0,macos,tzlocal@5.4.5,tzdata@2026.6,sys_platform == 'win32',True,2
+django@6.1.4,linux,django@6.1.4,tzdata@2026.6,sys_platform == 'win32',True,1
+django@6.1.4,macos,django@6.1.4,tzdata@2026.6,sys_platform == 'win32',True,1
+pytest@9.2.0,linux,pytest@9.2.0,colorama@0.4.6,sys_platform == 'win32',True,1
+pytest@9.2.0,macos,pytest@9.2.0,colorama@0.4.6,sys_platform == 'win32',True,1

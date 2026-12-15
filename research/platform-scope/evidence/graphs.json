@@ -1,0 +1,581 @@
+{
+  "cases": {
+    "celery": {
+      "root": "celery@5.7.0",
+      "sha256": {
+        "pyproject.toml": "8023d62803bc0c72d22d7ad2be7480c8f1c92c13526187a235854077c4513744",
+        "uv.lock": "3862e838a6aa05b1d85b9698225456daf449fa638ed9339c003a9ef1b167e391"
+      },
+      "syft": {
+        "edges": [
+          "amqp@5.4.2 -> vine@5.1.0",
+          "celery@5.7.0 -> billiard@4.3.2",
+          "celery@5.7.0 -> click-didyoumean@0.3.1",
+          "celery@5.7.0 -> click-plugins@1.1.1.2",
+          "celery@5.7.0 -> click-repl@0.4.1",
+          "celery@5.7.0 -> click@8.5.1",
+          "celery@5.7.0 -> kombu@5.7.0",
+          "celery@5.7.0 -> python-dateutil@2.9.0.post0",
+          "celery@5.7.0 -> tzlocal@5.4.5",
+          "celery@5.7.0 -> vine@5.1.0",
+          "click-didyoumean@0.3.1 -> click@8.5.1",
+          "click-plugins@1.1.1.2 -> click@8.5.1",
+          "click-repl@0.4.1 -> click@8.5.1",
+          "click-repl@0.4.1 -> prompt-toolkit@3.0.53",
+          "click-repl@0.4.1 -> typing-extensions@4.16.0",
+          "kombu@5.7.0 -> amqp@5.4.2",
+          "kombu@5.7.0 -> tzdata@2026.6",
+          "kombu@5.7.0 -> vine@5.1.0",
+          "prompt-toolkit@3.0.53 -> wcwidth@0.9.6",
+          "python-dateutil@2.9.0.post0 -> six@1.17.0",
+          "tzlocal@5.4.5 -> tzdata@2026.6"
+        ],
+        "packages": [
+          "amqp@5.4.2",
+          "billiard@4.3.2",
+          "celery@5.7.0",
+          "click-didyoumean@0.3.1",
+          "click-plugins@1.1.1.2",
+          "click-repl@0.4.1",
+          "click@8.5.1",
+          "kombu@5.7.0",
+          "prompt-toolkit@3.0.53",
+          "python-dateutil@2.9.0.post0",
+          "six@1.17.0",
+          "typing-extensions@4.16.0",
+          "tzdata@2026.6",
+          "tzlocal@5.4.5",
+          "vine@5.1.0",
+          "wcwidth@0.9.6"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "amqp@5.4.2 -> vine@5.1.0",
+          "celery@5.7.0 -> billiard@4.3.2",
+          "celery@5.7.0 -> click-didyoumean@0.3.1",
+          "celery@5.7.0 -> click-plugins@1.1.1.2",
+          "celery@5.7.0 -> click-repl@0.4.1",
+          "celery@5.7.0 -> click@8.5.1",
+          "celery@5.7.0 -> kombu@5.7.0",
+          "celery@5.7.0 -> python-dateutil@2.9.0.post0",
+          "celery@5.7.0 -> tzlocal@5.4.5",
+          "celery@5.7.0 -> vine@5.1.0",
+          "click-didyoumean@0.3.1 -> click@8.5.1",
+          "click-plugins@1.1.1.2 -> click@8.5.1",
+          "click-repl@0.4.1 -> click@8.5.1",
+          "click-repl@0.4.1 -> prompt-toolkit@3.0.53",
+          "click-repl@0.4.1 -> typing-extensions@4.16.0",
+          "kombu@5.7.0 -> amqp@5.4.2",
+          "kombu@5.7.0 -> vine@5.1.0",
+          "prompt-toolkit@3.0.53 -> wcwidth@0.9.6",
+          "python-dateutil@2.9.0.post0 -> six@1.17.0"
+        ],
+        "macos": [
+          "amqp@5.4.2 -> vine@5.1.0",
+          "celery@5.7.0 -> billiard@4.3.2",
+          "celery@5.7.0 -> click-didyoumean@0.3.1",
+          "celery@5.7.0 -> click-plugins@1.1.1.2",
+          "celery@5.7.0 -> click-repl@0.4.1",
+          "celery@5.7.0 -> click@8.5.1",
+          "celery@5.7.0 -> kombu@5.7.0",
+          "celery@5.7.0 -> python-dateutil@2.9.0.post0",
+          "celery@5.7.0 -> tzlocal@5.4.5",
+          "celery@5.7.0 -> vine@5.1.0",
+          "click-didyoumean@0.3.1 -> click@8.5.1",
+          "click-plugins@1.1.1.2 -> click@8.5.1",
+          "click-repl@0.4.1 -> click@8.5.1",
+          "click-repl@0.4.1 -> prompt-toolkit@3.0.53",
+          "click-repl@0.4.1 -> typing-extensions@4.16.0",
+          "kombu@5.7.0 -> amqp@5.4.2",
+          "kombu@5.7.0 -> vine@5.1.0",
+          "prompt-toolkit@3.0.53 -> wcwidth@0.9.6",
+          "python-dateutil@2.9.0.post0 -> six@1.17.0"
+        ],
+        "windows": [
+          "amqp@5.4.2 -> vine@5.1.0",
+          "celery@5.7.0 -> billiard@4.3.2",
+          "celery@5.7.0 -> click-didyoumean@0.3.1",
+          "celery@5.7.0 -> click-plugins@1.1.1.2",
+          "celery@5.7.0 -> click-repl@0.4.1",
+          "celery@5.7.0 -> click@8.5.1",
+          "celery@5.7.0 -> kombu@5.7.0",
+          "celery@5.7.0 -> python-dateutil@2.9.0.post0",
+          "celery@5.7.0 -> tzlocal@5.4.5",
+          "celery@5.7.0 -> vine@5.1.0",
+          "click-didyoumean@0.3.1 -> click@8.5.1",
+          "click-plugins@1.1.1.2 -> click@8.5.1",
+          "click-repl@0.4.1 -> click@8.5.1",
+          "click-repl@0.4.1 -> prompt-toolkit@3.0.53",
+          "click-repl@0.4.1 -> typing-extensions@4.16.0",
+          "kombu@5.7.0 -> amqp@5.4.2",
+          "kombu@5.7.0 -> tzdata@2026.6",
+          "kombu@5.7.0 -> vine@5.1.0",
+          "prompt-toolkit@3.0.53 -> wcwidth@0.9.6",
+          "python-dateutil@2.9.0.post0 -> six@1.17.0",
+          "tzlocal@5.4.5 -> tzdata@2026.6"
+        ]
+      },
+      "universal": {
+        "amqp@5.4.2 -> vine@5.1.0": "",
+        "celery@5.7.0 -> billiard@4.3.2": "",
+        "celery@5.7.0 -> click-didyoumean@0.3.1": "",
+        "celery@5.7.0 -> click-plugins@1.1.1.2": "",
+        "celery@5.7.0 -> click-repl@0.4.1": "",
+        "celery@5.7.0 -> click@8.5.1": "",
+        "celery@5.7.0 -> kombu@5.7.0": "",
+        "celery@5.7.0 -> python-dateutil@2.9.0.post0": "",
+        "celery@5.7.0 -> tzlocal@5.4.5": "",
+        "celery@5.7.0 -> vine@5.1.0": "",
+        "click-didyoumean@0.3.1 -> click@8.5.1": "",
+        "click-plugins@1.1.1.2 -> click@8.5.1": "",
+        "click-repl@0.4.1 -> click@8.5.1": "",
+        "click-repl@0.4.1 -> prompt-toolkit@3.0.53": "",
+        "click-repl@0.4.1 -> typing-extensions@4.16.0": "",
+        "kombu@5.7.0 -> amqp@5.4.2": "",
+        "kombu@5.7.0 -> tzdata@2026.6": "sys_platform == 'win32'",
+        "kombu@5.7.0 -> vine@5.1.0": "",
+        "prompt-toolkit@3.0.53 -> wcwidth@0.9.6": "",
+        "python-dateutil@2.9.0.post0 -> six@1.17.0": "",
+        "tzlocal@5.4.5 -> tzdata@2026.6": "sys_platform == 'win32'"
+      }
+    },
+    "django": {
+      "root": "django@6.1.4",
+      "sha256": {
+        "pyproject.toml": "05a8b512a84f605a2bbe7059228ef8253a16be9bf82b59ef8b2bedee795a75b9",
+        "uv.lock": "eb4b03955e04236747d7e43ab2fa6e18a718c75a688100e5c0e73c8dc4d616a8"
+      },
+      "syft": {
+        "edges": [
+          "django@6.1.4 -> asgiref@3.13.0",
+          "django@6.1.4 -> sqlparse@0.6.1",
+          "django@6.1.4 -> tzdata@2026.6"
+        ],
+        "packages": [
+          "asgiref@3.13.0",
+          "django@6.1.4",
+          "sqlparse@0.6.1",
+          "tzdata@2026.6"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "django@6.1.4 -> asgiref@3.13.0",
+          "django@6.1.4 -> sqlparse@0.6.1"
+        ],
+        "macos": [
+          "django@6.1.4 -> asgiref@3.13.0",
+          "django@6.1.4 -> sqlparse@0.6.1"
+        ],
+        "windows": [
+          "django@6.1.4 -> asgiref@3.13.0",
+          "django@6.1.4 -> sqlparse@0.6.1",
+          "django@6.1.4 -> tzdata@2026.6"
+        ]
+      },
+      "universal": {
+        "django@6.1.4 -> asgiref@3.13.0": "",
+        "django@6.1.4 -> sqlparse@0.6.1": "",
+        "django@6.1.4 -> tzdata@2026.6": "sys_platform == 'win32'"
+      }
+    },
+    "fastapi": {
+      "root": "fastapi@0.168.0",
+      "sha256": {
+        "pyproject.toml": "0d8fd2614f1fa87db8121629ec127dec77d0a5122df5334bf81e2e7894f1e774",
+        "uv.lock": "897d4f6bcb6421406bfd3d0e48ef1bece0681a447e9b84e94d0963937c88dc89"
+      },
+      "syft": {
+        "edges": [
+          "anyio@4.16.0 -> idna@3.22",
+          "anyio@4.16.0 -> typing-extensions@4.16.0",
+          "fastapi@0.168.0 -> annotated-doc@0.0.7",
+          "fastapi@0.168.0 -> anyio@4.16.0",
+          "fastapi@0.168.0 -> opentelemetry-api@1.46.1",
+          "fastapi@0.168.0 -> pydantic@2.14.4",
+          "fastapi@0.168.0 -> starlette@1.10.0",
+          "fastapi@0.168.0 -> typing-extensions@4.16.0",
+          "fastapi@0.168.0 -> typing-inspection@0.4.5",
+          "opentelemetry-api@1.46.1 -> typing-extensions@4.16.0",
+          "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> annotated-types@0.8.0",
+          "pydantic@2.14.4 -> pydantic-core@2.50.5",
+          "pydantic@2.14.4 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> typing-inspection@0.4.5",
+          "starlette@1.10.0 -> anyio@4.16.0",
+          "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+        ],
+        "packages": [
+          "annotated-doc@0.0.7",
+          "annotated-types@0.8.0",
+          "anyio@4.16.0",
+          "fastapi@0.168.0",
+          "idna@3.22",
+          "opentelemetry-api@1.46.1",
+          "pydantic-core@2.50.5",
+          "pydantic@2.14.4",
+          "starlette@1.10.0",
+          "typing-extensions@4.16.0",
+          "typing-inspection@0.4.5"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "anyio@4.16.0 -> idna@3.22",
+          "anyio@4.16.0 -> typing-extensions@4.16.0",
+          "fastapi@0.168.0 -> annotated-doc@0.0.7",
+          "fastapi@0.168.0 -> anyio@4.16.0",
+          "fastapi@0.168.0 -> opentelemetry-api@1.46.1",
+          "fastapi@0.168.0 -> pydantic@2.14.4",
+          "fastapi@0.168.0 -> starlette@1.10.0",
+          "fastapi@0.168.0 -> typing-extensions@4.16.0",
+          "fastapi@0.168.0 -> typing-inspection@0.4.5",
+          "opentelemetry-api@1.46.1 -> typing-extensions@4.16.0",
+          "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> annotated-types@0.8.0",
+          "pydantic@2.14.4 -> pydantic-core@2.50.5",
+          "pydantic@2.14.4 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> typing-inspection@0.4.5",
+          "starlette@1.10.0 -> anyio@4.16.0",
+          "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+        ],
+        "macos": [
+          "anyio@4.16.0 -> idna@3.22",
+          "anyio@4.16.0 -> typing-extensions@4.16.0",
+          "fastapi@0.168.0 -> annotated-doc@0.0.7",
+          "fastapi@0.168.0 -> anyio@4.16.0",
+          "fastapi@0.168.0 -> opentelemetry-api@1.46.1",
+          "fastapi@0.168.0 -> pydantic@2.14.4",
+          "fastapi@0.168.0 -> starlette@1.10.0",
+          "fastapi@0.168.0 -> typing-extensions@4.16.0",
+          "fastapi@0.168.0 -> typing-inspection@0.4.5",
+          "opentelemetry-api@1.46.1 -> typing-extensions@4.16.0",
+          "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> annotated-types@0.8.0",
+          "pydantic@2.14.4 -> pydantic-core@2.50.5",
+          "pydantic@2.14.4 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> typing-inspection@0.4.5",
+          "starlette@1.10.0 -> anyio@4.16.0",
+          "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+        ],
+        "windows": [
+          "anyio@4.16.0 -> idna@3.22",
+          "anyio@4.16.0 -> typing-extensions@4.16.0",
+          "fastapi@0.168.0 -> annotated-doc@0.0.7",
+          "fastapi@0.168.0 -> anyio@4.16.0",
+          "fastapi@0.168.0 -> opentelemetry-api@1.46.1",
+          "fastapi@0.168.0 -> pydantic@2.14.4",
+          "fastapi@0.168.0 -> starlette@1.10.0",
+          "fastapi@0.168.0 -> typing-extensions@4.16.0",
+          "fastapi@0.168.0 -> typing-inspection@0.4.5",
+          "opentelemetry-api@1.46.1 -> typing-extensions@4.16.0",
+          "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> annotated-types@0.8.0",
+          "pydantic@2.14.4 -> pydantic-core@2.50.5",
+          "pydantic@2.14.4 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> typing-inspection@0.4.5",
+          "starlette@1.10.0 -> anyio@4.16.0",
+          "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+        ]
+      },
+      "universal": {
+        "anyio@4.16.0 -> idna@3.22": "",
+        "anyio@4.16.0 -> typing-extensions@4.16.0": "",
+        "fastapi@0.168.0 -> annotated-doc@0.0.7": "",
+        "fastapi@0.168.0 -> anyio@4.16.0": "",
+        "fastapi@0.168.0 -> opentelemetry-api@1.46.1": "",
+        "fastapi@0.168.0 -> pydantic@2.14.4": "",
+        "fastapi@0.168.0 -> starlette@1.10.0": "",
+        "fastapi@0.168.0 -> typing-extensions@4.16.0": "",
+        "fastapi@0.168.0 -> typing-inspection@0.4.5": "",
+        "opentelemetry-api@1.46.1 -> typing-extensions@4.16.0": "",
+        "pydantic-core@2.50.5 -> typing-extensions@4.16.0": "",
+        "pydantic@2.14.4 -> annotated-types@0.8.0": "",
+        "pydantic@2.14.4 -> pydantic-core@2.50.5": "",
+        "pydantic@2.14.4 -> typing-extensions@4.16.0": "",
+        "pydantic@2.14.4 -> typing-inspection@0.4.5": "",
+        "starlette@1.10.0 -> anyio@4.16.0": "",
+        "typing-inspection@0.4.5 -> typing-extensions@4.16.0": ""
+      }
+    },
+    "flask": {
+      "root": "flask@3.1.3",
+      "sha256": {
+        "pyproject.toml": "0d50626d68f3dbe98861fb94cc7e163aefe1617840a79b4ddd49e43e16735cbd",
+        "uv.lock": "b2e1e119a4338e94f7f4eee0846970eb4f0bf508c37a373a2c2fbc85d7ea45d8"
+      },
+      "syft": {
+        "edges": [
+          "flask@3.1.3 -> blinker@1.9.0",
+          "flask@3.1.3 -> click@8.5.1",
+          "flask@3.1.3 -> itsdangerous@2.2.0",
+          "flask@3.1.3 -> jinja2@3.1.6",
+          "flask@3.1.3 -> markupsafe@3.0.4",
+          "flask@3.1.3 -> werkzeug@3.1.9",
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "werkzeug@3.1.9 -> markupsafe@3.0.4"
+        ],
+        "packages": [
+          "blinker@1.9.0",
+          "click@8.5.1",
+          "flask@3.1.3",
+          "itsdangerous@2.2.0",
+          "jinja2@3.1.6",
+          "markupsafe@3.0.4",
+          "werkzeug@3.1.9"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "flask@3.1.3 -> blinker@1.9.0",
+          "flask@3.1.3 -> click@8.5.1",
+          "flask@3.1.3 -> itsdangerous@2.2.0",
+          "flask@3.1.3 -> jinja2@3.1.6",
+          "flask@3.1.3 -> markupsafe@3.0.4",
+          "flask@3.1.3 -> werkzeug@3.1.9",
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "werkzeug@3.1.9 -> markupsafe@3.0.4"
+        ],
+        "macos": [
+          "flask@3.1.3 -> blinker@1.9.0",
+          "flask@3.1.3 -> click@8.5.1",
+          "flask@3.1.3 -> itsdangerous@2.2.0",
+          "flask@3.1.3 -> jinja2@3.1.6",
+          "flask@3.1.3 -> markupsafe@3.0.4",
+          "flask@3.1.3 -> werkzeug@3.1.9",
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "werkzeug@3.1.9 -> markupsafe@3.0.4"
+        ],
+        "windows": [
+          "flask@3.1.3 -> blinker@1.9.0",
+          "flask@3.1.3 -> click@8.5.1",
+          "flask@3.1.3 -> itsdangerous@2.2.0",
+          "flask@3.1.3 -> jinja2@3.1.6",
+          "flask@3.1.3 -> markupsafe@3.0.4",
+          "flask@3.1.3 -> werkzeug@3.1.9",
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "werkzeug@3.1.9 -> markupsafe@3.0.4"
+        ]
+      },
+      "universal": {
+        "flask@3.1.3 -> blinker@1.9.0": "",
+        "flask@3.1.3 -> click@8.5.1": "",
+        "flask@3.1.3 -> itsdangerous@2.2.0": "",
+        "flask@3.1.3 -> jinja2@3.1.6": "",
+        "flask@3.1.3 -> markupsafe@3.0.4": "",
+        "flask@3.1.3 -> werkzeug@3.1.9": "",
+        "jinja2@3.1.6 -> markupsafe@3.0.4": "",
+        "werkzeug@3.1.9 -> markupsafe@3.0.4": ""
+      }
+    },
+    "httpx": {
+      "root": "httpx@0.29.0",
+      "sha256": {
+        "pyproject.toml": "248ada8740f868599656eba7a5476fe014096e9ed6ba03609c350ace8d01ae8d",
+        "uv.lock": "cd2a2e9e108501a445959d872c27d4232af7ecb4dbfe4d473e1334fdb6aece2e"
+      },
+      "syft": {
+        "edges": [
+          "anyio@4.16.0 -> idna@3.22",
+          "anyio@4.16.0 -> typing-extensions@4.16.0",
+          "httpcore@1.0.9 -> certifi@2026.11.20",
+          "httpcore@1.0.9 -> h11@0.16.0",
+          "httpx@0.29.0 -> anyio@4.16.0",
+          "httpx@0.29.0 -> certifi@2026.11.20",
+          "httpx@0.29.0 -> httpcore@1.0.9",
+          "httpx@0.29.0 -> idna@3.22"
+        ],
+        "packages": [
+          "anyio@4.16.0",
+          "certifi@2026.11.20",
+          "h11@0.16.0",
+          "httpcore@1.0.9",
+          "httpx@0.29.0",
+          "idna@3.22",
+          "typing-extensions@4.16.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "anyio@4.16.0 -> idna@3.22",
+          "anyio@4.16.0 -> typing-extensions@4.16.0",
+          "httpcore@1.0.9 -> certifi@2026.11.20",
+          "httpcore@1.0.9 -> h11@0.16.0",
+          "httpx@0.29.0 -> anyio@4.16.0",
+          "httpx@0.29.0 -> certifi@2026.11.20",
+          "httpx@0.29.0 -> httpcore@1.0.9",
+          "httpx@0.29.0 -> idna@3.22"
+        ],
+        "macos": [
+          "anyio@4.16.0 -> idna@3.22",
+          "anyio@4.16.0 -> typing-extensions@4.16.0",
+          "httpcore@1.0.9 -> certifi@2026.11.20",
+          "httpcore@1.0.9 -> h11@0.16.0",
+          "httpx@0.29.0 -> anyio@4.16.0",
+          "httpx@0.29.0 -> certifi@2026.11.20",
+          "httpx@0.29.0 -> httpcore@1.0.9",
+          "httpx@0.29.0 -> idna@3.22"
+        ],
+        "windows": [
+          "anyio@4.16.0 -> idna@3.22",
+          "anyio@4.16.0 -> typing-extensions@4.16.0",
+          "httpcore@1.0.9 -> certifi@2026.11.20",
+          "httpcore@1.0.9 -> h11@0.16.0",
+          "httpx@0.29.0 -> anyio@4.16.0",
+          "httpx@0.29.0 -> certifi@2026.11.20",
+          "httpx@0.29.0 -> httpcore@1.0.9",
+          "httpx@0.29.0 -> idna@3.22"
+        ]
+      },
+      "universal": {
+        "anyio@4.16.0 -> idna@3.22": "",
+        "anyio@4.16.0 -> typing-extensions@4.16.0": "",
+        "httpcore@1.0.9 -> certifi@2026.11.20": "",
+        "httpcore@1.0.9 -> h11@0.16.0": "",
+        "httpx@0.29.0 -> anyio@4.16.0": "",
+        "httpx@0.29.0 -> certifi@2026.11.20": "",
+        "httpx@0.29.0 -> httpcore@1.0.9": "",
+        "httpx@0.29.0 -> idna@3.22": ""
+      }
+    },
+    "pytest": {
+      "root": "pytest@9.2.0",
+      "sha256": {
+        "pyproject.toml": "ab8b5766b3aa008ea13a03f0e3cc6fcbd366815ee35a497faaf654f9fef3e63e",
+        "uv.lock": "4fbdbedcd2949262e58a178704c55f839615122fa34f4e5e83db6e962dee8795"
+      },
+      "syft": {
+        "edges": [
+          "pytest@9.2.0 -> colorama@0.4.6",
+          "pytest@9.2.0 -> iniconfig@2.3.1",
+          "pytest@9.2.0 -> packaging@26.4",
+          "pytest@9.2.0 -> pluggy@1.7.0",
+          "pytest@9.2.0 -> pygments@2.21.0"
+        ],
+        "packages": [
+          "colorama@0.4.6",
+          "iniconfig@2.3.1",
+          "packaging@26.4",
+          "pluggy@1.7.0",
+          "pygments@2.21.0",
+          "pytest@9.2.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "pytest@9.2.0 -> iniconfig@2.3.1",
+          "pytest@9.2.0 -> packaging@26.4",
+          "pytest@9.2.0 -> pluggy@1.7.0",
+          "pytest@9.2.0 -> pygments@2.21.0"
+        ],
+        "macos": [
+          "pytest@9.2.0 -> iniconfig@2.3.1",
+          "pytest@9.2.0 -> packaging@26.4",
+          "pytest@9.2.0 -> pluggy@1.7.0",
+          "pytest@9.2.0 -> pygments@2.21.0"
+        ],
+        "windows": [
+          "pytest@9.2.0 -> colorama@0.4.6",
+          "pytest@9.2.0 -> iniconfig@2.3.1",
+          "pytest@9.2.0 -> packaging@26.4",
+          "pytest@9.2.0 -> pluggy@1.7.0",
+          "pytest@9.2.0 -> pygments@2.21.0"
+        ]
+      },
+      "universal": {
+        "pytest@9.2.0 -> colorama@0.4.6": "sys_platform == 'win32'",
+        "pytest@9.2.0 -> iniconfig@2.3.1": "",
+        "pytest@9.2.0 -> packaging@26.4": "",
+        "pytest@9.2.0 -> pluggy@1.7.0": "",
+        "pytest@9.2.0 -> pygments@2.21.0": ""
+      }
+    },
+    "requests": {
+      "root": "requests@2.34.2",
+      "sha256": {
+        "pyproject.toml": "3ad1f02903fe3a190c8eadb6a19d84a84f52c13115f7bf392e4beacb42acb49a",
+        "uv.lock": "2736904f1f32c409e2cbe4ddf6630be258ba5728c9e70d0c314ac2b8bffe600d"
+      },
+      "syft": {
+        "edges": [
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0"
+        ],
+        "packages": [
+          "certifi@2026.11.20",
+          "charset-normalizer@3.5.3",
+          "idna@3.22",
+          "requests@2.34.2",
+          "urllib3@2.8.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0"
+        ],
+        "macos": [
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0"
+        ],
+        "windows": [
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0"
+        ]
+      },
+      "universal": {
+        "requests@2.34.2 -> certifi@2026.11.20": "",
+        "requests@2.34.2 -> charset-normalizer@3.5.3": "",
+        "requests@2.34.2 -> idna@3.22": "",
+        "requests@2.34.2 -> urllib3@2.8.0": ""
+      }
+    },
+    "sqlalchemy": {
+      "root": "sqlalchemy@2.1.10",
+      "sha256": {
+        "pyproject.toml": "8ff8bf3bd37d9dd7c85a73e7fee749d36cd0c150fcf0916177e3803aca1186a8",
+        "uv.lock": "4a1bb04cb4505505d023fe2c63967eec5b924317c7c044079caf686c2dda5483"
+      },
+      "syft": {
+        "edges": [
+          "sqlalchemy@2.1.10 -> typing-extensions@4.16.0"
+        ],
+        "packages": [
+          "sqlalchemy@2.1.10",
+          "typing-extensions@4.16.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "sqlalchemy@2.1.10 -> typing-extensions@4.16.0"
+        ],
+        "macos": [
+          "sqlalchemy@2.1.10 -> typing-extensions@4.16.0"
+        ],
+        "windows": [
+          "sqlalchemy@2.1.10 -> typing-extensions@4.16.0"
+        ]
+      },
+      "universal": {
+        "sqlalchemy@2.1.10 -> typing-extensions@4.16.0": ""
+      }
+    }
+  },
+  "platforms": {
+    "linux": "x86_64-unknown-linux-gnu",
+    "macos": "aarch64-apple-darwin",
+    "windows": "x86_64-pc-windows-msvc"
+  },
+  "python": "3.13.5",
+  "syft": "1.57.2",
+  "uv": "0.13.15"
+}

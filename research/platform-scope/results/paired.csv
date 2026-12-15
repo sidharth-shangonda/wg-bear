@@ -1,0 +1,22 @@
+source,cutoff,root,cohort,root_score,universal,linux,windows,macos,changed_on,low_only_on_windows
+direct,4,celery@5.7.0,follow-up,7.1,observed,observed,observed,observed,,
+direct,4,flask@3.1.3,follow-up,7.1,indeterminate,indeterminate,indeterminate,indeterminate,,
+direct,4,pytest@9.2.0,initial,7.9,indeterminate,indeterminate,indeterminate,indeterminate,,
+direct,4,requests@2.34.2,initial,7.7,indeterminate,indeterminate,indeterminate,indeterminate,,
+direct,5,celery@5.7.0,follow-up,7.1,observed,observed,observed,observed,,
+direct,5,flask@3.1.3,follow-up,7.1,indeterminate,indeterminate,indeterminate,indeterminate,,
+direct,5,pytest@9.2.0,initial,7.9,observed,indeterminate,observed,indeterminate,linux macos,colorama@0.4.6
+direct,5,requests@2.34.2,initial,7.7,indeterminate,indeterminate,indeterminate,indeterminate,,
+direct,6,celery@5.7.0,follow-up,7.1,observed,observed,observed,observed,,
+direct,6,flask@3.1.3,follow-up,7.1,observed,observed,observed,observed,,
+direct,6,pytest@9.2.0,initial,7.9,observed,observed,observed,observed,,colorama@0.4.6
+direct,6,requests@2.34.2,initial,7.7,indeterminate,indeterminate,indeterminate,indeterminate,,
+guac,4,flask@3.1.3,follow-up,7.1,indeterminate,indeterminate,indeterminate,indeterminate,,
+guac,4,pytest@9.2.0,initial,7,indeterminate,indeterminate,indeterminate,indeterminate,,
+guac,4,requests@2.34.2,initial,8.2,indeterminate,indeterminate,indeterminate,indeterminate,,
+guac,5,flask@3.1.3,follow-up,7.1,indeterminate,indeterminate,indeterminate,indeterminate,,
+guac,5,pytest@9.2.0,initial,7,observed,indeterminate,observed,indeterminate,linux macos,colorama@0.4.6
+guac,5,requests@2.34.2,initial,8.2,indeterminate,indeterminate,indeterminate,indeterminate,,
+guac,6,flask@3.1.3,follow-up,7.1,observed,observed,observed,observed,,
+guac,6,pytest@9.2.0,initial,7,observed,indeterminate,observed,indeterminate,linux macos,colorama@0.4.6
+guac,6,requests@2.34.2,initial,8.2,indeterminate,indeterminate,indeterminate,indeterminate,,

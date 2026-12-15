@@ -1,0 +1,2307 @@
+{
+  "cases": {
+    "aiohttp": {
+      "root": "aiohttp@3.14.5",
+      "sha256": {
+        "pyproject.toml": "2bd33502eb3585e4f8b0b682fb0345a0b2671588931e3990d4203900d80fb6cc",
+        "uv.lock": "9b2777ef55a91c7978097c4ef24f4dd09a1e13c040b493f96c6453da32b69a1f"
+      },
+      "syft": {
+        "edges": [
+          "aiohttp@3.14.5 -> aiohappyeyeballs@2.7.1",
+          "aiohttp@3.14.5 -> aiosignal@1.4.0",
+          "aiohttp@3.14.5 -> attrs@26.1.0",
+          "aiohttp@3.14.5 -> frozenlist@1.8.0",
+          "aiohttp@3.14.5 -> multidict@7.2.1",
+          "aiohttp@3.14.5 -> propcache@0.5.4",
+          "aiohttp@3.14.5 -> yarl@1.25.1",
+          "aiosignal@1.4.0 -> frozenlist@1.8.0",
+          "yarl@1.25.1 -> idna@3.22",
+          "yarl@1.25.1 -> multidict@7.2.1",
+          "yarl@1.25.1 -> propcache@0.5.4"
+        ],
+        "packages": [
+          "aiohappyeyeballs@2.7.1",
+          "aiohttp@3.14.5",
+          "aiosignal@1.4.0",
+          "attrs@26.1.0",
+          "frozenlist@1.8.0",
+          "idna@3.22",
+          "multidict@7.2.1",
+          "propcache@0.5.4",
+          "yarl@1.25.1"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "aiohttp@3.14.5 -> aiohappyeyeballs@2.7.1",
+          "aiohttp@3.14.5 -> aiosignal@1.4.0",
+          "aiohttp@3.14.5 -> attrs@26.1.0",
+          "aiohttp@3.14.5 -> frozenlist@1.8.0",
+          "aiohttp@3.14.5 -> multidict@7.2.1",
+          "aiohttp@3.14.5 -> propcache@0.5.4",
+          "aiohttp@3.14.5 -> yarl@1.25.1",
+          "aiosignal@1.4.0 -> frozenlist@1.8.0",
+          "yarl@1.25.1 -> idna@3.22",
+          "yarl@1.25.1 -> multidict@7.2.1",
+          "yarl@1.25.1 -> propcache@0.5.4"
+        ],
+        "macos": [
+          "aiohttp@3.14.5 -> aiohappyeyeballs@2.7.1",
+          "aiohttp@3.14.5 -> aiosignal@1.4.0",
+          "aiohttp@3.14.5 -> attrs@26.1.0",
+          "aiohttp@3.14.5 -> frozenlist@1.8.0",
+          "aiohttp@3.14.5 -> multidict@7.2.1",
+          "aiohttp@3.14.5 -> propcache@0.5.4",
+          "aiohttp@3.14.5 -> yarl@1.25.1",
+          "aiosignal@1.4.0 -> frozenlist@1.8.0",
+          "yarl@1.25.1 -> idna@3.22",
+          "yarl@1.25.1 -> multidict@7.2.1",
+          "yarl@1.25.1 -> propcache@0.5.4"
+        ],
+        "windows": [
+          "aiohttp@3.14.5 -> aiohappyeyeballs@2.7.1",
+          "aiohttp@3.14.5 -> aiosignal@1.4.0",
+          "aiohttp@3.14.5 -> attrs@26.1.0",
+          "aiohttp@3.14.5 -> frozenlist@1.8.0",
+          "aiohttp@3.14.5 -> multidict@7.2.1",
+          "aiohttp@3.14.5 -> propcache@0.5.4",
+          "aiohttp@3.14.5 -> yarl@1.25.1",
+          "aiosignal@1.4.0 -> frozenlist@1.8.0",
+          "yarl@1.25.1 -> idna@3.22",
+          "yarl@1.25.1 -> multidict@7.2.1",
+          "yarl@1.25.1 -> propcache@0.5.4"
+        ]
+      },
+      "universal": {
+        "aiohttp@3.14.5 -> aiohappyeyeballs@2.7.1": "",
+        "aiohttp@3.14.5 -> aiosignal@1.4.0": "",
+        "aiohttp@3.14.5 -> attrs@26.1.0": "",
+        "aiohttp@3.14.5 -> frozenlist@1.8.0": "",
+        "aiohttp@3.14.5 -> multidict@7.2.1": "",
+        "aiohttp@3.14.5 -> propcache@0.5.4": "",
+        "aiohttp@3.14.5 -> yarl@1.25.1": "",
+        "aiosignal@1.4.0 -> frozenlist@1.8.0": "",
+        "yarl@1.25.1 -> idna@3.22": "",
+        "yarl@1.25.1 -> multidict@7.2.1": "",
+        "yarl@1.25.1 -> propcache@0.5.4": ""
+      }
+    },
+    "beautifulsoup4": {
+      "root": "beautifulsoup4@4.15.0",
+      "sha256": {
+        "pyproject.toml": "79846c570dfe6522f6dec3270844a5687641f0bccc3a24979ec9df48ac2a6623",
+        "uv.lock": "2b4504cd6cb1293e5c13d09656d4820eee8d03b2f7ff51bf9f61b5426c22438a"
+      },
+      "syft": {
+        "edges": [
+          "beautifulsoup4@4.15.0 -> soupsieve@4.1.5",
+          "beautifulsoup4@4.15.0 -> typing-extensions@4.16.0"
+        ],
+        "packages": [
+          "beautifulsoup4@4.15.0",
+          "soupsieve@4.1.5",
+          "typing-extensions@4.16.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "beautifulsoup4@4.15.0 -> soupsieve@4.1.5",
+          "beautifulsoup4@4.15.0 -> typing-extensions@4.16.0"
+        ],
+        "macos": [
+          "beautifulsoup4@4.15.0 -> soupsieve@4.1.5",
+          "beautifulsoup4@4.15.0 -> typing-extensions@4.16.0"
+        ],
+        "windows": [
+          "beautifulsoup4@4.15.0 -> soupsieve@4.1.5",
+          "beautifulsoup4@4.15.0 -> typing-extensions@4.16.0"
+        ]
+      },
+      "universal": {
+        "beautifulsoup4@4.15.0 -> soupsieve@4.1.5": "",
+        "beautifulsoup4@4.15.0 -> typing-extensions@4.16.0": ""
+      }
+    },
+    "black": {
+      "root": "black@26.12.0",
+      "sha256": {
+        "pyproject.toml": "6e199a64ebd61887f94f0764cc9d732249daef6b2c3d1eb3dc9f1838a5df019c",
+        "uv.lock": "b16743095914ac0c47f2ec5f7f78a3ce1f806506a904071c2627a691b3f41a2e"
+      },
+      "syft": {
+        "edges": [
+          "black@26.12.0 -> click@8.5.1",
+          "black@26.12.0 -> mypy-extensions@1.2.0",
+          "black@26.12.0 -> packaging@26.4",
+          "black@26.12.0 -> pathspec@1.1.1",
+          "black@26.12.0 -> platformdirs@4.14.10",
+          "black@26.12.0 -> pytokens@0.4.1"
+        ],
+        "packages": [
+          "black@26.12.0",
+          "click@8.5.1",
+          "mypy-extensions@1.2.0",
+          "packaging@26.4",
+          "pathspec@1.1.1",
+          "platformdirs@4.14.10",
+          "pytokens@0.4.1"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "black@26.12.0 -> click@8.5.1",
+          "black@26.12.0 -> mypy-extensions@1.2.0",
+          "black@26.12.0 -> packaging@26.4",
+          "black@26.12.0 -> pathspec@1.1.1",
+          "black@26.12.0 -> platformdirs@4.14.10",
+          "black@26.12.0 -> pytokens@0.4.1"
+        ],
+        "macos": [
+          "black@26.12.0 -> click@8.5.1",
+          "black@26.12.0 -> mypy-extensions@1.2.0",
+          "black@26.12.0 -> packaging@26.4",
+          "black@26.12.0 -> pathspec@1.1.1",
+          "black@26.12.0 -> platformdirs@4.14.10",
+          "black@26.12.0 -> pytokens@0.4.1"
+        ],
+        "windows": [
+          "black@26.12.0 -> click@8.5.1",
+          "black@26.12.0 -> mypy-extensions@1.2.0",
+          "black@26.12.0 -> packaging@26.4",
+          "black@26.12.0 -> pathspec@1.1.1",
+          "black@26.12.0 -> platformdirs@4.14.10",
+          "black@26.12.0 -> pytokens@0.4.1"
+        ]
+      },
+      "universal": {
+        "black@26.12.0 -> click@8.5.1": "",
+        "black@26.12.0 -> mypy-extensions@1.2.0": "",
+        "black@26.12.0 -> packaging@26.4": "",
+        "black@26.12.0 -> pathspec@1.1.1": "",
+        "black@26.12.0 -> platformdirs@4.14.10": "",
+        "black@26.12.0 -> pytokens@0.4.1": ""
+      }
+    },
+    "boto3": {
+      "root": "boto3@1.44.23",
+      "sha256": {
+        "pyproject.toml": "10cffad44a91b5975f663ec0ebae510f4784e6b7785e1aa02d860e120b2bc826",
+        "uv.lock": "da1da78a0aeafd4dd56b38c0e6e15894f12a2e8c20402fd51b7994ece2a21b53"
+      },
+      "syft": {
+        "edges": [
+          "boto3@1.44.23 -> botocore@1.44.23",
+          "boto3@1.44.23 -> jmespath@1.1.0",
+          "boto3@1.44.23 -> s3transfer@0.19.3",
+          "botocore@1.44.23 -> jmespath@1.1.0",
+          "botocore@1.44.23 -> python-dateutil@2.9.0.post0",
+          "botocore@1.44.23 -> urllib3@2.8.0",
+          "python-dateutil@2.9.0.post0 -> six@1.17.0",
+          "s3transfer@0.19.3 -> botocore@1.44.23"
+        ],
+        "packages": [
+          "boto3@1.44.23",
+          "botocore@1.44.23",
+          "jmespath@1.1.0",
+          "python-dateutil@2.9.0.post0",
+          "s3transfer@0.19.3",
+          "six@1.17.0",
+          "urllib3@2.8.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "boto3@1.44.23 -> botocore@1.44.23",
+          "boto3@1.44.23 -> jmespath@1.1.0",
+          "boto3@1.44.23 -> s3transfer@0.19.3",
+          "botocore@1.44.23 -> jmespath@1.1.0",
+          "botocore@1.44.23 -> python-dateutil@2.9.0.post0",
+          "botocore@1.44.23 -> urllib3@2.8.0",
+          "python-dateutil@2.9.0.post0 -> six@1.17.0",
+          "s3transfer@0.19.3 -> botocore@1.44.23"
+        ],
+        "macos": [
+          "boto3@1.44.23 -> botocore@1.44.23",
+          "boto3@1.44.23 -> jmespath@1.1.0",
+          "boto3@1.44.23 -> s3transfer@0.19.3",
+          "botocore@1.44.23 -> jmespath@1.1.0",
+          "botocore@1.44.23 -> python-dateutil@2.9.0.post0",
+          "botocore@1.44.23 -> urllib3@2.8.0",
+          "python-dateutil@2.9.0.post0 -> six@1.17.0",
+          "s3transfer@0.19.3 -> botocore@1.44.23"
+        ],
+        "windows": [
+          "boto3@1.44.23 -> botocore@1.44.23",
+          "boto3@1.44.23 -> jmespath@1.1.0",
+          "boto3@1.44.23 -> s3transfer@0.19.3",
+          "botocore@1.44.23 -> jmespath@1.1.0",
+          "botocore@1.44.23 -> python-dateutil@2.9.0.post0",
+          "botocore@1.44.23 -> urllib3@2.8.0",
+          "python-dateutil@2.9.0.post0 -> six@1.17.0",
+          "s3transfer@0.19.3 -> botocore@1.44.23"
+        ]
+      },
+      "universal": {
+        "boto3@1.44.23 -> botocore@1.44.23": "",
+        "boto3@1.44.23 -> jmespath@1.1.0": "",
+        "boto3@1.44.23 -> s3transfer@0.19.3": "",
+        "botocore@1.44.23 -> jmespath@1.1.0": "",
+        "botocore@1.44.23 -> python-dateutil@2.9.0.post0": "",
+        "botocore@1.44.23 -> urllib3@2.8.0": "",
+        "python-dateutil@2.9.0.post0 -> six@1.17.0": "",
+        "s3transfer@0.19.3 -> botocore@1.44.23": ""
+      }
+    },
+    "build": {
+      "root": "build@1.6.1",
+      "sha256": {
+        "pyproject.toml": "383cf6c6a10bad5e895c596698c041581969b8b43019954a95594b63d5cfe1b4",
+        "uv.lock": "26649f878af9f1797b72b4e3b7ede2d913a4ddbec1073882fb9bcf8c166f29cf"
+      },
+      "syft": {
+        "edges": [
+          "build@1.6.1 -> colorama@0.4.6",
+          "build@1.6.1 -> packaging@26.4",
+          "build@1.6.1 -> pyproject-hooks@1.3.3"
+        ],
+        "packages": [
+          "build@1.6.1",
+          "colorama@0.4.6",
+          "packaging@26.4",
+          "pyproject-hooks@1.3.3"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "build@1.6.1 -> packaging@26.4",
+          "build@1.6.1 -> pyproject-hooks@1.3.3"
+        ],
+        "macos": [
+          "build@1.6.1 -> packaging@26.4",
+          "build@1.6.1 -> pyproject-hooks@1.3.3"
+        ],
+        "windows": [
+          "build@1.6.1 -> colorama@0.4.6",
+          "build@1.6.1 -> packaging@26.4",
+          "build@1.6.1 -> pyproject-hooks@1.3.3"
+        ]
+      },
+      "universal": {
+        "build@1.6.1 -> colorama@0.4.6": "os_name == 'nt'",
+        "build@1.6.1 -> packaging@26.4": "",
+        "build@1.6.1 -> pyproject-hooks@1.3.3": ""
+      }
+    },
+    "certifi": {
+      "root": "certifi@2026.11.20",
+      "sha256": {
+        "pyproject.toml": "12a933253d9b11533adb9d665a573ac53e8dff5b840954261bbf3a948d35d3be",
+        "uv.lock": "85be9113c5fa11bffd80d517acaa743d97249865ef91329871da49840d81c4eb"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "certifi@2026.11.20"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "click": {
+      "root": "click@8.5.1",
+      "sha256": {
+        "pyproject.toml": "94c1eb1debdc3b928fe4ed81a06eada150b3cd4993a65ed476ea65ea2d3de569",
+        "uv.lock": "5a3b91712a76161bbc2b1ab302ced5f73c680ba71bae7f5eab5ee2af52b0d1ca"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "click@8.5.1"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "colorama": {
+      "root": "colorama@0.4.6",
+      "sha256": {
+        "pyproject.toml": "655575f7b489b61d85d950e840f1e9ad0015355e3039c1bb6669ea47ec42fd9a",
+        "uv.lock": "709178568ed310eb1ca23bf3aece1c24d0abc99538d3f887767fc781649cfa46"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "colorama@0.4.6"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "coverage": {
+      "root": "coverage@7.18.0",
+      "sha256": {
+        "pyproject.toml": "c1fc102c4597beae5f101accc6fb7d13ac85cff1ec46c5a44c7d80c8fba8a379",
+        "uv.lock": "6aae7c740e06c6f69b4aeb1276dfcfab34a81c183ee9d3c42b1aeac6aa4a00b1"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "coverage@7.18.0"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "cryptography": {
+      "root": "cryptography@51.0.1",
+      "sha256": {
+        "pyproject.toml": "d6a55ec0fa25597340b87d0906e0a6837e8683920488f368f821f21d5a64e1d3",
+        "uv.lock": "df0c373ff77e96adde854f031bbdf5782279bfafe2aaf0be421a707555f2a495"
+      },
+      "syft": {
+        "edges": [
+          "cffi@2.1.1 -> pycparser@3.12",
+          "cryptography@51.0.1 -> cffi@2.1.1"
+        ],
+        "packages": [
+          "cffi@2.1.1",
+          "cryptography@51.0.1",
+          "pycparser@3.12"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "cffi@2.1.1 -> pycparser@3.12",
+          "cryptography@51.0.1 -> cffi@2.1.1"
+        ],
+        "macos": [
+          "cffi@2.1.1 -> pycparser@3.12",
+          "cryptography@51.0.1 -> cffi@2.1.1"
+        ],
+        "windows": [
+          "cffi@2.1.1 -> pycparser@3.12",
+          "cryptography@51.0.1 -> cffi@2.1.1"
+        ]
+      },
+      "universal": {
+        "cffi@2.1.1 -> pycparser@3.12": "implementation_name != 'PyPy'",
+        "cryptography@51.0.1 -> cffi@2.1.1": "platform_python_implementation != 'PyPy'"
+      }
+    },
+    "flake8": {
+      "root": "flake8@7.5.0",
+      "sha256": {
+        "pyproject.toml": "92ab66d811621a7244014eee48d12611e648256965bec02b37507bfb9f10a7c1",
+        "uv.lock": "9e51b397eaf2e4ef55cf9d1670ef87e827cdfa353f6894781568d0b6df0e79c3"
+      },
+      "syft": {
+        "edges": [
+          "flake8@7.5.0 -> mccabe@0.7.0",
+          "flake8@7.5.0 -> pycodestyle@2.15.0",
+          "flake8@7.5.0 -> pyflakes@4.1.0"
+        ],
+        "packages": [
+          "flake8@7.5.0",
+          "mccabe@0.7.0",
+          "pycodestyle@2.15.0",
+          "pyflakes@4.1.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "flake8@7.5.0 -> mccabe@0.7.0",
+          "flake8@7.5.0 -> pycodestyle@2.15.0",
+          "flake8@7.5.0 -> pyflakes@4.1.0"
+        ],
+        "macos": [
+          "flake8@7.5.0 -> mccabe@0.7.0",
+          "flake8@7.5.0 -> pycodestyle@2.15.0",
+          "flake8@7.5.0 -> pyflakes@4.1.0"
+        ],
+        "windows": [
+          "flake8@7.5.0 -> mccabe@0.7.0",
+          "flake8@7.5.0 -> pycodestyle@2.15.0",
+          "flake8@7.5.0 -> pyflakes@4.1.0"
+        ]
+      },
+      "universal": {
+        "flake8@7.5.0 -> mccabe@0.7.0": "",
+        "flake8@7.5.0 -> pycodestyle@2.15.0": "",
+        "flake8@7.5.0 -> pyflakes@4.1.0": ""
+      }
+    },
+    "importlib-metadata": {
+      "root": "importlib-metadata@10.2.0",
+      "sha256": {
+        "pyproject.toml": "27d58c8c11350ae9112ec08828a442485a51a17efe4d28e779ec89d4da44a440",
+        "uv.lock": "4b3c0bd5b4f5360eb7f9dc118a71b24ff90ab86b0b8a681322e99e94d56c256d"
+      },
+      "syft": {
+        "edges": [
+          "importlib-metadata@10.2.0 -> lazy-importer@0.1.0",
+          "importlib-metadata@10.2.0 -> zipp@4.1.2"
+        ],
+        "packages": [
+          "importlib-metadata@10.2.0",
+          "lazy-importer@0.1.0",
+          "zipp@4.1.2"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "importlib-metadata@10.2.0 -> lazy-importer@0.1.0",
+          "importlib-metadata@10.2.0 -> zipp@4.1.2"
+        ],
+        "macos": [
+          "importlib-metadata@10.2.0 -> lazy-importer@0.1.0",
+          "importlib-metadata@10.2.0 -> zipp@4.1.2"
+        ],
+        "windows": [
+          "importlib-metadata@10.2.0 -> lazy-importer@0.1.0",
+          "importlib-metadata@10.2.0 -> zipp@4.1.2"
+        ]
+      },
+      "universal": {
+        "importlib-metadata@10.2.0 -> lazy-importer@0.1.0": "",
+        "importlib-metadata@10.2.0 -> zipp@4.1.2": ""
+      }
+    },
+    "isort": {
+      "root": "isort@9.0.2",
+      "sha256": {
+        "pyproject.toml": "0e71df56be82ecb0c70fce3ee62d0ac2a81e17796699e9771828028d5177bfc3",
+        "uv.lock": "9eb6d436e262838d2d5b3019b8f03946678c4dd83ceb24f99ad3e7aef275c710"
+      },
+      "syft": {
+        "edges": [
+          "isort@9.0.2 -> mypy-extensions@1.2.0"
+        ],
+        "packages": [
+          "isort@9.0.2",
+          "mypy-extensions@1.2.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "isort@9.0.2 -> mypy-extensions@1.2.0"
+        ],
+        "macos": [
+          "isort@9.0.2 -> mypy-extensions@1.2.0"
+        ],
+        "windows": [
+          "isort@9.0.2 -> mypy-extensions@1.2.0"
+        ]
+      },
+      "universal": {
+        "isort@9.0.2 -> mypy-extensions@1.2.0": ""
+      }
+    },
+    "jinja2": {
+      "root": "jinja2@3.1.6",
+      "sha256": {
+        "pyproject.toml": "c31e42d8154384cfc66460a8f4eb250b912e27c65eef796449d6907f0ac4a707",
+        "uv.lock": "b916fa76f401472225188f8d44d9c4d66a8c5cebd02f49ccd3f33076444442e2"
+      },
+      "syft": {
+        "edges": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4"
+        ],
+        "packages": [
+          "jinja2@3.1.6",
+          "markupsafe@3.0.4"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4"
+        ],
+        "macos": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4"
+        ],
+        "windows": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4"
+        ]
+      },
+      "universal": {
+        "jinja2@3.1.6 -> markupsafe@3.0.4": ""
+      }
+    },
+    "lxml": {
+      "root": "lxml@6.2.1",
+      "sha256": {
+        "pyproject.toml": "341423a8273adaa3fb9d05babd10582ef2579ada7f0918c7aadaeaf3efc821e3",
+        "uv.lock": "4fe16e856ccc3f36d36c5ab9e95c15579b28b05716fe0e44b915dd9772a6d398"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "lxml@6.2.1"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "matplotlib": {
+      "root": "matplotlib@3.11.2",
+      "sha256": {
+        "pyproject.toml": "f72ee3ea007bb4a2c94253f0123ede67dfc02da938819d531515578b1f1c2c52",
+        "uv.lock": "1f06ffdbfb506ce027a2aea95c8f0711ce3767601ea945c1114a46b4b73032bc"
+      },
+      "syft": {
+        "edges": [
+          "contourpy@1.4.0 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> contourpy@1.4.0",
+          "matplotlib@3.11.2 -> cycler@0.12.1",
+          "matplotlib@3.11.2 -> fonttools@4.69.1",
+          "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+          "matplotlib@3.11.2 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> packaging@26.4",
+          "matplotlib@3.11.2 -> pillow@13.0.0",
+          "matplotlib@3.11.2 -> pyparsing@3.3.3",
+          "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ],
+        "packages": [
+          "contourpy@1.4.0",
+          "cycler@0.12.1",
+          "fonttools@4.69.1",
+          "kiwisolver@1.5.1",
+          "matplotlib@3.11.2",
+          "numpy@2.5.5",
+          "packaging@26.4",
+          "pillow@13.0.0",
+          "pyparsing@3.3.3",
+          "python-dateutil@4.0.0",
+          "tzdata@2026.6"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "contourpy@1.4.0 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> contourpy@1.4.0",
+          "matplotlib@3.11.2 -> cycler@0.12.1",
+          "matplotlib@3.11.2 -> fonttools@4.69.1",
+          "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+          "matplotlib@3.11.2 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> packaging@26.4",
+          "matplotlib@3.11.2 -> pillow@13.0.0",
+          "matplotlib@3.11.2 -> pyparsing@3.3.3",
+          "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ],
+        "macos": [
+          "contourpy@1.4.0 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> contourpy@1.4.0",
+          "matplotlib@3.11.2 -> cycler@0.12.1",
+          "matplotlib@3.11.2 -> fonttools@4.69.1",
+          "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+          "matplotlib@3.11.2 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> packaging@26.4",
+          "matplotlib@3.11.2 -> pillow@13.0.0",
+          "matplotlib@3.11.2 -> pyparsing@3.3.3",
+          "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ],
+        "windows": [
+          "contourpy@1.4.0 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> contourpy@1.4.0",
+          "matplotlib@3.11.2 -> cycler@0.12.1",
+          "matplotlib@3.11.2 -> fonttools@4.69.1",
+          "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+          "matplotlib@3.11.2 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> packaging@26.4",
+          "matplotlib@3.11.2 -> pillow@13.0.0",
+          "matplotlib@3.11.2 -> pyparsing@3.3.3",
+          "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ]
+      },
+      "universal": {
+        "contourpy@1.4.0 -> numpy@2.5.5": "",
+        "matplotlib@3.11.2 -> contourpy@1.4.0": "",
+        "matplotlib@3.11.2 -> cycler@0.12.1": "",
+        "matplotlib@3.11.2 -> fonttools@4.69.1": "",
+        "matplotlib@3.11.2 -> kiwisolver@1.5.1": "",
+        "matplotlib@3.11.2 -> numpy@2.5.5": "",
+        "matplotlib@3.11.2 -> packaging@26.4": "",
+        "matplotlib@3.11.2 -> pillow@13.0.0": "",
+        "matplotlib@3.11.2 -> pyparsing@3.3.3": "",
+        "matplotlib@3.11.2 -> python-dateutil@4.0.0": "",
+        "python-dateutil@4.0.0 -> tzdata@2026.6": ""
+      }
+    },
+    "mypy": {
+      "root": "mypy@2.4.1",
+      "sha256": {
+        "pyproject.toml": "d3c184e1d59a072799c977ead57878f1c9c14721b152cc2771b7b9e6c46089a5",
+        "uv.lock": "abf2f130526c0038db3e6fcc9c9fef2b4f60ce622b95c6998977200649d4382b"
+      },
+      "syft": {
+        "edges": [
+          "librt@0.17.0 -> mypy-extensions@1.2.0",
+          "mypy@2.4.1 -> ast-serialize@0.13.1",
+          "mypy@2.4.1 -> librt@0.17.0",
+          "mypy@2.4.1 -> mypy-extensions@1.2.0",
+          "mypy@2.4.1 -> pathspec@1.1.1",
+          "mypy@2.4.1 -> typing-extensions@4.16.0"
+        ],
+        "packages": [
+          "ast-serialize@0.13.1",
+          "librt@0.17.0",
+          "mypy-extensions@1.2.0",
+          "mypy@2.4.1",
+          "pathspec@1.1.1",
+          "typing-extensions@4.16.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "librt@0.17.0 -> mypy-extensions@1.2.0",
+          "mypy@2.4.1 -> ast-serialize@0.13.1",
+          "mypy@2.4.1 -> librt@0.17.0",
+          "mypy@2.4.1 -> mypy-extensions@1.2.0",
+          "mypy@2.4.1 -> pathspec@1.1.1",
+          "mypy@2.4.1 -> typing-extensions@4.16.0"
+        ],
+        "macos": [
+          "librt@0.17.0 -> mypy-extensions@1.2.0",
+          "mypy@2.4.1 -> ast-serialize@0.13.1",
+          "mypy@2.4.1 -> librt@0.17.0",
+          "mypy@2.4.1 -> mypy-extensions@1.2.0",
+          "mypy@2.4.1 -> pathspec@1.1.1",
+          "mypy@2.4.1 -> typing-extensions@4.16.0"
+        ],
+        "windows": [
+          "librt@0.17.0 -> mypy-extensions@1.2.0",
+          "mypy@2.4.1 -> ast-serialize@0.13.1",
+          "mypy@2.4.1 -> librt@0.17.0",
+          "mypy@2.4.1 -> mypy-extensions@1.2.0",
+          "mypy@2.4.1 -> pathspec@1.1.1",
+          "mypy@2.4.1 -> typing-extensions@4.16.0"
+        ]
+      },
+      "universal": {
+        "librt@0.17.0 -> mypy-extensions@1.2.0": "",
+        "mypy@2.4.1 -> ast-serialize@0.13.1": "",
+        "mypy@2.4.1 -> librt@0.17.0": "platform_python_implementation != 'PyPy'",
+        "mypy@2.4.1 -> mypy-extensions@1.2.0": "",
+        "mypy@2.4.1 -> pathspec@1.1.1": "",
+        "mypy@2.4.1 -> typing-extensions@4.16.0": ""
+      }
+    },
+    "numpy": {
+      "root": "numpy@2.5.5",
+      "sha256": {
+        "pyproject.toml": "bfabfab0adf231905d7f35a276442c0bc348b74f13b3e4a5c8b1cfa40d2a638a",
+        "uv.lock": "2830c433777fa05d991d091f1b8f49478cb4fd877a1ddaad137df9c6034dfe57"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "numpy@2.5.5"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "opencv-python": {
+      "root": "opencv-python@5.1.0.95",
+      "sha256": {
+        "pyproject.toml": "b688cfe0fdc9ad1f21561fb6e18cf7c6d542f2eb185ec94e6b818cf5bd4f9353",
+        "uv.lock": "133df786bdbeeecb716a1ac3da63e68c3cb06c35e5066361a8ab20534d24f7aa"
+      },
+      "syft": {
+        "edges": [
+          "opencv-python@5.1.0.95 -> numpy@2.5.5"
+        ],
+        "packages": [
+          "numpy@2.5.5",
+          "opencv-python@5.1.0.95"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "opencv-python@5.1.0.95 -> numpy@2.5.5"
+        ],
+        "macos": [
+          "opencv-python@5.1.0.95 -> numpy@2.5.5"
+        ],
+        "windows": [
+          "opencv-python@5.1.0.95 -> numpy@2.5.5"
+        ]
+      },
+      "universal": {
+        "opencv-python@5.1.0.95 -> numpy@2.5.5": ""
+      }
+    },
+    "packaging": {
+      "root": "packaging@26.4",
+      "sha256": {
+        "pyproject.toml": "fd956926323e791913c8191221ca716b50479ce98c1a8efda38a8ca8fc80051c",
+        "uv.lock": "0fcdd5d60f12bcc1b5c38c7d1cb6e57e7b83b224d8933537e6218d00f5b1f841"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "packaging@26.4"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "pandas": {
+      "root": "pandas@3.1.2",
+      "sha256": {
+        "pyproject.toml": "38e5fc663bce93c95d2d53a3f39d8a24bf967a553fdb4bc48ae823ccd5dba934",
+        "uv.lock": "2795ca78b4ef3e55949ffb058ebcc6f8c42b2ae2907e2fb2ceab126264014261"
+      },
+      "syft": {
+        "edges": [
+          "pandas@3.1.2 -> numpy@2.5.5",
+          "pandas@3.1.2 -> python-dateutil@4.0.0",
+          "pandas@3.1.2 -> tzdata@2026.6",
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ],
+        "packages": [
+          "numpy@2.5.5",
+          "pandas@3.1.2",
+          "python-dateutil@4.0.0",
+          "tzdata@2026.6"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "pandas@3.1.2 -> numpy@2.5.5",
+          "pandas@3.1.2 -> python-dateutil@4.0.0",
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ],
+        "macos": [
+          "pandas@3.1.2 -> numpy@2.5.5",
+          "pandas@3.1.2 -> python-dateutil@4.0.0",
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ],
+        "windows": [
+          "pandas@3.1.2 -> numpy@2.5.5",
+          "pandas@3.1.2 -> python-dateutil@4.0.0",
+          "pandas@3.1.2 -> tzdata@2026.6",
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ]
+      },
+      "universal": {
+        "pandas@3.1.2 -> numpy@2.5.5": "",
+        "pandas@3.1.2 -> python-dateutil@4.0.0": "",
+        "pandas@3.1.2 -> tzdata@2026.6": "sys_platform == 'emscripten' or sys_platform == 'win32'",
+        "python-dateutil@4.0.0 -> tzdata@2026.6": ""
+      }
+    },
+    "pillow": {
+      "root": "pillow@13.0.0",
+      "sha256": {
+        "pyproject.toml": "06e74973ff6fbdd358df4baa2f8bee3dcae3df56a0a62505bb9d5879d2d28521",
+        "uv.lock": "f7f76c72b31a9b3a61580538d8a3a9348b05ba878a3e15c1a8adaa3ad8f8e74d"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "pillow@13.0.0"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "pre-commit": {
+      "root": "pre-commit@4.7.0",
+      "sha256": {
+        "pyproject.toml": "5b6f62de268121d19ebf8f8c47a1038a60b50aed55e578b02c78e95ab71322d8",
+        "uv.lock": "7d67183439e93e8095f17ffe0525b6e22beb0e6f302f9930e83610fa9912e357"
+      },
+      "syft": {
+        "edges": [
+          "pre-commit@4.7.0 -> cfgv@3.5.0",
+          "pre-commit@4.7.0 -> identify@2.6.20",
+          "pre-commit@4.7.0 -> nodeenv@1.12.0",
+          "pre-commit@4.7.0 -> pyyaml@6.0.4",
+          "pre-commit@4.7.0 -> virtualenv@21.17.5",
+          "python-discovery@1.9.12 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> distlib@0.4.5",
+          "virtualenv@21.17.5 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> packaging@26.4",
+          "virtualenv@21.17.5 -> platformdirs@4.14.10",
+          "virtualenv@21.17.5 -> python-discovery@1.9.12"
+        ],
+        "packages": [
+          "cfgv@3.5.0",
+          "distlib@0.4.5",
+          "filelock@4.5.3",
+          "identify@2.6.20",
+          "nodeenv@1.12.0",
+          "packaging@26.4",
+          "platformdirs@4.14.10",
+          "pre-commit@4.7.0",
+          "python-discovery@1.9.12",
+          "pyyaml@6.0.4",
+          "virtualenv@21.17.5"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "pre-commit@4.7.0 -> cfgv@3.5.0",
+          "pre-commit@4.7.0 -> identify@2.6.20",
+          "pre-commit@4.7.0 -> nodeenv@1.12.0",
+          "pre-commit@4.7.0 -> pyyaml@6.0.4",
+          "pre-commit@4.7.0 -> virtualenv@21.17.5",
+          "python-discovery@1.9.12 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> distlib@0.4.5",
+          "virtualenv@21.17.5 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> packaging@26.4",
+          "virtualenv@21.17.5 -> platformdirs@4.14.10",
+          "virtualenv@21.17.5 -> python-discovery@1.9.12"
+        ],
+        "macos": [
+          "pre-commit@4.7.0 -> cfgv@3.5.0",
+          "pre-commit@4.7.0 -> identify@2.6.20",
+          "pre-commit@4.7.0 -> nodeenv@1.12.0",
+          "pre-commit@4.7.0 -> pyyaml@6.0.4",
+          "pre-commit@4.7.0 -> virtualenv@21.17.5",
+          "python-discovery@1.9.12 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> distlib@0.4.5",
+          "virtualenv@21.17.5 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> packaging@26.4",
+          "virtualenv@21.17.5 -> platformdirs@4.14.10",
+          "virtualenv@21.17.5 -> python-discovery@1.9.12"
+        ],
+        "windows": [
+          "pre-commit@4.7.0 -> cfgv@3.5.0",
+          "pre-commit@4.7.0 -> identify@2.6.20",
+          "pre-commit@4.7.0 -> nodeenv@1.12.0",
+          "pre-commit@4.7.0 -> pyyaml@6.0.4",
+          "pre-commit@4.7.0 -> virtualenv@21.17.5",
+          "python-discovery@1.9.12 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> distlib@0.4.5",
+          "virtualenv@21.17.5 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> packaging@26.4",
+          "virtualenv@21.17.5 -> platformdirs@4.14.10",
+          "virtualenv@21.17.5 -> python-discovery@1.9.12"
+        ]
+      },
+      "universal": {
+        "pre-commit@4.7.0 -> cfgv@3.5.0": "",
+        "pre-commit@4.7.0 -> identify@2.6.20": "",
+        "pre-commit@4.7.0 -> nodeenv@1.12.0": "",
+        "pre-commit@4.7.0 -> pyyaml@6.0.4": "",
+        "pre-commit@4.7.0 -> virtualenv@21.17.5": "",
+        "python-discovery@1.9.12 -> filelock@4.5.3": "",
+        "virtualenv@21.17.5 -> distlib@0.4.5": "",
+        "virtualenv@21.17.5 -> filelock@4.5.3": "",
+        "virtualenv@21.17.5 -> packaging@26.4": "",
+        "virtualenv@21.17.5 -> platformdirs@4.14.10": "",
+        "virtualenv@21.17.5 -> python-discovery@1.9.12": ""
+      }
+    },
+    "psutil": {
+      "root": "psutil@7.2.2",
+      "sha256": {
+        "pyproject.toml": "16d0b17278727facb3054b4412f70899dd75f554d76e5377c11fa2f21163ce97",
+        "uv.lock": "dc80fe85d5c52fcdeb8ed8c125c97a0b599ce5dbc9fc7728de70be4ebd3b2c04"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "psutil@7.2.2"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "pydantic": {
+      "root": "pydantic@2.14.4",
+      "sha256": {
+        "pyproject.toml": "ec0f0d9cfe72f011e69820926f27ca81d56d8ac50b5e16408a7fd4eb0f4ba30f",
+        "uv.lock": "c035a0a2cb47e1ef60303185cff92ec9240614a1fb4d8a8f2717e43a6a0ea6ff"
+      },
+      "syft": {
+        "edges": [
+          "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> annotated-types@0.8.0",
+          "pydantic@2.14.4 -> pydantic-core@2.50.5",
+          "pydantic@2.14.4 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> typing-inspection@0.4.5",
+          "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+        ],
+        "packages": [
+          "annotated-types@0.8.0",
+          "pydantic-core@2.50.5",
+          "pydantic@2.14.4",
+          "typing-extensions@4.16.0",
+          "typing-inspection@0.4.5"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> annotated-types@0.8.0",
+          "pydantic@2.14.4 -> pydantic-core@2.50.5",
+          "pydantic@2.14.4 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> typing-inspection@0.4.5",
+          "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+        ],
+        "macos": [
+          "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> annotated-types@0.8.0",
+          "pydantic@2.14.4 -> pydantic-core@2.50.5",
+          "pydantic@2.14.4 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> typing-inspection@0.4.5",
+          "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+        ],
+        "windows": [
+          "pydantic-core@2.50.5 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> annotated-types@0.8.0",
+          "pydantic@2.14.4 -> pydantic-core@2.50.5",
+          "pydantic@2.14.4 -> typing-extensions@4.16.0",
+          "pydantic@2.14.4 -> typing-inspection@0.4.5",
+          "typing-inspection@0.4.5 -> typing-extensions@4.16.0"
+        ]
+      },
+      "universal": {
+        "pydantic-core@2.50.5 -> typing-extensions@4.16.0": "",
+        "pydantic@2.14.4 -> annotated-types@0.8.0": "",
+        "pydantic@2.14.4 -> pydantic-core@2.50.5": "",
+        "pydantic@2.14.4 -> typing-extensions@4.16.0": "",
+        "pydantic@2.14.4 -> typing-inspection@0.4.5": "",
+        "typing-inspection@0.4.5 -> typing-extensions@4.16.0": ""
+      }
+    },
+    "pylint": {
+      "root": "pylint@4.2.0",
+      "sha256": {
+        "pyproject.toml": "5fd971081fe8106902f23fda074c94d37c9fa0bd16017a7309b55e1f5216be2b",
+        "uv.lock": "36e5fcdb3e2d0480a40581b6c1999676b565d575b597cc24355904854fdfd753"
+      },
+      "syft": {
+        "edges": [
+          "isort@9.0.2 -> mypy-extensions@1.2.0",
+          "pylint@4.2.0 -> astroid@4.4.1",
+          "pylint@4.2.0 -> colorama@0.4.6",
+          "pylint@4.2.0 -> dill@0.4.1",
+          "pylint@4.2.0 -> isort@9.0.2",
+          "pylint@4.2.0 -> mccabe@0.7.0",
+          "pylint@4.2.0 -> platformdirs@4.14.10",
+          "pylint@4.2.0 -> tomlkit@0.15.3"
+        ],
+        "packages": [
+          "astroid@4.4.1",
+          "colorama@0.4.6",
+          "dill@0.4.1",
+          "isort@9.0.2",
+          "mccabe@0.7.0",
+          "mypy-extensions@1.2.0",
+          "platformdirs@4.14.10",
+          "pylint@4.2.0",
+          "tomlkit@0.15.3"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "isort@9.0.2 -> mypy-extensions@1.2.0",
+          "pylint@4.2.0 -> astroid@4.4.1",
+          "pylint@4.2.0 -> dill@0.4.1",
+          "pylint@4.2.0 -> isort@9.0.2",
+          "pylint@4.2.0 -> mccabe@0.7.0",
+          "pylint@4.2.0 -> platformdirs@4.14.10",
+          "pylint@4.2.0 -> tomlkit@0.15.3"
+        ],
+        "macos": [
+          "isort@9.0.2 -> mypy-extensions@1.2.0",
+          "pylint@4.2.0 -> astroid@4.4.1",
+          "pylint@4.2.0 -> dill@0.4.1",
+          "pylint@4.2.0 -> isort@9.0.2",
+          "pylint@4.2.0 -> mccabe@0.7.0",
+          "pylint@4.2.0 -> platformdirs@4.14.10",
+          "pylint@4.2.0 -> tomlkit@0.15.3"
+        ],
+        "windows": [
+          "isort@9.0.2 -> mypy-extensions@1.2.0",
+          "pylint@4.2.0 -> astroid@4.4.1",
+          "pylint@4.2.0 -> colorama@0.4.6",
+          "pylint@4.2.0 -> dill@0.4.1",
+          "pylint@4.2.0 -> isort@9.0.2",
+          "pylint@4.2.0 -> mccabe@0.7.0",
+          "pylint@4.2.0 -> platformdirs@4.14.10",
+          "pylint@4.2.0 -> tomlkit@0.15.3"
+        ]
+      },
+      "universal": {
+        "isort@9.0.2 -> mypy-extensions@1.2.0": "",
+        "pylint@4.2.0 -> astroid@4.4.1": "",
+        "pylint@4.2.0 -> colorama@0.4.6": "sys_platform == 'win32'",
+        "pylint@4.2.0 -> dill@0.4.1": "",
+        "pylint@4.2.0 -> isort@9.0.2": "",
+        "pylint@4.2.0 -> mccabe@0.7.0": "",
+        "pylint@4.2.0 -> platformdirs@4.14.10": "",
+        "pylint@4.2.0 -> tomlkit@0.15.3": ""
+      }
+    },
+    "pytest-cov": {
+      "root": "pytest-cov@7.1.0",
+      "sha256": {
+        "pyproject.toml": "94c1cdddd6247134308f093f85767f381e59df033e5bf0bc4d9e1479c3031cb9",
+        "uv.lock": "10a790a319cc9812b85326bb6860e0bb4b54277f5f373721b292ef23cedd8e51"
+      },
+      "syft": {
+        "edges": [
+          "pytest-cov@7.1.0 -> coverage@7.18.0",
+          "pytest-cov@7.1.0 -> pluggy@1.7.0",
+          "pytest-cov@7.1.0 -> pytest@9.2.0",
+          "pytest@9.2.0 -> colorama@0.4.6",
+          "pytest@9.2.0 -> iniconfig@2.3.1",
+          "pytest@9.2.0 -> packaging@26.4",
+          "pytest@9.2.0 -> pluggy@1.7.0",
+          "pytest@9.2.0 -> pygments@2.21.0"
+        ],
+        "packages": [
+          "colorama@0.4.6",
+          "coverage@7.18.0",
+          "iniconfig@2.3.1",
+          "packaging@26.4",
+          "pluggy@1.7.0",
+          "pygments@2.21.0",
+          "pytest-cov@7.1.0",
+          "pytest@9.2.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "pytest-cov@7.1.0 -> coverage@7.18.0",
+          "pytest-cov@7.1.0 -> pluggy@1.7.0",
+          "pytest-cov@7.1.0 -> pytest@9.2.0",
+          "pytest@9.2.0 -> iniconfig@2.3.1",
+          "pytest@9.2.0 -> packaging@26.4",
+          "pytest@9.2.0 -> pluggy@1.7.0",
+          "pytest@9.2.0 -> pygments@2.21.0"
+        ],
+        "macos": [
+          "pytest-cov@7.1.0 -> coverage@7.18.0",
+          "pytest-cov@7.1.0 -> pluggy@1.7.0",
+          "pytest-cov@7.1.0 -> pytest@9.2.0",
+          "pytest@9.2.0 -> iniconfig@2.3.1",
+          "pytest@9.2.0 -> packaging@26.4",
+          "pytest@9.2.0 -> pluggy@1.7.0",
+          "pytest@9.2.0 -> pygments@2.21.0"
+        ],
+        "windows": [
+          "pytest-cov@7.1.0 -> coverage@7.18.0",
+          "pytest-cov@7.1.0 -> pluggy@1.7.0",
+          "pytest-cov@7.1.0 -> pytest@9.2.0",
+          "pytest@9.2.0 -> colorama@0.4.6",
+          "pytest@9.2.0 -> iniconfig@2.3.1",
+          "pytest@9.2.0 -> packaging@26.4",
+          "pytest@9.2.0 -> pluggy@1.7.0",
+          "pytest@9.2.0 -> pygments@2.21.0"
+        ]
+      },
+      "universal": {
+        "pytest-cov@7.1.0 -> coverage@7.18.0": "",
+        "pytest-cov@7.1.0 -> pluggy@1.7.0": "",
+        "pytest-cov@7.1.0 -> pytest@9.2.0": "",
+        "pytest@9.2.0 -> colorama@0.4.6": "sys_platform == 'win32'",
+        "pytest@9.2.0 -> iniconfig@2.3.1": "",
+        "pytest@9.2.0 -> packaging@26.4": "",
+        "pytest@9.2.0 -> pluggy@1.7.0": "",
+        "pytest@9.2.0 -> pygments@2.21.0": ""
+      }
+    },
+    "python-dateutil": {
+      "root": "python-dateutil@4.0.0",
+      "sha256": {
+        "pyproject.toml": "95ac0939c908bcca59dda1d087239cbee4393d79a6d9ba280a42e247e0cbe1cf",
+        "uv.lock": "79a57efee1a6d909fb81101b6567ec1c77cd6c4dcb479cfd924cc03e2932c30c"
+      },
+      "syft": {
+        "edges": [
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ],
+        "packages": [
+          "python-dateutil@4.0.0",
+          "tzdata@2026.6"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ],
+        "macos": [
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ],
+        "windows": [
+          "python-dateutil@4.0.0 -> tzdata@2026.6"
+        ]
+      },
+      "universal": {
+        "python-dateutil@4.0.0 -> tzdata@2026.6": ""
+      }
+    },
+    "python-dotenv": {
+      "root": "python-dotenv@1.2.4",
+      "sha256": {
+        "pyproject.toml": "adce7e0b54ab504d6a4f76451e322ef8b56815502b3d7c6d6715fa8c2fc5745c",
+        "uv.lock": "905da1c661994a44a869dd8fa743dc29e300ad6091d7ff0adc079639779a5a68"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "python-dotenv@1.2.4"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "pytz": {
+      "root": "pytz@2026.6",
+      "sha256": {
+        "pyproject.toml": "1972004669baf6e18f611070ac54f8cc2bc18feeec329f51f50a29383e06024d",
+        "uv.lock": "478c9cfa7d40a90e529d27c2b3d0c7d4f7fdfe6e9a37d22e31092136892f71b9"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "pytz@2026.6"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "pyyaml": {
+      "root": "pyyaml@6.0.4",
+      "sha256": {
+        "pyproject.toml": "44505822c9d6a4d4a02608b3a2bc719eaa4901abb04a90b98206edf458b12e09",
+        "uv.lock": "efea5bb964cff92407776cbafd718d6470b6019610f05d04e1123721b363f91c"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "pyyaml@6.0.4"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "rich": {
+      "root": "rich@15.0.0",
+      "sha256": {
+        "pyproject.toml": "0701c1df702af09a7e1d608f10e317f3b8679e7f6ca321e796c28ee9826ccd3e",
+        "uv.lock": "1760a3af481d6445e26e647d805293af0de190069232255421bca78e616c7ae1"
+      },
+      "syft": {
+        "edges": [
+          "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+          "rich@15.0.0 -> markdown-it-py@4.3.0",
+          "rich@15.0.0 -> pygments@2.21.0"
+        ],
+        "packages": [
+          "markdown-it-py@4.3.0",
+          "mdurl@0.1.2",
+          "pygments@2.21.0",
+          "rich@15.0.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+          "rich@15.0.0 -> markdown-it-py@4.3.0",
+          "rich@15.0.0 -> pygments@2.21.0"
+        ],
+        "macos": [
+          "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+          "rich@15.0.0 -> markdown-it-py@4.3.0",
+          "rich@15.0.0 -> pygments@2.21.0"
+        ],
+        "windows": [
+          "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+          "rich@15.0.0 -> markdown-it-py@4.3.0",
+          "rich@15.0.0 -> pygments@2.21.0"
+        ]
+      },
+      "universal": {
+        "markdown-it-py@4.3.0 -> mdurl@0.1.2": "",
+        "rich@15.0.0 -> markdown-it-py@4.3.0": "",
+        "rich@15.0.0 -> pygments@2.21.0": ""
+      }
+    },
+    "scikit-learn": {
+      "root": "scikit-learn@1.10.0",
+      "sha256": {
+        "pyproject.toml": "2cee8d5e0f6cd7768118c30480940afbfac05ba075b9fc3ad9ddf249ba0d9b34",
+        "uv.lock": "860563d73198f95964f82dd844595a6fa1c5a63599798a2b5dd5ab9af5372615"
+      },
+      "syft": {
+        "edges": [
+          "joblib@1.6.0 -> cloudpickle@3.1.3",
+          "scikit-learn@1.10.0 -> joblib@1.6.0",
+          "scikit-learn@1.10.0 -> narwhals@2.31.0",
+          "scikit-learn@1.10.0 -> numpy@2.5.5",
+          "scikit-learn@1.10.0 -> scipy@1.18.1",
+          "scikit-learn@1.10.0 -> threadpoolctl@3.8.0",
+          "scipy@1.18.1 -> numpy@2.5.5"
+        ],
+        "packages": [
+          "cloudpickle@3.1.3",
+          "joblib@1.6.0",
+          "narwhals@2.31.0",
+          "numpy@2.5.5",
+          "scikit-learn@1.10.0",
+          "scipy@1.18.1",
+          "threadpoolctl@3.8.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "joblib@1.6.0 -> cloudpickle@3.1.3",
+          "scikit-learn@1.10.0 -> joblib@1.6.0",
+          "scikit-learn@1.10.0 -> narwhals@2.31.0",
+          "scikit-learn@1.10.0 -> numpy@2.5.5",
+          "scikit-learn@1.10.0 -> scipy@1.18.1",
+          "scikit-learn@1.10.0 -> threadpoolctl@3.8.0",
+          "scipy@1.18.1 -> numpy@2.5.5"
+        ],
+        "macos": [
+          "joblib@1.6.0 -> cloudpickle@3.1.3",
+          "scikit-learn@1.10.0 -> joblib@1.6.0",
+          "scikit-learn@1.10.0 -> narwhals@2.31.0",
+          "scikit-learn@1.10.0 -> numpy@2.5.5",
+          "scikit-learn@1.10.0 -> scipy@1.18.1",
+          "scikit-learn@1.10.0 -> threadpoolctl@3.8.0",
+          "scipy@1.18.1 -> numpy@2.5.5"
+        ],
+        "windows": [
+          "joblib@1.6.0 -> cloudpickle@3.1.3",
+          "scikit-learn@1.10.0 -> joblib@1.6.0",
+          "scikit-learn@1.10.0 -> narwhals@2.31.0",
+          "scikit-learn@1.10.0 -> numpy@2.5.5",
+          "scikit-learn@1.10.0 -> scipy@1.18.1",
+          "scikit-learn@1.10.0 -> threadpoolctl@3.8.0",
+          "scipy@1.18.1 -> numpy@2.5.5"
+        ]
+      },
+      "universal": {
+        "joblib@1.6.0 -> cloudpickle@3.1.3": "",
+        "scikit-learn@1.10.0 -> joblib@1.6.0": "",
+        "scikit-learn@1.10.0 -> narwhals@2.31.0": "",
+        "scikit-learn@1.10.0 -> numpy@2.5.5": "",
+        "scikit-learn@1.10.0 -> scipy@1.18.1": "",
+        "scikit-learn@1.10.0 -> threadpoolctl@3.8.0": "",
+        "scipy@1.18.1 -> numpy@2.5.5": ""
+      }
+    },
+    "scipy": {
+      "root": "scipy@1.18.1",
+      "sha256": {
+        "pyproject.toml": "6a6e548ca688d2f000bb4b9ab9f61cbc2c432f73d92f78d4b59ead00e8fd8508",
+        "uv.lock": "ec7a5aa014fc6abc94ec91939e894ea1882009ca615bc2e83c3befd4f94adf4c"
+      },
+      "syft": {
+        "edges": [
+          "scipy@1.18.1 -> numpy@2.5.5"
+        ],
+        "packages": [
+          "numpy@2.5.5",
+          "scipy@1.18.1"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "scipy@1.18.1 -> numpy@2.5.5"
+        ],
+        "macos": [
+          "scipy@1.18.1 -> numpy@2.5.5"
+        ],
+        "windows": [
+          "scipy@1.18.1 -> numpy@2.5.5"
+        ]
+      },
+      "universal": {
+        "scipy@1.18.1 -> numpy@2.5.5": ""
+      }
+    },
+    "seaborn": {
+      "root": "seaborn@0.13.2",
+      "sha256": {
+        "pyproject.toml": "fb1d14529e88732eac81c6fb2e1c8081199ec75b309ab6115bcb722661a94541",
+        "uv.lock": "1d8f237875496270ff69da86b31ed57c0d2c5a44246417ee168e67666d6cb4e7"
+      },
+      "syft": {
+        "edges": [
+          "contourpy@1.4.0 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> contourpy@1.4.0",
+          "matplotlib@3.11.2 -> cycler@0.12.1",
+          "matplotlib@3.11.2 -> fonttools@4.69.1",
+          "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+          "matplotlib@3.11.2 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> packaging@26.4",
+          "matplotlib@3.11.2 -> pillow@13.0.0",
+          "matplotlib@3.11.2 -> pyparsing@3.3.3",
+          "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+          "pandas@3.1.2 -> numpy@2.5.5",
+          "pandas@3.1.2 -> python-dateutil@4.0.0",
+          "pandas@3.1.2 -> tzdata@2026.6",
+          "python-dateutil@4.0.0 -> tzdata@2026.6",
+          "seaborn@0.13.2 -> matplotlib@3.11.2",
+          "seaborn@0.13.2 -> numpy@2.5.5",
+          "seaborn@0.13.2 -> pandas@3.1.2"
+        ],
+        "packages": [
+          "contourpy@1.4.0",
+          "cycler@0.12.1",
+          "fonttools@4.69.1",
+          "kiwisolver@1.5.1",
+          "matplotlib@3.11.2",
+          "numpy@2.5.5",
+          "packaging@26.4",
+          "pandas@3.1.2",
+          "pillow@13.0.0",
+          "pyparsing@3.3.3",
+          "python-dateutil@4.0.0",
+          "seaborn@0.13.2",
+          "tzdata@2026.6"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "contourpy@1.4.0 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> contourpy@1.4.0",
+          "matplotlib@3.11.2 -> cycler@0.12.1",
+          "matplotlib@3.11.2 -> fonttools@4.69.1",
+          "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+          "matplotlib@3.11.2 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> packaging@26.4",
+          "matplotlib@3.11.2 -> pillow@13.0.0",
+          "matplotlib@3.11.2 -> pyparsing@3.3.3",
+          "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+          "pandas@3.1.2 -> numpy@2.5.5",
+          "pandas@3.1.2 -> python-dateutil@4.0.0",
+          "python-dateutil@4.0.0 -> tzdata@2026.6",
+          "seaborn@0.13.2 -> matplotlib@3.11.2",
+          "seaborn@0.13.2 -> numpy@2.5.5",
+          "seaborn@0.13.2 -> pandas@3.1.2"
+        ],
+        "macos": [
+          "contourpy@1.4.0 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> contourpy@1.4.0",
+          "matplotlib@3.11.2 -> cycler@0.12.1",
+          "matplotlib@3.11.2 -> fonttools@4.69.1",
+          "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+          "matplotlib@3.11.2 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> packaging@26.4",
+          "matplotlib@3.11.2 -> pillow@13.0.0",
+          "matplotlib@3.11.2 -> pyparsing@3.3.3",
+          "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+          "pandas@3.1.2 -> numpy@2.5.5",
+          "pandas@3.1.2 -> python-dateutil@4.0.0",
+          "python-dateutil@4.0.0 -> tzdata@2026.6",
+          "seaborn@0.13.2 -> matplotlib@3.11.2",
+          "seaborn@0.13.2 -> numpy@2.5.5",
+          "seaborn@0.13.2 -> pandas@3.1.2"
+        ],
+        "windows": [
+          "contourpy@1.4.0 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> contourpy@1.4.0",
+          "matplotlib@3.11.2 -> cycler@0.12.1",
+          "matplotlib@3.11.2 -> fonttools@4.69.1",
+          "matplotlib@3.11.2 -> kiwisolver@1.5.1",
+          "matplotlib@3.11.2 -> numpy@2.5.5",
+          "matplotlib@3.11.2 -> packaging@26.4",
+          "matplotlib@3.11.2 -> pillow@13.0.0",
+          "matplotlib@3.11.2 -> pyparsing@3.3.3",
+          "matplotlib@3.11.2 -> python-dateutil@4.0.0",
+          "pandas@3.1.2 -> numpy@2.5.5",
+          "pandas@3.1.2 -> python-dateutil@4.0.0",
+          "pandas@3.1.2 -> tzdata@2026.6",
+          "python-dateutil@4.0.0 -> tzdata@2026.6",
+          "seaborn@0.13.2 -> matplotlib@3.11.2",
+          "seaborn@0.13.2 -> numpy@2.5.5",
+          "seaborn@0.13.2 -> pandas@3.1.2"
+        ]
+      },
+      "universal": {
+        "contourpy@1.4.0 -> numpy@2.5.5": "",
+        "matplotlib@3.11.2 -> contourpy@1.4.0": "",
+        "matplotlib@3.11.2 -> cycler@0.12.1": "",
+        "matplotlib@3.11.2 -> fonttools@4.69.1": "",
+        "matplotlib@3.11.2 -> kiwisolver@1.5.1": "",
+        "matplotlib@3.11.2 -> numpy@2.5.5": "",
+        "matplotlib@3.11.2 -> packaging@26.4": "",
+        "matplotlib@3.11.2 -> pillow@13.0.0": "",
+        "matplotlib@3.11.2 -> pyparsing@3.3.3": "",
+        "matplotlib@3.11.2 -> python-dateutil@4.0.0": "",
+        "pandas@3.1.2 -> numpy@2.5.5": "",
+        "pandas@3.1.2 -> python-dateutil@4.0.0": "",
+        "pandas@3.1.2 -> tzdata@2026.6": "sys_platform == 'emscripten' or sys_platform == 'win32'",
+        "python-dateutil@4.0.0 -> tzdata@2026.6": "",
+        "seaborn@0.13.2 -> matplotlib@3.11.2": "",
+        "seaborn@0.13.2 -> numpy@2.5.5": "",
+        "seaborn@0.13.2 -> pandas@3.1.2": ""
+      }
+    },
+    "setuptools": {
+      "root": "setuptools@84.2.1",
+      "sha256": {
+        "pyproject.toml": "bca1952f02dd664ffce5a94aefc49161f24adc0aa24c9f8f748f8584f7082bc2",
+        "uv.lock": "e69dad2de39edf0d2fa0446ce11089cd0076d6e93b75f03c8e9baf17ff2fde8f"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "setuptools@84.2.1"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "six": {
+      "root": "six@1.17.0",
+      "sha256": {
+        "pyproject.toml": "3600fe7f5708a0d88157fda50160e431319155dac26e41c519a9d9cabddf54f0",
+        "uv.lock": "1572fee14794bfde6245c99e145672efc9c5d3ed50680f78abd03e58ae711d39"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "six@1.17.0"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "sphinx-rtd-theme": {
+      "root": "sphinx-rtd-theme@3.1.0",
+      "sha256": {
+        "pyproject.toml": "ca6ca930a97323e120187a2842291219b9a7bdfe786480e6eaf4b992f80874d3",
+        "uv.lock": "1b593095fdc9f2d0e4e88291dc66afb5a9eb73003dfdfd3a75364521677f9bd9"
+      },
+      "syft": {
+        "edges": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0",
+          "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+          "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+          "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jquery@4.1",
+          "sphinx@9.2.0 -> alabaster@1.0.0",
+          "sphinx@9.2.0 -> babel@2.19.0",
+          "sphinx@9.2.0 -> colorama@0.4.6",
+          "sphinx@9.2.0 -> docutils@0.22.4",
+          "sphinx@9.2.0 -> imagesize@2.0.1",
+          "sphinx@9.2.0 -> jinja2@3.1.6",
+          "sphinx@9.2.0 -> packaging@26.4",
+          "sphinx@9.2.0 -> pygments@2.21.0",
+          "sphinx@9.2.0 -> requests@2.34.2",
+          "sphinx@9.2.0 -> roman-numerals@4.1.0",
+          "sphinx@9.2.0 -> snowballstemmer@3.2.1",
+          "sphinx@9.2.0 -> sphinxcontrib-applehelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-devhelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-htmlhelp@2.1.0",
+          "sphinx@9.2.0 -> sphinxcontrib-jsmath@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-qthelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-serializinghtml@2.0.0",
+          "sphinxcontrib-jquery@4.1 -> sphinx@9.2.0"
+        ],
+        "packages": [
+          "alabaster@1.0.0",
+          "babel@2.19.0",
+          "certifi@2026.11.20",
+          "charset-normalizer@3.5.3",
+          "colorama@0.4.6",
+          "docutils@0.22.4",
+          "idna@3.22",
+          "imagesize@2.0.1",
+          "jinja2@3.1.6",
+          "markupsafe@3.0.4",
+          "packaging@26.4",
+          "pygments@2.21.0",
+          "requests@2.34.2",
+          "roman-numerals@4.1.0",
+          "snowballstemmer@3.2.1",
+          "sphinx-rtd-theme@3.1.0",
+          "sphinx@9.2.0",
+          "sphinxcontrib-applehelp@2.0.0",
+          "sphinxcontrib-devhelp@2.0.0",
+          "sphinxcontrib-htmlhelp@2.1.0",
+          "sphinxcontrib-jquery@4.1",
+          "sphinxcontrib-jsmath@2.0.0",
+          "sphinxcontrib-qthelp@2.0.0",
+          "sphinxcontrib-serializinghtml@2.0.0",
+          "urllib3@2.8.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0",
+          "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+          "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+          "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jquery@4.1",
+          "sphinx@9.2.0 -> alabaster@1.0.0",
+          "sphinx@9.2.0 -> babel@2.19.0",
+          "sphinx@9.2.0 -> docutils@0.22.4",
+          "sphinx@9.2.0 -> imagesize@2.0.1",
+          "sphinx@9.2.0 -> jinja2@3.1.6",
+          "sphinx@9.2.0 -> packaging@26.4",
+          "sphinx@9.2.0 -> pygments@2.21.0",
+          "sphinx@9.2.0 -> requests@2.34.2",
+          "sphinx@9.2.0 -> roman-numerals@4.1.0",
+          "sphinx@9.2.0 -> snowballstemmer@3.2.1",
+          "sphinx@9.2.0 -> sphinxcontrib-applehelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-devhelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-htmlhelp@2.1.0",
+          "sphinx@9.2.0 -> sphinxcontrib-jsmath@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-qthelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-serializinghtml@2.0.0",
+          "sphinxcontrib-jquery@4.1 -> sphinx@9.2.0"
+        ],
+        "macos": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0",
+          "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+          "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+          "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jquery@4.1",
+          "sphinx@9.2.0 -> alabaster@1.0.0",
+          "sphinx@9.2.0 -> babel@2.19.0",
+          "sphinx@9.2.0 -> docutils@0.22.4",
+          "sphinx@9.2.0 -> imagesize@2.0.1",
+          "sphinx@9.2.0 -> jinja2@3.1.6",
+          "sphinx@9.2.0 -> packaging@26.4",
+          "sphinx@9.2.0 -> pygments@2.21.0",
+          "sphinx@9.2.0 -> requests@2.34.2",
+          "sphinx@9.2.0 -> roman-numerals@4.1.0",
+          "sphinx@9.2.0 -> snowballstemmer@3.2.1",
+          "sphinx@9.2.0 -> sphinxcontrib-applehelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-devhelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-htmlhelp@2.1.0",
+          "sphinx@9.2.0 -> sphinxcontrib-jsmath@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-qthelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-serializinghtml@2.0.0",
+          "sphinxcontrib-jquery@4.1 -> sphinx@9.2.0"
+        ],
+        "windows": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0",
+          "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4",
+          "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0",
+          "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jquery@4.1",
+          "sphinx@9.2.0 -> alabaster@1.0.0",
+          "sphinx@9.2.0 -> babel@2.19.0",
+          "sphinx@9.2.0 -> colorama@0.4.6",
+          "sphinx@9.2.0 -> docutils@0.22.4",
+          "sphinx@9.2.0 -> imagesize@2.0.1",
+          "sphinx@9.2.0 -> jinja2@3.1.6",
+          "sphinx@9.2.0 -> packaging@26.4",
+          "sphinx@9.2.0 -> pygments@2.21.0",
+          "sphinx@9.2.0 -> requests@2.34.2",
+          "sphinx@9.2.0 -> roman-numerals@4.1.0",
+          "sphinx@9.2.0 -> snowballstemmer@3.2.1",
+          "sphinx@9.2.0 -> sphinxcontrib-applehelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-devhelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-htmlhelp@2.1.0",
+          "sphinx@9.2.0 -> sphinxcontrib-jsmath@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-qthelp@2.0.0",
+          "sphinx@9.2.0 -> sphinxcontrib-serializinghtml@2.0.0",
+          "sphinxcontrib-jquery@4.1 -> sphinx@9.2.0"
+        ]
+      },
+      "universal": {
+        "jinja2@3.1.6 -> markupsafe@3.0.4": "",
+        "requests@2.34.2 -> certifi@2026.11.20": "",
+        "requests@2.34.2 -> charset-normalizer@3.5.3": "",
+        "requests@2.34.2 -> idna@3.22": "",
+        "requests@2.34.2 -> urllib3@2.8.0": "",
+        "sphinx-rtd-theme@3.1.0 -> docutils@0.22.4": "",
+        "sphinx-rtd-theme@3.1.0 -> sphinx@9.2.0": "",
+        "sphinx-rtd-theme@3.1.0 -> sphinxcontrib-jquery@4.1": "",
+        "sphinx@9.2.0 -> alabaster@1.0.0": "",
+        "sphinx@9.2.0 -> babel@2.19.0": "",
+        "sphinx@9.2.0 -> colorama@0.4.6": "sys_platform == 'win32'",
+        "sphinx@9.2.0 -> docutils@0.22.4": "",
+        "sphinx@9.2.0 -> imagesize@2.0.1": "",
+        "sphinx@9.2.0 -> jinja2@3.1.6": "",
+        "sphinx@9.2.0 -> packaging@26.4": "",
+        "sphinx@9.2.0 -> pygments@2.21.0": "",
+        "sphinx@9.2.0 -> requests@2.34.2": "",
+        "sphinx@9.2.0 -> roman-numerals@4.1.0": "",
+        "sphinx@9.2.0 -> snowballstemmer@3.2.1": "",
+        "sphinx@9.2.0 -> sphinxcontrib-applehelp@2.0.0": "",
+        "sphinx@9.2.0 -> sphinxcontrib-devhelp@2.0.0": "",
+        "sphinx@9.2.0 -> sphinxcontrib-htmlhelp@2.1.0": "",
+        "sphinx@9.2.0 -> sphinxcontrib-jsmath@2.0.0": "",
+        "sphinx@9.2.0 -> sphinxcontrib-qthelp@2.0.0": "",
+        "sphinx@9.2.0 -> sphinxcontrib-serializinghtml@2.0.0": "",
+        "sphinxcontrib-jquery@4.1 -> sphinx@9.2.0": ""
+      }
+    },
+    "torch": {
+      "root": "torch@2.15.0",
+      "sha256": {
+        "pyproject.toml": "9f585e005f97e28bd8f63eed5f95c40b13400d6e9d4379b1c7af5f209191e017",
+        "uv.lock": "6c595bdaf0905fdd6af213ea9755c84eb28459d22a759a3beb3eb7bc573a86ac"
+      },
+      "syft": {
+        "edges": [
+          "cuda-bindings@13.5.1 -> cuda-pathfinder@1.9.1",
+          "cuda-toolkit@13.2.2 -> nvidia-cublas@13.4.1.3",
+          "cuda-toolkit@13.2.2 -> nvidia-cuda-cupti@13.2.86",
+          "cuda-toolkit@13.2.2 -> nvidia-cuda-nvrtc@13.2.86",
+          "cuda-toolkit@13.2.2 -> nvidia-cuda-runtime@13.2.86",
+          "cuda-toolkit@13.2.2 -> nvidia-cufft@12.2.0.57",
+          "cuda-toolkit@13.2.2 -> nvidia-cufile@1.17.1.22",
+          "cuda-toolkit@13.2.2 -> nvidia-cusolver@12.2.0.11",
+          "cuda-toolkit@13.2.2 -> nvidia-cusparse@12.7.10.12",
+          "cuda-toolkit@13.2.2 -> nvidia-nvjitlink@13.5.79",
+          "cuda-toolkit@13.2.2 -> nvidia-nvtx@13.2.86",
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "nvidia-cublas@13.4.1.3 -> nvidia-cuda-nvrtc@13.2.86",
+          "nvidia-cudnn-cu13@9.26.0.51 -> nvidia-cublas@13.4.1.3",
+          "nvidia-cufft@12.2.0.57 -> nvidia-nvjitlink@13.5.79",
+          "nvidia-cusolver@12.2.0.11 -> nvidia-cublas@13.4.1.3",
+          "nvidia-cusolver@12.2.0.11 -> nvidia-cusparse@12.7.10.12",
+          "nvidia-cusolver@12.2.0.11 -> nvidia-nvjitlink@13.5.79",
+          "nvidia-cusparse@12.7.10.12 -> nvidia-nvjitlink@13.5.79",
+          "nvidia-nvshmem-cu13@3.7.2 -> nvidia-cuda-cccl@13.3.5.0.6",
+          "sympy@1.14.0 -> mpmath@1.3.0",
+          "torch@2.15.0 -> cuda-bindings@13.5.1",
+          "torch@2.15.0 -> cuda-toolkit@13.2.2",
+          "torch@2.15.0 -> filelock@4.5.3",
+          "torch@2.15.0 -> fsspec@2026.9.0",
+          "torch@2.15.0 -> jinja2@3.1.6",
+          "torch@2.15.0 -> networkx@3.7",
+          "torch@2.15.0 -> nvidia-cudnn-cu13@9.26.0.51",
+          "torch@2.15.0 -> nvidia-cusparselt-cu13@0.8.1",
+          "torch@2.15.0 -> nvidia-nccl-cu13@2.30.7",
+          "torch@2.15.0 -> nvidia-nvshmem-cu13@3.7.2",
+          "torch@2.15.0 -> setuptools@84.2.1",
+          "torch@2.15.0 -> sympy@1.14.0",
+          "torch@2.15.0 -> triton@3.9.0",
+          "torch@2.15.0 -> typing-extensions@4.16.0"
+        ],
+        "packages": [
+          "cuda-bindings@13.5.1",
+          "cuda-pathfinder@1.9.1",
+          "cuda-toolkit@13.2.2",
+          "filelock@4.5.3",
+          "fsspec@2026.9.0",
+          "jinja2@3.1.6",
+          "markupsafe@3.0.4",
+          "mpmath@1.3.0",
+          "networkx@3.7",
+          "nvidia-cublas@13.4.1.3",
+          "nvidia-cuda-cccl@13.3.5.0.6",
+          "nvidia-cuda-cupti@13.2.86",
+          "nvidia-cuda-nvrtc@13.2.86",
+          "nvidia-cuda-runtime@13.2.86",
+          "nvidia-cudnn-cu13@9.26.0.51",
+          "nvidia-cufft@12.2.0.57",
+          "nvidia-cufile@1.17.1.22",
+          "nvidia-cusolver@12.2.0.11",
+          "nvidia-cusparse@12.7.10.12",
+          "nvidia-cusparselt-cu13@0.8.1",
+          "nvidia-nccl-cu13@2.30.7",
+          "nvidia-nvjitlink@13.5.79",
+          "nvidia-nvshmem-cu13@3.7.2",
+          "nvidia-nvtx@13.2.86",
+          "setuptools@84.2.1",
+          "sympy@1.14.0",
+          "torch@2.15.0",
+          "triton@3.9.0",
+          "typing-extensions@4.16.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "cuda-bindings@13.5.1 -> cuda-pathfinder@1.9.1",
+          "cuda-toolkit@13.2.2 -> nvidia-cublas@13.4.1.3",
+          "cuda-toolkit@13.2.2 -> nvidia-cuda-cupti@13.2.86",
+          "cuda-toolkit@13.2.2 -> nvidia-cuda-nvrtc@13.2.86",
+          "cuda-toolkit@13.2.2 -> nvidia-cuda-runtime@13.2.86",
+          "cuda-toolkit@13.2.2 -> nvidia-cufft@12.2.0.57",
+          "cuda-toolkit@13.2.2 -> nvidia-cufile@1.17.1.22",
+          "cuda-toolkit@13.2.2 -> nvidia-cusolver@12.2.0.11",
+          "cuda-toolkit@13.2.2 -> nvidia-cusparse@12.7.10.12",
+          "cuda-toolkit@13.2.2 -> nvidia-nvjitlink@13.5.79",
+          "cuda-toolkit@13.2.2 -> nvidia-nvtx@13.2.86",
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "nvidia-cublas@13.4.1.3 -> nvidia-cuda-nvrtc@13.2.86",
+          "nvidia-cudnn-cu13@9.26.0.51 -> nvidia-cublas@13.4.1.3",
+          "nvidia-cufft@12.2.0.57 -> nvidia-nvjitlink@13.5.79",
+          "nvidia-cusolver@12.2.0.11 -> nvidia-cublas@13.4.1.3",
+          "nvidia-cusolver@12.2.0.11 -> nvidia-cusparse@12.7.10.12",
+          "nvidia-cusolver@12.2.0.11 -> nvidia-nvjitlink@13.5.79",
+          "nvidia-cusparse@12.7.10.12 -> nvidia-nvjitlink@13.5.79",
+          "nvidia-nvshmem-cu13@3.7.2 -> nvidia-cuda-cccl@13.3.5.0.6",
+          "sympy@1.14.0 -> mpmath@1.3.0",
+          "torch@2.15.0 -> cuda-bindings@13.5.1",
+          "torch@2.15.0 -> cuda-toolkit@13.2.2",
+          "torch@2.15.0 -> filelock@4.5.3",
+          "torch@2.15.0 -> fsspec@2026.9.0",
+          "torch@2.15.0 -> jinja2@3.1.6",
+          "torch@2.15.0 -> networkx@3.7",
+          "torch@2.15.0 -> nvidia-cudnn-cu13@9.26.0.51",
+          "torch@2.15.0 -> nvidia-cusparselt-cu13@0.8.1",
+          "torch@2.15.0 -> nvidia-nccl-cu13@2.30.7",
+          "torch@2.15.0 -> nvidia-nvshmem-cu13@3.7.2",
+          "torch@2.15.0 -> setuptools@84.2.1",
+          "torch@2.15.0 -> sympy@1.14.0",
+          "torch@2.15.0 -> triton@3.9.0",
+          "torch@2.15.0 -> typing-extensions@4.16.0"
+        ],
+        "macos": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "sympy@1.14.0 -> mpmath@1.3.0",
+          "torch@2.15.0 -> filelock@4.5.3",
+          "torch@2.15.0 -> fsspec@2026.9.0",
+          "torch@2.15.0 -> jinja2@3.1.6",
+          "torch@2.15.0 -> networkx@3.7",
+          "torch@2.15.0 -> setuptools@84.2.1",
+          "torch@2.15.0 -> sympy@1.14.0",
+          "torch@2.15.0 -> typing-extensions@4.16.0"
+        ],
+        "windows": [
+          "jinja2@3.1.6 -> markupsafe@3.0.4",
+          "sympy@1.14.0 -> mpmath@1.3.0",
+          "torch@2.15.0 -> filelock@4.5.3",
+          "torch@2.15.0 -> fsspec@2026.9.0",
+          "torch@2.15.0 -> jinja2@3.1.6",
+          "torch@2.15.0 -> networkx@3.7",
+          "torch@2.15.0 -> setuptools@84.2.1",
+          "torch@2.15.0 -> sympy@1.14.0",
+          "torch@2.15.0 -> typing-extensions@4.16.0"
+        ]
+      },
+      "universal": {
+        "cuda-bindings@13.5.1 -> cuda-pathfinder@1.9.1": "",
+        "cuda-toolkit@13.2.2 -> nvidia-cublas@13.4.1.3": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "cuda-toolkit@13.2.2 -> nvidia-cuda-cupti@13.2.86": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "cuda-toolkit@13.2.2 -> nvidia-cuda-nvrtc@13.2.86": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "cuda-toolkit@13.2.2 -> nvidia-cuda-runtime@13.2.86": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "cuda-toolkit@13.2.2 -> nvidia-cufft@12.2.0.57": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "cuda-toolkit@13.2.2 -> nvidia-cufile@1.17.1.22": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "cuda-toolkit@13.2.2 -> nvidia-cusolver@12.2.0.11": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "cuda-toolkit@13.2.2 -> nvidia-cusparse@12.7.10.12": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "cuda-toolkit@13.2.2 -> nvidia-nvjitlink@13.5.79": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "cuda-toolkit@13.2.2 -> nvidia-nvtx@13.2.86": "platform_machine == 'aarch64' or platform_machine == 'x86_64'",
+        "jinja2@3.1.6 -> markupsafe@3.0.4": "",
+        "nvidia-cublas@13.4.1.3 -> nvidia-cuda-nvrtc@13.2.86": "",
+        "nvidia-cudnn-cu13@9.26.0.51 -> nvidia-cublas@13.4.1.3": "",
+        "nvidia-cufft@12.2.0.57 -> nvidia-nvjitlink@13.5.79": "",
+        "nvidia-cusolver@12.2.0.11 -> nvidia-cublas@13.4.1.3": "",
+        "nvidia-cusolver@12.2.0.11 -> nvidia-cusparse@12.7.10.12": "",
+        "nvidia-cusolver@12.2.0.11 -> nvidia-nvjitlink@13.5.79": "",
+        "nvidia-cusparse@12.7.10.12 -> nvidia-nvjitlink@13.5.79": "",
+        "nvidia-nvshmem-cu13@3.7.2 -> nvidia-cuda-cccl@13.3.5.0.6": "",
+        "sympy@1.14.0 -> mpmath@1.3.0": "",
+        "torch@2.15.0 -> cuda-bindings@13.5.1": "sys_platform == 'linux'",
+        "torch@2.15.0 -> cuda-toolkit@13.2.2": "sys_platform == 'linux'",
+        "torch@2.15.0 -> filelock@4.5.3": "",
+        "torch@2.15.0 -> fsspec@2026.9.0": "",
+        "torch@2.15.0 -> jinja2@3.1.6": "",
+        "torch@2.15.0 -> networkx@3.7": "",
+        "torch@2.15.0 -> nvidia-cudnn-cu13@9.26.0.51": "sys_platform == 'linux'",
+        "torch@2.15.0 -> nvidia-cusparselt-cu13@0.8.1": "sys_platform == 'linux'",
+        "torch@2.15.0 -> nvidia-nccl-cu13@2.30.7": "sys_platform == 'linux'",
+        "torch@2.15.0 -> nvidia-nvshmem-cu13@3.7.2": "sys_platform == 'linux'",
+        "torch@2.15.0 -> setuptools@84.2.1": "",
+        "torch@2.15.0 -> sympy@1.14.0": "",
+        "torch@2.15.0 -> triton@3.9.0": "sys_platform == 'linux'",
+        "torch@2.15.0 -> typing-extensions@4.16.0": ""
+      }
+    },
+    "tox": {
+      "root": "tox@4.68.3",
+      "sha256": {
+        "pyproject.toml": "95da5147d97c3372cefc292439239954eadb1609223cb3f080ece1901c2628ef",
+        "uv.lock": "bb9452fb46b718a8f07d6d635e9316576870f2de820faed50ed8843bc190cafa"
+      },
+      "syft": {
+        "edges": [
+          "pyproject-api@1.14.0 -> packaging@26.4",
+          "python-discovery@1.9.12 -> filelock@4.5.3",
+          "tox@4.68.3 -> cachetools@8.0.5",
+          "tox@4.68.3 -> colorama@0.4.6",
+          "tox@4.68.3 -> filelock@4.5.3",
+          "tox@4.68.3 -> packaging@26.4",
+          "tox@4.68.3 -> platformdirs@4.14.10",
+          "tox@4.68.3 -> pluggy@1.7.0",
+          "tox@4.68.3 -> pyproject-api@1.14.0",
+          "tox@4.68.3 -> python-discovery@1.9.12",
+          "tox@4.68.3 -> tomli-w@1.2.0",
+          "tox@4.68.3 -> virtualenv@21.17.5",
+          "virtualenv@21.17.5 -> distlib@0.4.5",
+          "virtualenv@21.17.5 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> packaging@26.4",
+          "virtualenv@21.17.5 -> platformdirs@4.14.10",
+          "virtualenv@21.17.5 -> python-discovery@1.9.12"
+        ],
+        "packages": [
+          "cachetools@8.0.5",
+          "colorama@0.4.6",
+          "distlib@0.4.5",
+          "filelock@4.5.3",
+          "packaging@26.4",
+          "platformdirs@4.14.10",
+          "pluggy@1.7.0",
+          "pyproject-api@1.14.0",
+          "python-discovery@1.9.12",
+          "tomli-w@1.2.0",
+          "tox@4.68.3",
+          "virtualenv@21.17.5"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "pyproject-api@1.14.0 -> packaging@26.4",
+          "python-discovery@1.9.12 -> filelock@4.5.3",
+          "tox@4.68.3 -> cachetools@8.0.5",
+          "tox@4.68.3 -> colorama@0.4.6",
+          "tox@4.68.3 -> filelock@4.5.3",
+          "tox@4.68.3 -> packaging@26.4",
+          "tox@4.68.3 -> platformdirs@4.14.10",
+          "tox@4.68.3 -> pluggy@1.7.0",
+          "tox@4.68.3 -> pyproject-api@1.14.0",
+          "tox@4.68.3 -> python-discovery@1.9.12",
+          "tox@4.68.3 -> tomli-w@1.2.0",
+          "tox@4.68.3 -> virtualenv@21.17.5",
+          "virtualenv@21.17.5 -> distlib@0.4.5",
+          "virtualenv@21.17.5 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> packaging@26.4",
+          "virtualenv@21.17.5 -> platformdirs@4.14.10",
+          "virtualenv@21.17.5 -> python-discovery@1.9.12"
+        ],
+        "macos": [
+          "pyproject-api@1.14.0 -> packaging@26.4",
+          "python-discovery@1.9.12 -> filelock@4.5.3",
+          "tox@4.68.3 -> cachetools@8.0.5",
+          "tox@4.68.3 -> colorama@0.4.6",
+          "tox@4.68.3 -> filelock@4.5.3",
+          "tox@4.68.3 -> packaging@26.4",
+          "tox@4.68.3 -> platformdirs@4.14.10",
+          "tox@4.68.3 -> pluggy@1.7.0",
+          "tox@4.68.3 -> pyproject-api@1.14.0",
+          "tox@4.68.3 -> python-discovery@1.9.12",
+          "tox@4.68.3 -> tomli-w@1.2.0",
+          "tox@4.68.3 -> virtualenv@21.17.5",
+          "virtualenv@21.17.5 -> distlib@0.4.5",
+          "virtualenv@21.17.5 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> packaging@26.4",
+          "virtualenv@21.17.5 -> platformdirs@4.14.10",
+          "virtualenv@21.17.5 -> python-discovery@1.9.12"
+        ],
+        "windows": [
+          "pyproject-api@1.14.0 -> packaging@26.4",
+          "python-discovery@1.9.12 -> filelock@4.5.3",
+          "tox@4.68.3 -> cachetools@8.0.5",
+          "tox@4.68.3 -> colorama@0.4.6",
+          "tox@4.68.3 -> filelock@4.5.3",
+          "tox@4.68.3 -> packaging@26.4",
+          "tox@4.68.3 -> platformdirs@4.14.10",
+          "tox@4.68.3 -> pluggy@1.7.0",
+          "tox@4.68.3 -> pyproject-api@1.14.0",
+          "tox@4.68.3 -> python-discovery@1.9.12",
+          "tox@4.68.3 -> tomli-w@1.2.0",
+          "tox@4.68.3 -> virtualenv@21.17.5",
+          "virtualenv@21.17.5 -> distlib@0.4.5",
+          "virtualenv@21.17.5 -> filelock@4.5.3",
+          "virtualenv@21.17.5 -> packaging@26.4",
+          "virtualenv@21.17.5 -> platformdirs@4.14.10",
+          "virtualenv@21.17.5 -> python-discovery@1.9.12"
+        ]
+      },
+      "universal": {
+        "pyproject-api@1.14.0 -> packaging@26.4": "",
+        "python-discovery@1.9.12 -> filelock@4.5.3": "",
+        "tox@4.68.3 -> cachetools@8.0.5": "",
+        "tox@4.68.3 -> colorama@0.4.6": "",
+        "tox@4.68.3 -> filelock@4.5.3": "",
+        "tox@4.68.3 -> packaging@26.4": "",
+        "tox@4.68.3 -> platformdirs@4.14.10": "",
+        "tox@4.68.3 -> pluggy@1.7.0": "",
+        "tox@4.68.3 -> pyproject-api@1.14.0": "",
+        "tox@4.68.3 -> python-discovery@1.9.12": "",
+        "tox@4.68.3 -> tomli-w@1.2.0": "",
+        "tox@4.68.3 -> virtualenv@21.17.5": "",
+        "virtualenv@21.17.5 -> distlib@0.4.5": "",
+        "virtualenv@21.17.5 -> filelock@4.5.3": "",
+        "virtualenv@21.17.5 -> packaging@26.4": "",
+        "virtualenv@21.17.5 -> platformdirs@4.14.10": "",
+        "virtualenv@21.17.5 -> python-discovery@1.9.12": ""
+      }
+    },
+    "tqdm": {
+      "root": "tqdm@4.70.1",
+      "sha256": {
+        "pyproject.toml": "26f950a105c94ee6c6f8f91fc122b9772dcd5e56a8f7244a4407b02e46a6d271",
+        "uv.lock": "72c0c99d77cd16bbf3a714bec7f0288d282bb550dc564282ebe07db06cfb42d7"
+      },
+      "syft": {
+        "edges": [
+          "tqdm@4.70.1 -> colorama@0.4.6"
+        ],
+        "packages": [
+          "colorama@0.4.6",
+          "tqdm@4.70.1"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": [
+          "tqdm@4.70.1 -> colorama@0.4.6"
+        ]
+      },
+      "universal": {
+        "tqdm@4.70.1 -> colorama@0.4.6": "sys_platform == 'win32'"
+      }
+    },
+    "twine": {
+      "root": "twine@7.0.0",
+      "sha256": {
+        "pyproject.toml": "228cfb6cf40a5bfbaf8caf43b03db35cc244efbadf8b93172dbc014a140a0bb7",
+        "uv.lock": "222c957f1af72fe9d54cd641d7f3a186291f86c4af45804afb37c412abc335c0"
+      },
+      "syft": {
+        "edges": [
+          "cffi@2.1.1 -> pycparser@3.12",
+          "cryptography@51.0.1 -> cffi@2.1.1",
+          "id@1.6.1 -> urllib3@2.8.0",
+          "jaraco-classes@3.4.0 -> more-itertools@11.2.1",
+          "jaraco-functools@4.6.0 -> more-itertools@11.2.1",
+          "keyring@25.7.0 -> jaraco-classes@3.4.0",
+          "keyring@25.7.0 -> jaraco-context@6.1.2",
+          "keyring@25.7.0 -> jaraco-functools@4.6.0",
+          "keyring@25.7.0 -> jeepney@0.9.0",
+          "keyring@25.7.0 -> pywin32-ctypes@0.2.3",
+          "keyring@25.7.0 -> secretstorage@3.5.0",
+          "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+          "readme-renderer@46.0 -> docutils@0.23.1",
+          "readme-renderer@46.0 -> nh3@0.3.8",
+          "readme-renderer@46.0 -> pygments@2.21.0",
+          "requests-toolbelt@1.0.0 -> requests@2.34.2",
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0",
+          "rich@15.0.0 -> markdown-it-py@4.3.0",
+          "rich@15.0.0 -> pygments@2.21.0",
+          "secretstorage@3.5.0 -> cryptography@51.0.1",
+          "secretstorage@3.5.0 -> jeepney@0.9.0",
+          "twine@7.0.0 -> id@1.6.1",
+          "twine@7.0.0 -> keyring@25.7.0",
+          "twine@7.0.0 -> packaging@26.4",
+          "twine@7.0.0 -> readme-renderer@46.0",
+          "twine@7.0.0 -> requests-toolbelt@1.0.0",
+          "twine@7.0.0 -> requests@2.34.2",
+          "twine@7.0.0 -> rfc3986@2.0.0",
+          "twine@7.0.0 -> rich@15.0.0",
+          "twine@7.0.0 -> urllib3@2.8.0"
+        ],
+        "packages": [
+          "certifi@2026.11.20",
+          "cffi@2.1.1",
+          "charset-normalizer@3.5.3",
+          "cryptography@51.0.1",
+          "docutils@0.23.1",
+          "id@1.6.1",
+          "idna@3.22",
+          "jaraco-classes@3.4.0",
+          "jaraco-context@6.1.2",
+          "jaraco-functools@4.6.0",
+          "jeepney@0.9.0",
+          "keyring@25.7.0",
+          "markdown-it-py@4.3.0",
+          "mdurl@0.1.2",
+          "more-itertools@11.2.1",
+          "nh3@0.3.8",
+          "packaging@26.4",
+          "pycparser@3.12",
+          "pygments@2.21.0",
+          "pywin32-ctypes@0.2.3",
+          "readme-renderer@46.0",
+          "requests-toolbelt@1.0.0",
+          "requests@2.34.2",
+          "rfc3986@2.0.0",
+          "rich@15.0.0",
+          "secretstorage@3.5.0",
+          "twine@7.0.0",
+          "urllib3@2.8.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "cffi@2.1.1 -> pycparser@3.12",
+          "cryptography@51.0.1 -> cffi@2.1.1",
+          "id@1.6.1 -> urllib3@2.8.0",
+          "jaraco-classes@3.4.0 -> more-itertools@11.2.1",
+          "jaraco-functools@4.6.0 -> more-itertools@11.2.1",
+          "keyring@25.7.0 -> jaraco-classes@3.4.0",
+          "keyring@25.7.0 -> jaraco-context@6.1.2",
+          "keyring@25.7.0 -> jaraco-functools@4.6.0",
+          "keyring@25.7.0 -> jeepney@0.9.0",
+          "keyring@25.7.0 -> secretstorage@3.5.0",
+          "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+          "readme-renderer@46.0 -> docutils@0.23.1",
+          "readme-renderer@46.0 -> nh3@0.3.8",
+          "readme-renderer@46.0 -> pygments@2.21.0",
+          "requests-toolbelt@1.0.0 -> requests@2.34.2",
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0",
+          "rich@15.0.0 -> markdown-it-py@4.3.0",
+          "rich@15.0.0 -> pygments@2.21.0",
+          "secretstorage@3.5.0 -> cryptography@51.0.1",
+          "secretstorage@3.5.0 -> jeepney@0.9.0",
+          "twine@7.0.0 -> id@1.6.1",
+          "twine@7.0.0 -> keyring@25.7.0",
+          "twine@7.0.0 -> packaging@26.4",
+          "twine@7.0.0 -> readme-renderer@46.0",
+          "twine@7.0.0 -> requests-toolbelt@1.0.0",
+          "twine@7.0.0 -> requests@2.34.2",
+          "twine@7.0.0 -> rfc3986@2.0.0",
+          "twine@7.0.0 -> rich@15.0.0",
+          "twine@7.0.0 -> urllib3@2.8.0"
+        ],
+        "macos": [
+          "id@1.6.1 -> urllib3@2.8.0",
+          "jaraco-classes@3.4.0 -> more-itertools@11.2.1",
+          "jaraco-functools@4.6.0 -> more-itertools@11.2.1",
+          "keyring@25.7.0 -> jaraco-classes@3.4.0",
+          "keyring@25.7.0 -> jaraco-context@6.1.2",
+          "keyring@25.7.0 -> jaraco-functools@4.6.0",
+          "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+          "readme-renderer@46.0 -> docutils@0.23.1",
+          "readme-renderer@46.0 -> nh3@0.3.8",
+          "readme-renderer@46.0 -> pygments@2.21.0",
+          "requests-toolbelt@1.0.0 -> requests@2.34.2",
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0",
+          "rich@15.0.0 -> markdown-it-py@4.3.0",
+          "rich@15.0.0 -> pygments@2.21.0",
+          "twine@7.0.0 -> id@1.6.1",
+          "twine@7.0.0 -> keyring@25.7.0",
+          "twine@7.0.0 -> packaging@26.4",
+          "twine@7.0.0 -> readme-renderer@46.0",
+          "twine@7.0.0 -> requests-toolbelt@1.0.0",
+          "twine@7.0.0 -> requests@2.34.2",
+          "twine@7.0.0 -> rfc3986@2.0.0",
+          "twine@7.0.0 -> rich@15.0.0",
+          "twine@7.0.0 -> urllib3@2.8.0"
+        ],
+        "windows": [
+          "id@1.6.1 -> urllib3@2.8.0",
+          "jaraco-classes@3.4.0 -> more-itertools@11.2.1",
+          "jaraco-functools@4.6.0 -> more-itertools@11.2.1",
+          "keyring@25.7.0 -> jaraco-classes@3.4.0",
+          "keyring@25.7.0 -> jaraco-context@6.1.2",
+          "keyring@25.7.0 -> jaraco-functools@4.6.0",
+          "keyring@25.7.0 -> pywin32-ctypes@0.2.3",
+          "markdown-it-py@4.3.0 -> mdurl@0.1.2",
+          "readme-renderer@46.0 -> docutils@0.23.1",
+          "readme-renderer@46.0 -> nh3@0.3.8",
+          "readme-renderer@46.0 -> pygments@2.21.0",
+          "requests-toolbelt@1.0.0 -> requests@2.34.2",
+          "requests@2.34.2 -> certifi@2026.11.20",
+          "requests@2.34.2 -> charset-normalizer@3.5.3",
+          "requests@2.34.2 -> idna@3.22",
+          "requests@2.34.2 -> urllib3@2.8.0",
+          "rich@15.0.0 -> markdown-it-py@4.3.0",
+          "rich@15.0.0 -> pygments@2.21.0",
+          "twine@7.0.0 -> id@1.6.1",
+          "twine@7.0.0 -> keyring@25.7.0",
+          "twine@7.0.0 -> packaging@26.4",
+          "twine@7.0.0 -> readme-renderer@46.0",
+          "twine@7.0.0 -> requests-toolbelt@1.0.0",
+          "twine@7.0.0 -> requests@2.34.2",
+          "twine@7.0.0 -> rfc3986@2.0.0",
+          "twine@7.0.0 -> rich@15.0.0",
+          "twine@7.0.0 -> urllib3@2.8.0"
+        ]
+      },
+      "universal": {
+        "cffi@2.1.1 -> pycparser@3.12": "implementation_name != 'PyPy'",
+        "cryptography@51.0.1 -> cffi@2.1.1": "platform_python_implementation != 'PyPy'",
+        "id@1.6.1 -> urllib3@2.8.0": "",
+        "jaraco-classes@3.4.0 -> more-itertools@11.2.1": "",
+        "jaraco-functools@4.6.0 -> more-itertools@11.2.1": "",
+        "keyring@25.7.0 -> jaraco-classes@3.4.0": "",
+        "keyring@25.7.0 -> jaraco-context@6.1.2": "",
+        "keyring@25.7.0 -> jaraco-functools@4.6.0": "",
+        "keyring@25.7.0 -> jeepney@0.9.0": "sys_platform == 'linux'",
+        "keyring@25.7.0 -> pywin32-ctypes@0.2.3": "sys_platform == 'win32'",
+        "keyring@25.7.0 -> secretstorage@3.5.0": "sys_platform == 'linux'",
+        "markdown-it-py@4.3.0 -> mdurl@0.1.2": "",
+        "readme-renderer@46.0 -> docutils@0.23.1": "",
+        "readme-renderer@46.0 -> nh3@0.3.8": "",
+        "readme-renderer@46.0 -> pygments@2.21.0": "",
+        "requests-toolbelt@1.0.0 -> requests@2.34.2": "",
+        "requests@2.34.2 -> certifi@2026.11.20": "",
+        "requests@2.34.2 -> charset-normalizer@3.5.3": "",
+        "requests@2.34.2 -> idna@3.22": "",
+        "requests@2.34.2 -> urllib3@2.8.0": "",
+        "rich@15.0.0 -> markdown-it-py@4.3.0": "",
+        "rich@15.0.0 -> pygments@2.21.0": "",
+        "secretstorage@3.5.0 -> cryptography@51.0.1": "",
+        "secretstorage@3.5.0 -> jeepney@0.9.0": "",
+        "twine@7.0.0 -> id@1.6.1": "",
+        "twine@7.0.0 -> keyring@25.7.0": "platform_machine != 'ppc64le' and platform_machine != 's390x'",
+        "twine@7.0.0 -> packaging@26.4": "",
+        "twine@7.0.0 -> readme-renderer@46.0": "",
+        "twine@7.0.0 -> requests-toolbelt@1.0.0": "",
+        "twine@7.0.0 -> requests@2.34.2": "",
+        "twine@7.0.0 -> rfc3986@2.0.0": "",
+        "twine@7.0.0 -> rich@15.0.0": "",
+        "twine@7.0.0 -> urllib3@2.8.0": ""
+      }
+    },
+    "typing-extensions": {
+      "root": "typing-extensions@4.16.0",
+      "sha256": {
+        "pyproject.toml": "c1b51fb2a12726d1bb39ce8beb88345b9b89ab5627c91783936dfa97235f91b5",
+        "uv.lock": "38a0d2a8c8e36ce7c07f4085ea8eebc01a6e2502f7b1592ad8559dd36883983f"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "typing-extensions@4.16.0"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "urllib3": {
+      "root": "urllib3@2.8.0",
+      "sha256": {
+        "pyproject.toml": "3dc6eb0fd2baf9df491daaf44d1dbdbf451d0c3ed9b72dd26b60350a773d5f1e",
+        "uv.lock": "d69109f7be55ed77ceae5e9cfc7b9346ce6c4bfd8af681958ccfa5c40c6955b2"
+      },
+      "syft": {
+        "edges": [],
+        "packages": [
+          "urllib3@2.8.0"
+        ]
+      },
+      "targets": {
+        "linux": [],
+        "macos": [],
+        "windows": []
+      },
+      "universal": {}
+    },
+    "wheel": {
+      "root": "wheel@0.48.0",
+      "sha256": {
+        "pyproject.toml": "a704f433c2b291a43721cf59eec1697013b2188b9724d8844f583c7b4a06da36",
+        "uv.lock": "d966241424a9f302dd43ed4130546160e599c0351ae9d84d27ef681824a5a686"
+      },
+      "syft": {
+        "edges": [
+          "wheel@0.48.0 -> packaging@26.4"
+        ],
+        "packages": [
+          "packaging@26.4",
+          "wheel@0.48.0"
+        ]
+      },
+      "targets": {
+        "linux": [
+          "wheel@0.48.0 -> packaging@26.4"
+        ],
+        "macos": [
+          "wheel@0.48.0 -> packaging@26.4"
+        ],
+        "windows": [
+          "wheel@0.48.0 -> packaging@26.4"
+        ]
+      },
+      "universal": {
+        "wheel@0.48.0 -> packaging@26.4": ""
+      }
+    }
+  },
+  "platforms": {
+    "linux": "x86_64-unknown-linux-gnu",
+    "macos": "aarch64-apple-darwin",
+    "windows": "x86_64-pc-windows-msvc"
+  },
+  "python": "3.13.5",
+  "syft": "1.57.2",
+  "uv": "0.13.15"
+}
