@@ -1,0 +1,74 @@
+name: BEAR native platform checks
+on:
+  push:
+    branches: [research/bear-mentorship]
+    paths:
+      - '.github/workflows/native-platforms.yml'
+      - 'research/npm-sbom-check/*.py'
+      - 'research/platform-scope/*.py'
+      - 'research/platform-scope/locks/**'
+      - 'research/platform-scope/extension/locks/**'
+      - 'research/platform-scope/native/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    if: github.repository == 'sidharth-shangonda/wg-bear'
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-24.04, target: linux, arch: x64}
+          - {os: windows-2025, target: windows, arch: x64}
+          - {os: macos-15, target: macos, arch: arm64}
+    env:
+      PYTHONUTF8: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    defaults:
+      run:
+        shell: bash
+        working-directory: research/platform-scope
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13.5'
+          architecture: ${{ matrix.arch }}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22.22.3'
+          architecture: ${{ matrix.arch }}
+          package-manager-cache: false
+      - name: Reproduce the study and the npm checker tests offline
+        run: |
+          python study.py --check
+          python study.py --extension --check
+          python check_guac.py
+          python -m unittest -v
+          (cd ../npm-sbom-check && python -m unittest -v)
+      - name: Compare clean npm installations with the Mac predictions
+        run: python native/check_npm.py --output npm-${{ matrix.target }}.json
+      - name: Compare native pip selections with the frozen uv projections
+        run: |
+          python -m pip install --only-binary=:all: pip==25.1.1
+          python check_native.py
+          python check_native.py --extension
+          python study.py --check
+          python study.py --extension --check
+      - name: Save only normalized package and edge data
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: native-${{ matrix.target }}
+          if-no-files-found: error
+          retention-days: 14
+          path: |
+            research/platform-scope/npm-${{ matrix.target }}.json
+            research/platform-scope/evidence/pip-${{ matrix.target }}.json
+            research/platform-scope/extension/evidence/pip-${{ matrix.target }}.json
