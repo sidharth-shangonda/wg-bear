@@ -2,8 +2,9 @@ name: BEAR native platform checks
 on:
   push:
     branches: [research/bear-mentorship]
-    # Reinstall only when measurement inputs change. Replay saved data on every research push.
+    # Reinstall when the runner definition or measurement inputs change.
     paths:
+      - '.github/workflows/native-platforms.yml'
       - 'research/npm-sbom-check/check.py'
       - 'research/platform-scope/check_native.py'
       - 'research/platform-scope/study.py'
@@ -28,7 +29,7 @@ jobs:
         include:
           - {os: ubuntu-24.04, target: linux, arch: x64}
           - {os: windows-2025, target: windows, arch: x64}
-          - {os: macos-15, target: macos, arch: arm64}
+          - {os: macos-26, target: macos, arch: arm64}
     env:
       PYTHONUTF8: '1'
       PIP_DISABLE_PIP_VERSION_CHECK: '1'
