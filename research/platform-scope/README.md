@@ -1,6 +1,21 @@
 # Which dependencies belong to this deployment?
 
-**Independent study for BEAR · 53 PyPI projects · CPython 3.13.5 · 15 December 2026**
+**Independent study for BEAR · 53 PyPI projects · CPython 3.13.5 · updated 29 December 2026**
+
+**[New analysis of shared dependencies](shared/README.md)** ·
+**[Native npm results](native/README.md)** ·
+**[OpenSSF draft #127](https://github.com/ossf/wg-bear/pull/127)**
+
+The target changes which low-scoring repository appears most often.
+Seven projects select Colorama on Windows. Only tox selects it on Linux and
+macOS. Counting a repository as shared when at least two roots use it, 13
+projects reach a shared repository scoring below 5 on Windows and six on each
+other target. With the five missing scores varied consistently across platforms,
+the difference ranges from three to seven projects. A cutoff below 4 removes
+that difference. The [sensitivity analysis](shared/README.md) uses a separate
+December 29 collection of release URLs and repository scores.
+
+## Why document scope matters
 
 Keep each platform’s software bill of materials (SBOM) separate when calculating
 inherited risk. In a live GUAC and PostgreSQL test, all **159 documents** retained
@@ -162,9 +177,13 @@ Two separate analysis errors can affect an otherwise successful ingestion.
 All 159 projections matched a separate evaluation of the locked markers and
 an independent traversal of requirements from 253 PyPI wheel metadata files.
 The [wheel inventory](wheel-metadata.csv) lists each selection and metadata digest.
-Native, wheel-only pip dry runs on macOS arm64 matched all 53 package sets.
-**Linux and Windows remain projections.** The [native runner template](ci/native-platforms.yml)
-has been linted locally and has not run on GitHub.
+All 159 projected package sets also matched native wheel-only pip dry runs.
+The [Ubuntu 24.04](https://github.com/sidharth-shangonda/wg-bear/actions/runs/52459204530/job/162283735799)
+and [Windows Server 2025](https://github.com/sidharth-shangonda/wg-bear/actions/runs/52459204530/job/162283736249)
+checks ran on GitHub-hosted x64 runners. The macOS arm64 checks ran locally.
+These native checks verify package selection. The independent wheel metadata
+and GUAC checks above address edges. No measured Python project was installed
+or executed by the dry runs.
 
 The [extension extract](extension/evidence/reference.json) uses the pinned
 [Top 50 snapshot](https://github.com/Anuragkumar-687/guac-inherited-risk/tree/ab92d22a4bc3d4681ee09670097ea631bde297cd/results-top50)

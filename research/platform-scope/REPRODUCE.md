@@ -7,6 +7,8 @@ Python 3.11 or newer and the standard library. They leave saved results untouche
 python3 study.py --check
 python3 study.py --extension --check
 python3 check_guac.py
+python3 shared/replay.py --check
+python3 native/scan.py --check
 python3 -m unittest -v
 ```
 
@@ -14,7 +16,10 @@ The first two commands hash the lockfiles, check native pip records and recreate
 each cohort’s five result files in memory. The third reconstructs 159 CycloneDX
 documents twice and compares their SHA-256 digests, package versions and
 relationships to normalized GraphQL responses for both orderings. This replay
-does not start a database.
+does not start a database. The next two commands verify the shared-repository
+counts and the 15 npm comparisons against the saved inputs. See the
+[Q3 data collection procedure](shared/README.md) and the
+[native npm procedure](native/README.md) for live checks.
 
 ## Rebuild the measurements
 
@@ -71,13 +76,15 @@ python3 study.py --check
 python3 study.py --extension --check
 ```
 
-The [GitHub Actions template](ci/native-platforms.yml) is inactive in this
-directory. Its intended destination on a fork is
-`.github/workflows/native-platforms.yml`. It covers Ubuntu 24.04 x64, Windows
-Server 2025 x64 and macOS 15 arm64. It runs on a matching push to the fork’s
-research branch or by manual dispatch when available on the default branch.
-Each job compares its own native selection with the checked-in target graph.
-No passing Linux or Windows job is claimed in this report.
+The [native workflow](../../.github/workflows/native-platforms.yml) on the
+research fork uses CPython 3.13.5 and pip 25.1.1. The saved results include
+[Linux](evidence/pip-linux.json), [Windows](evidence/pip-windows.json) and
+[macOS](evidence/pip-macos.json), plus the same three files under
+[extension/evidence](extension/evidence/). The Linux and Windows artifacts
+came from [run 52459204530](https://github.com/sidharth-shangonda/wg-bear/actions/runs/52459204530).
+The local macOS repeat produced byte-identical results for both cohorts.
+Use a separate copy for fresh collections. The matching graph fingerprints
+require LF line endings, including on Windows.
 
 ## Repeat the live GUAC experiment
 

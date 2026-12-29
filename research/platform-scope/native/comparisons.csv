@@ -1,0 +1,16 @@
+target,root,npm_edges,syft_edges_on_target,matched,missing,extra
+linux,express@5.3.0,124,124,124,,
+linux,gulp@5.0.1,189,190,188,sver@1.8.4 -> semver@6.3.2,chokidar@3.6.0 -> glob-parent@6.0.2 | glob-stream@8.0.4 -> glob-parent@5.1.2
+linux,react-dom@19.3.1,2,1,1,react-dom@19.3.1 -> react@19.3.1,
+linux,rollup@4.70.2,3,1,1,rollup@4.70.2 -> @rollup/rollup-linux-x64-gnu@4.70.2 | rollup@4.70.2 -> @rollup/rollup-linux-x64-musl@4.70.2,
+linux,typescript@7.0.2,1,0,0,typescript@7.0.2 -> @typescript/typescript-linux-x64@7.0.2,
+windows,express@5.3.0,124,124,124,,
+windows,gulp@5.0.1,189,190,188,sver@1.8.4 -> semver@6.3.2,chokidar@3.6.0 -> glob-parent@6.0.2 | glob-stream@8.0.4 -> glob-parent@5.1.2
+windows,react-dom@19.3.1,2,1,1,react-dom@19.3.1 -> react@19.3.1,
+windows,rollup@4.70.2,3,1,1,rollup@4.70.2 -> @rollup/rollup-win32-x64-gnu@4.70.2 | rollup@4.70.2 -> @rollup/rollup-win32-x64-msvc@4.70.2,
+windows,typescript@7.0.2,1,0,0,typescript@7.0.2 -> @typescript/typescript-win32-x64@7.0.2,
+macos,express@5.3.0,124,124,124,,
+macos,gulp@5.0.1,190,190,188,chokidar@3.6.0 -> fsevents@2.3.3 | sver@1.8.4 -> semver@6.3.2,chokidar@3.6.0 -> glob-parent@6.0.2 | glob-stream@8.0.4 -> glob-parent@5.1.2
+macos,react-dom@19.3.1,2,1,1,react-dom@19.3.1 -> react@19.3.1,
+macos,rollup@4.70.2,3,1,1,rollup@4.70.2 -> @rollup/rollup-darwin-arm64@4.70.2 | rollup@4.70.2 -> fsevents@2.3.3,
+macos,typescript@7.0.2,1,0,0,typescript@7.0.2 -> @typescript/typescript-darwin-arm64@7.0.2,

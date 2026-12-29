@@ -2,13 +2,16 @@ name: BEAR native platform checks
 on:
   push:
     branches: [research/bear-mentorship]
+    # Reinstall only when measurement inputs change. Replay saved data on every research push.
     paths:
-      - '.github/workflows/native-platforms.yml'
-      - 'research/npm-sbom-check/*.py'
-      - 'research/platform-scope/*.py'
+      - 'research/npm-sbom-check/check.py'
+      - 'research/platform-scope/check_native.py'
+      - 'research/platform-scope/study.py'
       - 'research/platform-scope/locks/**'
       - 'research/platform-scope/extension/locks/**'
-      - 'research/platform-scope/native/**'
+      - 'research/platform-scope/native/locks/**'
+      - 'research/platform-scope/native/check_npm.py'
+      - 'research/platform-scope/native/predicted.json'
   workflow_dispatch:
 
 permissions:

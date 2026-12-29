@@ -1,0 +1,650 @@
+{
+  "assembled_utc": "2026-12-29",
+  "candidates": {
+    "aiohappyeyeballs@2.7.1": [
+      "github.com/aio-libs/aiohappyeyeballs"
+    ],
+    "aiosignal@1.4.0": [
+      "github.com/aio-libs/aiosignal"
+    ],
+    "alabaster@1.0.0": [
+      "github.com/sphinx-doc/alabaster"
+    ],
+    "amqp@5.4.2": [
+      "github.com/celery/py-amqp"
+    ],
+    "annotated-doc@0.0.7": [
+      "github.com/fastapi/annotated-doc"
+    ],
+    "annotated-types@0.8.0": [
+      "github.com/annotated-types/annotated-types"
+    ],
+    "anyio@4.16.0": [
+      "github.com/agronholm/anyio"
+    ],
+    "asgiref@3.13.0": [
+      "github.com/django/asgiref"
+    ],
+    "ast-serialize@0.13.1": [
+      "github.com/mypyc/ast_serialize"
+    ],
+    "astroid@4.4.1": [
+      "github.com/pylint-dev/astroid"
+    ],
+    "attrs@26.1.0": [
+      "github.com/python-attrs/attrs"
+    ],
+    "babel@2.19.0": [
+      "github.com/python-babel/babel"
+    ],
+    "billiard@4.3.2": [
+      "github.com/celery/billiard"
+    ],
+    "blinker@1.9.0": [
+      "github.com/pallets-eco/blinker"
+    ],
+    "botocore@1.44.23": [
+      "github.com/boto/botocore"
+    ],
+    "cachetools@8.0.5": [
+      "github.com/tkem/cachetools"
+    ],
+    "certifi@2026.11.20": [
+      "github.com/certifi/python-certifi"
+    ],
+    "cffi@2.1.1": [
+      "github.com/python-cffi/cffi"
+    ],
+    "cfgv@3.5.0": [
+      "github.com/asottile/cfgv"
+    ],
+    "charset-normalizer@3.5.3": [
+      "github.com/jawah/charset_normalizer"
+    ],
+    "click-didyoumean@0.3.1": [
+      "github.com/click-contrib/click-didyoumean"
+    ],
+    "click-plugins@1.1.1.2": [
+      "github.com/click-contrib/click-plugins"
+    ],
+    "click-repl@0.4.1": [
+      "github.com/click-contrib/click-repl"
+    ],
+    "click@8.5.1": [
+      "github.com/pallets/click"
+    ],
+    "cloudpickle@3.1.3": [
+      "github.com/cloudpipe/cloudpickle"
+    ],
+    "colorama@0.4.6": [
+      "github.com/tartley/colorama"
+    ],
+    "contourpy@1.4.0": [
+      "github.com/contourpy/contourpy"
+    ],
+    "coverage@7.18.0": [
+      "github.com/coveragepy/coveragepy"
+    ],
+    "cryptography@51.0.1": [
+      "github.com/pyca/cryptography"
+    ],
+    "cuda-bindings@13.5.1": [
+      "github.com/nvidia/cuda-python"
+    ],
+    "cuda-pathfinder@1.9.1": [
+      "github.com/nvidia/cuda-python"
+    ],
+    "cuda-toolkit@13.2.2": [],
+    "cycler@0.12.1": [
+      "github.com/matplotlib/cycler"
+    ],
+    "dill@0.4.1": [
+      "github.com/uqfoundation/dill"
+    ],
+    "distlib@0.4.5": [
+      "github.com/pypa/distlib"
+    ],
+    "docutils@0.22.4": [],
+    "docutils@0.23.1": [],
+    "filelock@4.5.3": [
+      "github.com/tox-dev/filelock"
+    ],
+    "fonttools@4.69.1": [
+      "github.com/fonttools/fonttools"
+    ],
+    "frozenlist@1.8.0": [
+      "github.com/aio-libs/frozenlist"
+    ],
+    "fsspec@2026.9.0": [
+      "github.com/fsspec/filesystem_spec"
+    ],
+    "h11@0.16.0": [
+      "github.com/python-hyper/h11"
+    ],
+    "httpcore@1.0.9": [
+      "github.com/encode/httpcore"
+    ],
+    "id@1.6.1": [
+      "github.com/di/id"
+    ],
+    "identify@2.6.20": [
+      "github.com/pre-commit/identify"
+    ],
+    "idna@3.22": [
+      "github.com/kjd/idna"
+    ],
+    "imagesize@2.0.1": [
+      "github.com/shibukawa/imagesize_py"
+    ],
+    "iniconfig@2.3.1": [
+      "github.com/pytest-dev/iniconfig"
+    ],
+    "isort@9.0.2": [
+      "github.com/pycqa/isort"
+    ],
+    "itsdangerous@2.2.0": [
+      "github.com/pallets/itsdangerous"
+    ],
+    "jaraco-classes@3.4.0": [
+      "github.com/jaraco/jaraco.classes"
+    ],
+    "jaraco-context@6.1.2": [
+      "github.com/jaraco/jaraco.context"
+    ],
+    "jaraco-functools@4.6.0": [
+      "github.com/jaraco/jaraco.functools"
+    ],
+    "jeepney@0.9.0": [],
+    "jinja2@3.1.6": [
+      "github.com/pallets/jinja"
+    ],
+    "jmespath@1.1.0": [
+      "github.com/jmespath/jmespath.py"
+    ],
+    "joblib@1.6.0": [
+      "github.com/joblib/joblib"
+    ],
+    "keyring@25.7.0": [
+      "github.com/jaraco/keyring"
+    ],
+    "kiwisolver@1.5.1": [
+      "github.com/nucleic/kiwi"
+    ],
+    "kombu@5.7.0": [
+      "github.com/celery/kombu"
+    ],
+    "lazy-importer@0.1.0": [],
+    "librt@0.17.0": [
+      "github.com/mypyc/librt"
+    ],
+    "markdown-it-py@4.3.0": [
+      "github.com/executablebooks/markdown-it-py"
+    ],
+    "markupsafe@3.0.4": [
+      "github.com/pallets/markupsafe"
+    ],
+    "matplotlib@3.11.2": [
+      "github.com/matplotlib/matplotlib"
+    ],
+    "mccabe@0.7.0": [
+      "github.com/pycqa/mccabe"
+    ],
+    "mdurl@0.1.2": [
+      "github.com/executablebooks/mdurl"
+    ],
+    "more-itertools@11.2.1": [
+      "github.com/more-itertools/more-itertools"
+    ],
+    "mpmath@1.3.0": [
+      "github.com/fredrik-johansson/mpmath"
+    ],
+    "multidict@7.2.1": [
+      "github.com/aio-libs/multidict"
+    ],
+    "mypy-extensions@1.2.0": [
+      "github.com/python/mypy_extensions"
+    ],
+    "narwhals@2.31.0": [
+      "github.com/narwhals-dev/narwhals"
+    ],
+    "networkx@3.7": [
+      "github.com/networkx/networkx"
+    ],
+    "nh3@0.3.8": [
+      "github.com/messense/nh3"
+    ],
+    "nodeenv@1.12.0": [
+      "github.com/ekalinin/nodeenv"
+    ],
+    "numpy@2.5.5": [
+      "github.com/numpy/numpy"
+    ],
+    "nvidia-cublas@13.4.1.3": [],
+    "nvidia-cuda-cccl@13.3.5.0.6": [],
+    "nvidia-cuda-cupti@13.2.86": [],
+    "nvidia-cuda-nvrtc@13.2.86": [],
+    "nvidia-cuda-runtime@13.2.86": [],
+    "nvidia-cudnn-cu13@9.26.0.51": [],
+    "nvidia-cufft@12.2.0.57": [],
+    "nvidia-cufile@1.17.1.22": [],
+    "nvidia-cusolver@12.2.0.11": [],
+    "nvidia-cusparse@12.7.10.12": [],
+    "nvidia-cusparselt-cu13@0.8.1": [],
+    "nvidia-nccl-cu13@2.30.7": [],
+    "nvidia-nvjitlink@13.5.79": [],
+    "nvidia-nvshmem-cu13@3.7.2": [],
+    "nvidia-nvtx@13.2.86": [],
+    "opentelemetry-api@1.46.1": [
+      "github.com/open-telemetry/opentelemetry-python"
+    ],
+    "packaging@26.4": [
+      "github.com/pypa/packaging"
+    ],
+    "pandas@3.1.2": [
+      "github.com/pandas-dev/pandas"
+    ],
+    "pathspec@1.1.1": [
+      "github.com/cpburnz/python-pathspec"
+    ],
+    "pillow@13.0.0": [
+      "github.com/python-pillow/pillow"
+    ],
+    "platformdirs@4.14.10": [
+      "github.com/tox-dev/platformdirs"
+    ],
+    "pluggy@1.7.0": [
+      "github.com/pytest-dev/pluggy"
+    ],
+    "prompt-toolkit@3.0.53": [
+      "github.com/prompt-toolkit/python-prompt-toolkit"
+    ],
+    "propcache@0.5.4": [
+      "github.com/aio-libs/propcache"
+    ],
+    "pycodestyle@2.15.0": [],
+    "pycparser@3.12": [
+      "github.com/eliben/pycparser"
+    ],
+    "pydantic-core@2.50.5": [],
+    "pydantic@2.14.4": [
+      "github.com/pydantic/pydantic"
+    ],
+    "pyflakes@4.1.0": [
+      "github.com/pycqa/pyflakes"
+    ],
+    "pygments@2.21.0": [
+      "github.com/pygments/pygments"
+    ],
+    "pyparsing@3.3.3": [
+      "github.com/pyparsing/pyparsing"
+    ],
+    "pyproject-api@1.14.0": [
+      "github.com/tox-dev/pyproject-api"
+    ],
+    "pyproject-hooks@1.3.3": [
+      "github.com/pypa/pyproject-hooks"
+    ],
+    "pytest@9.2.0": [
+      "github.com/pytest-dev/pytest"
+    ],
+    "python-dateutil@2.9.0.post0": [
+      "github.com/dateutil/dateutil"
+    ],
+    "python-dateutil@4.0.0": [
+      "github.com/dateutil/dateutil"
+    ],
+    "python-discovery@1.9.12": [
+      "github.com/tox-dev/python-discovery"
+    ],
+    "pytokens@0.4.1": [
+      "github.com/tusharsadhwani/pytokens"
+    ],
+    "pywin32-ctypes@0.2.3": [
+      "github.com/enthought/pywin32-ctypes"
+    ],
+    "pyyaml@6.0.4": [
+      "github.com/yaml/pyyaml"
+    ],
+    "readme-renderer@46.0": [
+      "github.com/pypa/readme_renderer"
+    ],
+    "requests-toolbelt@1.0.0": [
+      "github.com/requests/toolbelt"
+    ],
+    "requests@2.34.2": [
+      "github.com/psf/requests"
+    ],
+    "rfc3986@2.0.0": [],
+    "rich@15.0.0": [
+      "github.com/textualize/rich"
+    ],
+    "roman-numerals@4.1.0": [
+      "github.com/aa-turner/roman-numerals"
+    ],
+    "s3transfer@0.19.3": [
+      "github.com/boto/s3transfer"
+    ],
+    "scipy@1.18.1": [
+      "github.com/scipy/scipy"
+    ],
+    "secretstorage@3.5.0": [
+      "github.com/mitya57/secretstorage"
+    ],
+    "setuptools@84.2.1": [
+      "github.com/pypa/setuptools"
+    ],
+    "six@1.17.0": [
+      "github.com/benjaminp/six"
+    ],
+    "snowballstemmer@3.2.1": [
+      "github.com/snowballstem/snowball"
+    ],
+    "soupsieve@4.1.5": [
+      "github.com/facelessuser/soupsieve"
+    ],
+    "sphinx@9.2.0": [
+      "github.com/sphinx-doc/sphinx"
+    ],
+    "sphinxcontrib-applehelp@2.0.0": [
+      "github.com/sphinx-doc/sphinxcontrib-applehelp"
+    ],
+    "sphinxcontrib-devhelp@2.0.0": [
+      "github.com/sphinx-doc/sphinxcontrib-devhelp"
+    ],
+    "sphinxcontrib-htmlhelp@2.1.0": [
+      "github.com/sphinx-doc/sphinxcontrib-htmlhelp"
+    ],
+    "sphinxcontrib-jquery@4.1": [
+      "github.com/sphinx-contrib/jquery"
+    ],
+    "sphinxcontrib-jsmath@2.0.0": [
+      "github.com/sphinx-doc/sphinxcontrib-jsmath"
+    ],
+    "sphinxcontrib-qthelp@2.0.0": [
+      "github.com/sphinx-doc/sphinxcontrib-qthelp"
+    ],
+    "sphinxcontrib-serializinghtml@2.0.0": [
+      "github.com/sphinx-doc/sphinxcontrib-serializinghtml"
+    ],
+    "sqlparse@0.6.1": [
+      "github.com/andialbrecht/sqlparse"
+    ],
+    "starlette@1.10.0": [
+      "github.com/kludex/starlette"
+    ],
+    "sympy@1.14.0": [
+      "github.com/sympy/sympy"
+    ],
+    "threadpoolctl@3.8.0": [
+      "github.com/joblib/threadpoolctl"
+    ],
+    "tomli-w@1.2.0": [
+      "github.com/hukkin/tomli-w"
+    ],
+    "tomlkit@0.15.3": [
+      "github.com/python-poetry/tomlkit"
+    ],
+    "triton@3.9.0": [
+      "github.com/triton-lang/triton"
+    ],
+    "typing-extensions@4.16.0": [
+      "github.com/python/typing_extensions"
+    ],
+    "typing-inspection@0.4.5": [
+      "github.com/pydantic/typing-inspection"
+    ],
+    "tzdata@2026.6": [
+      "github.com/python/tzdata"
+    ],
+    "tzlocal@5.4.5": [
+      "github.com/regebro/tzlocal"
+    ],
+    "urllib3@2.8.0": [
+      "github.com/urllib3/urllib3"
+    ],
+    "vine@5.1.0": [
+      "github.com/celery/vine"
+    ],
+    "virtualenv@21.17.5": [
+      "github.com/pypa/virtualenv"
+    ],
+    "wcwidth@0.9.6": [
+      "github.com/jquast/wcwidth"
+    ],
+    "werkzeug@3.1.9": [
+      "github.com/pallets/werkzeug"
+    ],
+    "yarl@1.25.1": [
+      "github.com/aio-libs/yarl"
+    ],
+    "zipp@4.1.2": [
+      "github.com/jaraco/zipp"
+    ]
+  },
+  "case_checks": {
+    "github.com/pycqa/mccabe": {
+      "canonical": "github.com/PyCQA/mccabe",
+      "lowercase_result": {
+        "commit": "835a5400881b7460998be51d871fd36f836db3c9",
+        "date": "2022-08-15",
+        "repository": "github.com/pycqa/mccabe",
+        "score": 5.6
+      }
+    },
+    "github.com/python-pillow/pillow": {
+      "canonical": "github.com/python-pillow/Pillow",
+      "lowercase_result": null
+    }
+  },
+  "scorecards": {
+    "github.com/agronholm/anyio": {
+      "commit": "1044d39b09b6e8c5a1c2c0199ab6091f499aa89c",
+      "date": "2026-11-30",
+      "repository": "github.com/agronholm/anyio",
+      "score": 5.4
+    },
+    "github.com/annotated-types/annotated-types": {
+      "commit": "96eef3cb9a8f06804d2f61f465d20212af6ee90e",
+      "date": "2026-11-30",
+      "repository": "github.com/annotated-types/annotated-types",
+      "score": 5.2
+    },
+    "github.com/benjaminp/six": {
+      "commit": "c8e394065cd541a16c040515dc0afb85cf22a7c3",
+      "date": "2026-11-30",
+      "repository": "github.com/benjaminp/six",
+      "score": 3.7
+    },
+    "github.com/certifi/python-certifi": {
+      "commit": "bf6a4859116b0cba96673893e394298bbe529b1f",
+      "date": "2026-11-30",
+      "repository": "github.com/certifi/python-certifi",
+      "score": 6.7
+    },
+    "github.com/contourpy/contourpy": {
+      "commit": "b71cddda3c12ea7c88bd3a886c4c5af80357a034",
+      "date": "2026-12-14",
+      "repository": "github.com/contourpy/contourpy",
+      "score": 5.9
+    },
+    "github.com/cpburnz/python-pathspec": null,
+    "github.com/dateutil/dateutil": {
+      "commit": "b06a4e661a5439e7214497413363c81686d8e1e0",
+      "date": "2026-12-21",
+      "repository": "github.com/dateutil/dateutil",
+      "score": 6.6
+    },
+    "github.com/eliben/pycparser": {
+      "commit": "c1f7fe5a5902d8d1d23bb9151f50712e885fd50e",
+      "date": "2026-11-30",
+      "repository": "github.com/eliben/pycparser",
+      "score": 6.2
+    },
+    "github.com/executablebooks/markdown-it-py": {
+      "commit": "d504583a458edfa399ee800074244fceec288862",
+      "date": "2026-12-14",
+      "repository": "github.com/executablebooks/markdown-it-py",
+      "score": 6.7
+    },
+    "github.com/executablebooks/mdurl": {
+      "commit": "524d2edbbcb8bb48301ba716c7482827bcabb281",
+      "date": "2026-12-14",
+      "repository": "github.com/executablebooks/mdurl",
+      "score": 3.4
+    },
+    "github.com/fonttools/fonttools": {
+      "commit": "d3f50dba4e8dcae6f092d0c3ed8f300a97d5eaaa",
+      "date": "2026-11-30",
+      "repository": "github.com/fonttools/fonttools",
+      "score": 5.8
+    },
+    "github.com/jawah/charset_normalizer": {
+      "commit": "0b45fe26ec06006533c4b038fe239a01957e9d71",
+      "date": "2026-12-22T07:24:01Z",
+      "repository": "github.com/jawah/charset_normalizer",
+      "score": 9
+    },
+    "github.com/kjd/idna": {
+      "commit": "90dd38fc89ac02e34ca94e679f90b70945342149",
+      "date": "2026-12-28T04:33:29Z",
+      "repository": "github.com/kjd/idna",
+      "score": 8.7
+    },
+    "github.com/matplotlib/cycler": {
+      "commit": "d1737eb0a42bd451e8770cef245ebe60ebb36bfc",
+      "date": "2026-11-09",
+      "repository": "github.com/matplotlib/cycler",
+      "score": 4.6
+    },
+    "github.com/nucleic/kiwi": {
+      "commit": "898d5cf9aa1b3a2ffa9019feaa6f51c25feacd56",
+      "date": "2026-11-30",
+      "repository": "github.com/nucleic/kiwi",
+      "score": 5.6
+    },
+    "github.com/numpy/numpy": {
+      "commit": "506924f675cf461a8a87626f849f687a7a075899",
+      "date": "2026-12-28T05:02:58Z",
+      "repository": "github.com/numpy/numpy",
+      "score": 8.8
+    },
+    "github.com/pallets/click": {
+      "commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "date": "2026-11-30",
+      "repository": "github.com/pallets/click",
+      "score": 7.3
+    },
+    "github.com/pallets/jinja": {
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "date": "2026-11-30",
+      "repository": "github.com/pallets/jinja",
+      "score": 5.9
+    },
+    "github.com/pallets/markupsafe": {
+      "commit": "4e111271b1494995708a9e878a10829b5e10c7ba",
+      "date": "2026-11-30",
+      "repository": "github.com/pallets/markupsafe",
+      "score": 7.3
+    },
+    "github.com/psf/requests": {
+      "commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+      "date": "2026-11-30",
+      "repository": "github.com/psf/requests",
+      "score": 7.7
+    },
+    "github.com/pycqa/mccabe": null,
+    "github.com/pydantic/typing-inspection": null,
+    "github.com/pygments/pygments": {
+      "commit": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+      "date": "2026-11-30",
+      "repository": "github.com/pygments/pygments",
+      "score": 5.2
+    },
+    "github.com/pypa/distlib": null,
+    "github.com/pypa/packaging": {
+      "commit": "843887fd431f8b3c10f1b39e1d4066ba3516147c",
+      "date": "2026-11-09",
+      "repository": "github.com/pypa/packaging",
+      "score": 8.8
+    },
+    "github.com/pypa/virtualenv": {
+      "commit": "63129fe2c1a9afa0d84cca0aa991a803ff9d19ce",
+      "date": "2026-12-22T07:35:38Z",
+      "repository": "github.com/pypa/virtualenv",
+      "score": 8.1
+    },
+    "github.com/pyparsing/pyparsing": {
+      "commit": "850e787a59e6fe6b23ce541e5e163fbff674f64f",
+      "date": "2026-11-30",
+      "repository": "github.com/pyparsing/pyparsing",
+      "score": 5.5
+    },
+    "github.com/pytest-dev/iniconfig": null,
+    "github.com/pytest-dev/pluggy": {
+      "commit": "38e558f33f11065c7437d4cf420e675cd1b62660",
+      "date": "2026-11-30",
+      "repository": "github.com/pytest-dev/pluggy",
+      "score": 7.4
+    },
+    "github.com/python-cffi/cffi": {
+      "commit": "aa7584b5a3fab435cfc412d04804a3b2e06c3fd4",
+      "date": "2026-11-23",
+      "repository": "github.com/python-cffi/cffi",
+      "score": 5
+    },
+    "github.com/python-pillow/pillow": {
+      "commit": "27c7ab1ae833f27c1f902a358c08aee0dfcc7b11",
+      "date": "2026-11-30",
+      "repository": "github.com/python-pillow/Pillow",
+      "score": 6.9
+    },
+    "github.com/python/mypy_extensions": {
+      "commit": "df7b7054e3e978cc62717871f16659e51ea8171d",
+      "date": "2026-11-23",
+      "repository": "github.com/python/mypy_extensions",
+      "score": 6.2
+    },
+    "github.com/python/typing_extensions": {
+      "commit": "a2024556ab75799fbd2f41d1c2d114dd6372de12",
+      "date": "2026-11-23",
+      "repository": "github.com/python/typing_extensions",
+      "score": 8.7
+    },
+    "github.com/python/tzdata": {
+      "commit": "0d4342c29e1f64211181cf8ad2276cfa59c094ce",
+      "date": "2026-11-23",
+      "repository": "github.com/python/tzdata",
+      "score": 6.9
+    },
+    "github.com/tartley/colorama": {
+      "commit": "841634ed2a0da5d5ac2d867db533da8131266cb2",
+      "date": "2026-11-30",
+      "repository": "github.com/tartley/colorama",
+      "score": 4.1
+    },
+    "github.com/tox-dev/filelock": {
+      "commit": "0abb92cf9e7529e9fce6d876fbe94ee08f680cac",
+      "date": "2026-12-23T09:15:55Z",
+      "repository": "github.com/tox-dev/filelock",
+      "score": 8.8
+    },
+    "github.com/tox-dev/platformdirs": {
+      "commit": "17cc55352f7b0392be5ef000e87e70afb51692fb",
+      "date": "2026-12-22T16:43:16Z",
+      "repository": "github.com/tox-dev/platformdirs",
+      "score": 8.4
+    },
+    "github.com/tox-dev/python-discovery": {
+      "commit": "bd485c92930e1eddbcab78531cfe57ed4e102202",
+      "date": "2026-12-23T16:42:47Z",
+      "repository": "github.com/tox-dev/python-discovery",
+      "score": 8.2
+    },
+    "github.com/urllib3/urllib3": {
+      "commit": "31cfc875c52eafbbebc467673c4945fc5381d1db",
+      "date": "2026-12-27T05:27:13Z",
+      "repository": "github.com/urllib3/urllib3",
+      "score": 8.8
+    }
+  }
+}

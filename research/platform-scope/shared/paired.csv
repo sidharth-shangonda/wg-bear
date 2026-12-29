@@ -1,0 +1,41 @@
+cohort,assumed_low,universal,windows,linux,macos,windows_minus_linux,windows_minus_macos
+all,,13,13,6,6,7,7
+all,github.com/pytest-dev/iniconfig,13,13,8,8,5,5
+all,github.com/pypa/distlib,14,14,8,8,6,6
+all,github.com/pypa/distlib github.com/pytest-dev/iniconfig,14,14,10,10,4,4
+all,github.com/pydantic/typing-inspection,15,15,8,8,7,7
+all,github.com/pydantic/typing-inspection github.com/pytest-dev/iniconfig,15,15,10,10,5,5
+all,github.com/pydantic/typing-inspection github.com/pypa/distlib,16,16,10,10,6,6
+all,github.com/pydantic/typing-inspection github.com/pypa/distlib github.com/pytest-dev/iniconfig,16,16,12,12,4,4
+all,github.com/pycqa/mccabe,14,14,8,8,6,6
+all,github.com/pycqa/mccabe github.com/pytest-dev/iniconfig,14,14,10,10,4,4
+all,github.com/pycqa/mccabe github.com/pypa/distlib,15,15,10,10,5,5
+all,github.com/pycqa/mccabe github.com/pypa/distlib github.com/pytest-dev/iniconfig,15,15,12,12,3,3
+all,github.com/pycqa/mccabe github.com/pydantic/typing-inspection,16,16,10,10,6,6
+all,github.com/pycqa/mccabe github.com/pydantic/typing-inspection github.com/pytest-dev/iniconfig,16,16,12,12,4,4
+all,github.com/pycqa/mccabe github.com/pydantic/typing-inspection github.com/pypa/distlib,17,17,12,12,5,5
+all,github.com/pycqa/mccabe github.com/pydantic/typing-inspection github.com/pypa/distlib github.com/pytest-dev/iniconfig,17,17,14,14,3,3
+all,github.com/cpburnz/python-pathspec,15,15,8,8,7,7
+all,github.com/cpburnz/python-pathspec github.com/pytest-dev/iniconfig,15,15,10,10,5,5
+all,github.com/cpburnz/python-pathspec github.com/pypa/distlib,16,16,10,10,6,6
+all,github.com/cpburnz/python-pathspec github.com/pypa/distlib github.com/pytest-dev/iniconfig,16,16,12,12,4,4
+all,github.com/cpburnz/python-pathspec github.com/pydantic/typing-inspection,17,17,10,10,7,7
+all,github.com/cpburnz/python-pathspec github.com/pydantic/typing-inspection github.com/pytest-dev/iniconfig,17,17,12,12,5,5
+all,github.com/cpburnz/python-pathspec github.com/pydantic/typing-inspection github.com/pypa/distlib,18,18,12,12,6,6
+all,github.com/cpburnz/python-pathspec github.com/pydantic/typing-inspection github.com/pypa/distlib github.com/pytest-dev/iniconfig,18,18,14,14,4,4
+all,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe,16,16,10,10,6,6
+all,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe github.com/pytest-dev/iniconfig,16,16,12,12,4,4
+all,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe github.com/pypa/distlib,17,17,12,12,5,5
+all,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe github.com/pypa/distlib github.com/pytest-dev/iniconfig,17,17,14,14,3,3
+all,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe github.com/pydantic/typing-inspection,18,18,12,12,6,6
+all,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe github.com/pydantic/typing-inspection github.com/pytest-dev/iniconfig,18,18,14,14,4,4
+all,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe github.com/pydantic/typing-inspection github.com/pypa/distlib,19,19,14,14,5,5
+all,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe github.com/pydantic/typing-inspection github.com/pypa/distlib github.com/pytest-dev/iniconfig,19,19,16,16,3,3
+extension,,10,10,4,4,6,6
+extension,github.com/pypa/distlib,11,11,6,6,5,5
+extension,github.com/pycqa/mccabe,11,11,6,6,5,5
+extension,github.com/pycqa/mccabe github.com/pypa/distlib,12,12,8,8,4,4
+extension,github.com/cpburnz/python-pathspec,12,12,6,6,6,6
+extension,github.com/cpburnz/python-pathspec github.com/pypa/distlib,13,13,8,8,5,5
+extension,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe,13,13,8,8,5,5
+extension,github.com/cpburnz/python-pathspec github.com/pycqa/mccabe github.com/pypa/distlib,14,14,10,10,4,4

@@ -113,8 +113,8 @@ data, low-scoring packages and exact-version OSV coverage.
    is exploitable. The saved direct OSV results covered all 41 unique dependency
    versions and contained no advisory matches. No fresh security scan was performed.
 5. **Cross-check the targets.** Constrained, wheel-only pip dry runs on macOS
-   arm64 matched all eight projected package sets. Windows and Linux are resolver
-   projections. The 24 target-specific CycloneDX 1.6 documents passed schema
+   arm64 matched all eight projected package sets. The [December 29 follow-up](README.md)
+   checked the same package sets on native Windows and Linux. The 24 target-specific CycloneDX 1.6 documents passed schema
    checks and local package and edge comparisons. The
    [subsequent live GUAC test](README.md) verified these documents alongside
    the 135 follow-up exports.

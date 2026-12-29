@@ -1,0 +1,157 @@
+view,repository,n_roots,versions,score,score_date,roots
+universal,github.com/agronholm/anyio,2,anyio@4.16.0,5.4,2026-11-30,fastapi@0.168.0 httpx@0.29.0
+universal,github.com/annotated-types/annotated-types,2,annotated-types@0.8.0,5.2,2026-11-30,fastapi@0.168.0 pydantic@2.14.4
+universal,github.com/benjaminp/six,2,six@1.17.0,3.7,2026-11-30,boto3@1.44.23 celery@5.7.0
+universal,github.com/certifi/python-certifi,4,certifi@2026.11.20,6.7,2026-11-30,httpx@0.29.0 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+universal,github.com/contourpy/contourpy,2,contourpy@1.4.0,5.9,2026-12-14,matplotlib@3.11.2 seaborn@0.13.2
+universal,github.com/cpburnz/python-pathspec,2,pathspec@1.1.1,unknown,,black@26.12.0 mypy@2.4.1
+universal,github.com/dateutil/dateutil,5,python-dateutil@2.9.0.post0 python-dateutil@4.0.0,6.6,2026-12-21,boto3@1.44.23 celery@5.7.0 matplotlib@3.11.2 pandas@3.1.2 seaborn@0.13.2
+universal,github.com/eliben/pycparser,2,pycparser@3.12,6.2,2026-11-30,cryptography@51.0.1 twine@7.0.0
+universal,github.com/executablebooks/markdown-it-py,2,markdown-it-py@4.3.0,6.7,2026-12-14,rich@15.0.0 twine@7.0.0
+universal,github.com/executablebooks/mdurl,2,mdurl@0.1.2,3.4,2026-12-14,rich@15.0.0 twine@7.0.0
+universal,github.com/fonttools/fonttools,2,fonttools@4.69.1,5.8,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+universal,github.com/jawah/charset_normalizer,3,charset-normalizer@3.5.3,9,2026-12-22T07:24:01Z,requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+universal,github.com/kjd/idna,6,idna@3.22,8.7,2026-12-28T04:33:29Z,aiohttp@3.14.5 fastapi@0.168.0 httpx@0.29.0 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+universal,github.com/matplotlib/cycler,2,cycler@0.12.1,4.6,2026-11-09,matplotlib@3.11.2 seaborn@0.13.2
+universal,github.com/nucleic/kiwi,2,kiwisolver@1.5.1,5.6,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+universal,github.com/numpy/numpy,6,numpy@2.5.5,8.8,2026-12-28T05:02:58Z,matplotlib@3.11.2 opencv-python@5.1.0.95 pandas@3.1.2 scikit-learn@1.10.0 scipy@1.18.1 seaborn@0.13.2
+universal,github.com/pallets/click,3,click@8.5.1,7.3,2026-11-30,black@26.12.0 celery@5.7.0 flask@3.1.3
+universal,github.com/pallets/jinja,3,jinja2@3.1.6,5.9,2026-11-30,flask@3.1.3 sphinx-rtd-theme@3.1.0 torch@2.15.0
+universal,github.com/pallets/markupsafe,4,markupsafe@3.0.4,7.3,2026-11-30,flask@3.1.3 jinja2@3.1.6 sphinx-rtd-theme@3.1.0 torch@2.15.0
+universal,github.com/psf/requests,2,requests@2.34.2,7.7,2026-11-30,sphinx-rtd-theme@3.1.0 twine@7.0.0
+universal,github.com/pycqa/mccabe,2,mccabe@0.7.0,unknown,,flake8@7.5.0 pylint@4.2.0
+universal,github.com/pydantic/typing-inspection,2,typing-inspection@0.4.5,unknown,,fastapi@0.168.0 pydantic@2.14.4
+universal,github.com/pygments/pygments,5,pygments@2.21.0,5.2,2026-11-30,pytest-cov@7.1.0 pytest@9.2.0 rich@15.0.0 sphinx-rtd-theme@3.1.0 twine@7.0.0
+universal,github.com/pypa/distlib,2,distlib@0.4.5,unknown,,pre-commit@4.7.0 tox@4.68.3
+universal,github.com/pypa/packaging,11,packaging@26.4,8.8,2026-11-09,black@26.12.0 build@1.6.1 matplotlib@3.11.2 pre-commit@4.7.0 pytest-cov@7.1.0 pytest@9.2.0 seaborn@0.13.2 sphinx-rtd-theme@3.1.0 tox@4.68.3 twine@7.0.0 wheel@0.48.0
+universal,github.com/pypa/virtualenv,2,virtualenv@21.17.5,8.1,2026-12-22T07:35:38Z,pre-commit@4.7.0 tox@4.68.3
+universal,github.com/pyparsing/pyparsing,2,pyparsing@3.3.3,5.5,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+universal,github.com/pytest-dev/iniconfig,2,iniconfig@2.3.1,unknown,,pytest-cov@7.1.0 pytest@9.2.0
+universal,github.com/pytest-dev/pluggy,3,pluggy@1.7.0,7.4,2026-11-30,pytest-cov@7.1.0 pytest@9.2.0 tox@4.68.3
+universal,github.com/python-cffi/cffi,2,cffi@2.1.1,5,2026-11-23,cryptography@51.0.1 twine@7.0.0
+universal,github.com/python-pillow/pillow,2,pillow@13.0.0,6.9,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+universal,github.com/python/mypy_extensions,4,mypy-extensions@1.2.0,6.2,2026-11-23,black@26.12.0 isort@9.0.2 mypy@2.4.1 pylint@4.2.0
+universal,github.com/python/typing_extensions,8,typing-extensions@4.16.0,8.7,2026-11-23,beautifulsoup4@4.15.0 celery@5.7.0 fastapi@0.168.0 httpx@0.29.0 mypy@2.4.1 pydantic@2.14.4 sqlalchemy@2.1.10 torch@2.15.0
+universal,github.com/python/tzdata,6,tzdata@2026.6,6.9,2026-11-23,celery@5.7.0 django@6.1.4 matplotlib@3.11.2 pandas@3.1.2 python-dateutil@4.0.0 seaborn@0.13.2
+universal,github.com/tartley/colorama,7,colorama@0.4.6,4.1,2026-11-30,build@1.6.1 pylint@4.2.0 pytest-cov@7.1.0 pytest@9.2.0 sphinx-rtd-theme@3.1.0 tox@4.68.3 tqdm@4.70.1
+universal,github.com/tox-dev/filelock,3,filelock@4.5.3,8.8,2026-12-23T09:15:55Z,pre-commit@4.7.0 torch@2.15.0 tox@4.68.3
+universal,github.com/tox-dev/platformdirs,4,platformdirs@4.14.10,8.4,2026-12-22T16:43:16Z,black@26.12.0 pre-commit@4.7.0 pylint@4.2.0 tox@4.68.3
+universal,github.com/tox-dev/python-discovery,2,python-discovery@1.9.12,8.2,2026-12-23T16:42:47Z,pre-commit@4.7.0 tox@4.68.3
+universal,github.com/urllib3/urllib3,4,urllib3@2.8.0,8.8,2026-12-27T05:27:13Z,boto3@1.44.23 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+windows,github.com/agronholm/anyio,2,anyio@4.16.0,5.4,2026-11-30,fastapi@0.168.0 httpx@0.29.0
+windows,github.com/annotated-types/annotated-types,2,annotated-types@0.8.0,5.2,2026-11-30,fastapi@0.168.0 pydantic@2.14.4
+windows,github.com/benjaminp/six,2,six@1.17.0,3.7,2026-11-30,boto3@1.44.23 celery@5.7.0
+windows,github.com/certifi/python-certifi,4,certifi@2026.11.20,6.7,2026-11-30,httpx@0.29.0 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+windows,github.com/contourpy/contourpy,2,contourpy@1.4.0,5.9,2026-12-14,matplotlib@3.11.2 seaborn@0.13.2
+windows,github.com/cpburnz/python-pathspec,2,pathspec@1.1.1,unknown,,black@26.12.0 mypy@2.4.1
+windows,github.com/dateutil/dateutil,5,python-dateutil@2.9.0.post0 python-dateutil@4.0.0,6.6,2026-12-21,boto3@1.44.23 celery@5.7.0 matplotlib@3.11.2 pandas@3.1.2 seaborn@0.13.2
+windows,github.com/eliben/pycparser,1,pycparser@3.12,6.2,2026-11-30,cryptography@51.0.1
+windows,github.com/executablebooks/markdown-it-py,2,markdown-it-py@4.3.0,6.7,2026-12-14,rich@15.0.0 twine@7.0.0
+windows,github.com/executablebooks/mdurl,2,mdurl@0.1.2,3.4,2026-12-14,rich@15.0.0 twine@7.0.0
+windows,github.com/fonttools/fonttools,2,fonttools@4.69.1,5.8,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+windows,github.com/jawah/charset_normalizer,3,charset-normalizer@3.5.3,9,2026-12-22T07:24:01Z,requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+windows,github.com/kjd/idna,6,idna@3.22,8.7,2026-12-28T04:33:29Z,aiohttp@3.14.5 fastapi@0.168.0 httpx@0.29.0 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+windows,github.com/matplotlib/cycler,2,cycler@0.12.1,4.6,2026-11-09,matplotlib@3.11.2 seaborn@0.13.2
+windows,github.com/nucleic/kiwi,2,kiwisolver@1.5.1,5.6,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+windows,github.com/numpy/numpy,6,numpy@2.5.5,8.8,2026-12-28T05:02:58Z,matplotlib@3.11.2 opencv-python@5.1.0.95 pandas@3.1.2 scikit-learn@1.10.0 scipy@1.18.1 seaborn@0.13.2
+windows,github.com/pallets/click,3,click@8.5.1,7.3,2026-11-30,black@26.12.0 celery@5.7.0 flask@3.1.3
+windows,github.com/pallets/jinja,3,jinja2@3.1.6,5.9,2026-11-30,flask@3.1.3 sphinx-rtd-theme@3.1.0 torch@2.15.0
+windows,github.com/pallets/markupsafe,4,markupsafe@3.0.4,7.3,2026-11-30,flask@3.1.3 jinja2@3.1.6 sphinx-rtd-theme@3.1.0 torch@2.15.0
+windows,github.com/psf/requests,2,requests@2.34.2,7.7,2026-11-30,sphinx-rtd-theme@3.1.0 twine@7.0.0
+windows,github.com/pycqa/mccabe,2,mccabe@0.7.0,unknown,,flake8@7.5.0 pylint@4.2.0
+windows,github.com/pydantic/typing-inspection,2,typing-inspection@0.4.5,unknown,,fastapi@0.168.0 pydantic@2.14.4
+windows,github.com/pygments/pygments,5,pygments@2.21.0,5.2,2026-11-30,pytest-cov@7.1.0 pytest@9.2.0 rich@15.0.0 sphinx-rtd-theme@3.1.0 twine@7.0.0
+windows,github.com/pypa/distlib,2,distlib@0.4.5,unknown,,pre-commit@4.7.0 tox@4.68.3
+windows,github.com/pypa/packaging,11,packaging@26.4,8.8,2026-11-09,black@26.12.0 build@1.6.1 matplotlib@3.11.2 pre-commit@4.7.0 pytest-cov@7.1.0 pytest@9.2.0 seaborn@0.13.2 sphinx-rtd-theme@3.1.0 tox@4.68.3 twine@7.0.0 wheel@0.48.0
+windows,github.com/pypa/virtualenv,2,virtualenv@21.17.5,8.1,2026-12-22T07:35:38Z,pre-commit@4.7.0 tox@4.68.3
+windows,github.com/pyparsing/pyparsing,2,pyparsing@3.3.3,5.5,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+windows,github.com/pytest-dev/iniconfig,2,iniconfig@2.3.1,unknown,,pytest-cov@7.1.0 pytest@9.2.0
+windows,github.com/pytest-dev/pluggy,3,pluggy@1.7.0,7.4,2026-11-30,pytest-cov@7.1.0 pytest@9.2.0 tox@4.68.3
+windows,github.com/python-cffi/cffi,1,cffi@2.1.1,5,2026-11-23,cryptography@51.0.1
+windows,github.com/python-pillow/pillow,2,pillow@13.0.0,6.9,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+windows,github.com/python/mypy_extensions,4,mypy-extensions@1.2.0,6.2,2026-11-23,black@26.12.0 isort@9.0.2 mypy@2.4.1 pylint@4.2.0
+windows,github.com/python/typing_extensions,8,typing-extensions@4.16.0,8.7,2026-11-23,beautifulsoup4@4.15.0 celery@5.7.0 fastapi@0.168.0 httpx@0.29.0 mypy@2.4.1 pydantic@2.14.4 sqlalchemy@2.1.10 torch@2.15.0
+windows,github.com/python/tzdata,6,tzdata@2026.6,6.9,2026-11-23,celery@5.7.0 django@6.1.4 matplotlib@3.11.2 pandas@3.1.2 python-dateutil@4.0.0 seaborn@0.13.2
+windows,github.com/tartley/colorama,7,colorama@0.4.6,4.1,2026-11-30,build@1.6.1 pylint@4.2.0 pytest-cov@7.1.0 pytest@9.2.0 sphinx-rtd-theme@3.1.0 tox@4.68.3 tqdm@4.70.1
+windows,github.com/tox-dev/filelock,3,filelock@4.5.3,8.8,2026-12-23T09:15:55Z,pre-commit@4.7.0 torch@2.15.0 tox@4.68.3
+windows,github.com/tox-dev/platformdirs,4,platformdirs@4.14.10,8.4,2026-12-22T16:43:16Z,black@26.12.0 pre-commit@4.7.0 pylint@4.2.0 tox@4.68.3
+windows,github.com/tox-dev/python-discovery,2,python-discovery@1.9.12,8.2,2026-12-23T16:42:47Z,pre-commit@4.7.0 tox@4.68.3
+windows,github.com/urllib3/urllib3,4,urllib3@2.8.0,8.8,2026-12-27T05:27:13Z,boto3@1.44.23 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+linux,github.com/agronholm/anyio,2,anyio@4.16.0,5.4,2026-11-30,fastapi@0.168.0 httpx@0.29.0
+linux,github.com/annotated-types/annotated-types,2,annotated-types@0.8.0,5.2,2026-11-30,fastapi@0.168.0 pydantic@2.14.4
+linux,github.com/benjaminp/six,2,six@1.17.0,3.7,2026-11-30,boto3@1.44.23 celery@5.7.0
+linux,github.com/certifi/python-certifi,4,certifi@2026.11.20,6.7,2026-11-30,httpx@0.29.0 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+linux,github.com/contourpy/contourpy,2,contourpy@1.4.0,5.9,2026-12-14,matplotlib@3.11.2 seaborn@0.13.2
+linux,github.com/cpburnz/python-pathspec,2,pathspec@1.1.1,unknown,,black@26.12.0 mypy@2.4.1
+linux,github.com/dateutil/dateutil,5,python-dateutil@2.9.0.post0 python-dateutil@4.0.0,6.6,2026-12-21,boto3@1.44.23 celery@5.7.0 matplotlib@3.11.2 pandas@3.1.2 seaborn@0.13.2
+linux,github.com/eliben/pycparser,2,pycparser@3.12,6.2,2026-11-30,cryptography@51.0.1 twine@7.0.0
+linux,github.com/executablebooks/markdown-it-py,2,markdown-it-py@4.3.0,6.7,2026-12-14,rich@15.0.0 twine@7.0.0
+linux,github.com/executablebooks/mdurl,2,mdurl@0.1.2,3.4,2026-12-14,rich@15.0.0 twine@7.0.0
+linux,github.com/fonttools/fonttools,2,fonttools@4.69.1,5.8,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+linux,github.com/jawah/charset_normalizer,3,charset-normalizer@3.5.3,9,2026-12-22T07:24:01Z,requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+linux,github.com/kjd/idna,6,idna@3.22,8.7,2026-12-28T04:33:29Z,aiohttp@3.14.5 fastapi@0.168.0 httpx@0.29.0 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+linux,github.com/matplotlib/cycler,2,cycler@0.12.1,4.6,2026-11-09,matplotlib@3.11.2 seaborn@0.13.2
+linux,github.com/nucleic/kiwi,2,kiwisolver@1.5.1,5.6,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+linux,github.com/numpy/numpy,6,numpy@2.5.5,8.8,2026-12-28T05:02:58Z,matplotlib@3.11.2 opencv-python@5.1.0.95 pandas@3.1.2 scikit-learn@1.10.0 scipy@1.18.1 seaborn@0.13.2
+linux,github.com/pallets/click,3,click@8.5.1,7.3,2026-11-30,black@26.12.0 celery@5.7.0 flask@3.1.3
+linux,github.com/pallets/jinja,3,jinja2@3.1.6,5.9,2026-11-30,flask@3.1.3 sphinx-rtd-theme@3.1.0 torch@2.15.0
+linux,github.com/pallets/markupsafe,4,markupsafe@3.0.4,7.3,2026-11-30,flask@3.1.3 jinja2@3.1.6 sphinx-rtd-theme@3.1.0 torch@2.15.0
+linux,github.com/psf/requests,2,requests@2.34.2,7.7,2026-11-30,sphinx-rtd-theme@3.1.0 twine@7.0.0
+linux,github.com/pycqa/mccabe,2,mccabe@0.7.0,unknown,,flake8@7.5.0 pylint@4.2.0
+linux,github.com/pydantic/typing-inspection,2,typing-inspection@0.4.5,unknown,,fastapi@0.168.0 pydantic@2.14.4
+linux,github.com/pygments/pygments,5,pygments@2.21.0,5.2,2026-11-30,pytest-cov@7.1.0 pytest@9.2.0 rich@15.0.0 sphinx-rtd-theme@3.1.0 twine@7.0.0
+linux,github.com/pypa/distlib,2,distlib@0.4.5,unknown,,pre-commit@4.7.0 tox@4.68.3
+linux,github.com/pypa/packaging,11,packaging@26.4,8.8,2026-11-09,black@26.12.0 build@1.6.1 matplotlib@3.11.2 pre-commit@4.7.0 pytest-cov@7.1.0 pytest@9.2.0 seaborn@0.13.2 sphinx-rtd-theme@3.1.0 tox@4.68.3 twine@7.0.0 wheel@0.48.0
+linux,github.com/pypa/virtualenv,2,virtualenv@21.17.5,8.1,2026-12-22T07:35:38Z,pre-commit@4.7.0 tox@4.68.3
+linux,github.com/pyparsing/pyparsing,2,pyparsing@3.3.3,5.5,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+linux,github.com/pytest-dev/iniconfig,2,iniconfig@2.3.1,unknown,,pytest-cov@7.1.0 pytest@9.2.0
+linux,github.com/pytest-dev/pluggy,3,pluggy@1.7.0,7.4,2026-11-30,pytest-cov@7.1.0 pytest@9.2.0 tox@4.68.3
+linux,github.com/python-cffi/cffi,2,cffi@2.1.1,5,2026-11-23,cryptography@51.0.1 twine@7.0.0
+linux,github.com/python-pillow/pillow,2,pillow@13.0.0,6.9,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+linux,github.com/python/mypy_extensions,4,mypy-extensions@1.2.0,6.2,2026-11-23,black@26.12.0 isort@9.0.2 mypy@2.4.1 pylint@4.2.0
+linux,github.com/python/typing_extensions,8,typing-extensions@4.16.0,8.7,2026-11-23,beautifulsoup4@4.15.0 celery@5.7.0 fastapi@0.168.0 httpx@0.29.0 mypy@2.4.1 pydantic@2.14.4 sqlalchemy@2.1.10 torch@2.15.0
+linux,github.com/python/tzdata,4,tzdata@2026.6,6.9,2026-11-23,matplotlib@3.11.2 pandas@3.1.2 python-dateutil@4.0.0 seaborn@0.13.2
+linux,github.com/tartley/colorama,1,colorama@0.4.6,4.1,2026-11-30,tox@4.68.3
+linux,github.com/tox-dev/filelock,3,filelock@4.5.3,8.8,2026-12-23T09:15:55Z,pre-commit@4.7.0 torch@2.15.0 tox@4.68.3
+linux,github.com/tox-dev/platformdirs,4,platformdirs@4.14.10,8.4,2026-12-22T16:43:16Z,black@26.12.0 pre-commit@4.7.0 pylint@4.2.0 tox@4.68.3
+linux,github.com/tox-dev/python-discovery,2,python-discovery@1.9.12,8.2,2026-12-23T16:42:47Z,pre-commit@4.7.0 tox@4.68.3
+linux,github.com/urllib3/urllib3,4,urllib3@2.8.0,8.8,2026-12-27T05:27:13Z,boto3@1.44.23 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+macos,github.com/agronholm/anyio,2,anyio@4.16.0,5.4,2026-11-30,fastapi@0.168.0 httpx@0.29.0
+macos,github.com/annotated-types/annotated-types,2,annotated-types@0.8.0,5.2,2026-11-30,fastapi@0.168.0 pydantic@2.14.4
+macos,github.com/benjaminp/six,2,six@1.17.0,3.7,2026-11-30,boto3@1.44.23 celery@5.7.0
+macos,github.com/certifi/python-certifi,4,certifi@2026.11.20,6.7,2026-11-30,httpx@0.29.0 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+macos,github.com/contourpy/contourpy,2,contourpy@1.4.0,5.9,2026-12-14,matplotlib@3.11.2 seaborn@0.13.2
+macos,github.com/cpburnz/python-pathspec,2,pathspec@1.1.1,unknown,,black@26.12.0 mypy@2.4.1
+macos,github.com/dateutil/dateutil,5,python-dateutil@2.9.0.post0 python-dateutil@4.0.0,6.6,2026-12-21,boto3@1.44.23 celery@5.7.0 matplotlib@3.11.2 pandas@3.1.2 seaborn@0.13.2
+macos,github.com/eliben/pycparser,1,pycparser@3.12,6.2,2026-11-30,cryptography@51.0.1
+macos,github.com/executablebooks/markdown-it-py,2,markdown-it-py@4.3.0,6.7,2026-12-14,rich@15.0.0 twine@7.0.0
+macos,github.com/executablebooks/mdurl,2,mdurl@0.1.2,3.4,2026-12-14,rich@15.0.0 twine@7.0.0
+macos,github.com/fonttools/fonttools,2,fonttools@4.69.1,5.8,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+macos,github.com/jawah/charset_normalizer,3,charset-normalizer@3.5.3,9,2026-12-22T07:24:01Z,requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+macos,github.com/kjd/idna,6,idna@3.22,8.7,2026-12-28T04:33:29Z,aiohttp@3.14.5 fastapi@0.168.0 httpx@0.29.0 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
+macos,github.com/matplotlib/cycler,2,cycler@0.12.1,4.6,2026-11-09,matplotlib@3.11.2 seaborn@0.13.2
+macos,github.com/nucleic/kiwi,2,kiwisolver@1.5.1,5.6,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+macos,github.com/numpy/numpy,6,numpy@2.5.5,8.8,2026-12-28T05:02:58Z,matplotlib@3.11.2 opencv-python@5.1.0.95 pandas@3.1.2 scikit-learn@1.10.0 scipy@1.18.1 seaborn@0.13.2
+macos,github.com/pallets/click,3,click@8.5.1,7.3,2026-11-30,black@26.12.0 celery@5.7.0 flask@3.1.3
+macos,github.com/pallets/jinja,3,jinja2@3.1.6,5.9,2026-11-30,flask@3.1.3 sphinx-rtd-theme@3.1.0 torch@2.15.0
+macos,github.com/pallets/markupsafe,4,markupsafe@3.0.4,7.3,2026-11-30,flask@3.1.3 jinja2@3.1.6 sphinx-rtd-theme@3.1.0 torch@2.15.0
+macos,github.com/psf/requests,2,requests@2.34.2,7.7,2026-11-30,sphinx-rtd-theme@3.1.0 twine@7.0.0
+macos,github.com/pycqa/mccabe,2,mccabe@0.7.0,unknown,,flake8@7.5.0 pylint@4.2.0
+macos,github.com/pydantic/typing-inspection,2,typing-inspection@0.4.5,unknown,,fastapi@0.168.0 pydantic@2.14.4
+macos,github.com/pygments/pygments,5,pygments@2.21.0,5.2,2026-11-30,pytest-cov@7.1.0 pytest@9.2.0 rich@15.0.0 sphinx-rtd-theme@3.1.0 twine@7.0.0
+macos,github.com/pypa/distlib,2,distlib@0.4.5,unknown,,pre-commit@4.7.0 tox@4.68.3
+macos,github.com/pypa/packaging,11,packaging@26.4,8.8,2026-11-09,black@26.12.0 build@1.6.1 matplotlib@3.11.2 pre-commit@4.7.0 pytest-cov@7.1.0 pytest@9.2.0 seaborn@0.13.2 sphinx-rtd-theme@3.1.0 tox@4.68.3 twine@7.0.0 wheel@0.48.0
+macos,github.com/pypa/virtualenv,2,virtualenv@21.17.5,8.1,2026-12-22T07:35:38Z,pre-commit@4.7.0 tox@4.68.3
+macos,github.com/pyparsing/pyparsing,2,pyparsing@3.3.3,5.5,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+macos,github.com/pytest-dev/iniconfig,2,iniconfig@2.3.1,unknown,,pytest-cov@7.1.0 pytest@9.2.0
+macos,github.com/pytest-dev/pluggy,3,pluggy@1.7.0,7.4,2026-11-30,pytest-cov@7.1.0 pytest@9.2.0 tox@4.68.3
+macos,github.com/python-cffi/cffi,1,cffi@2.1.1,5,2026-11-23,cryptography@51.0.1
+macos,github.com/python-pillow/pillow,2,pillow@13.0.0,6.9,2026-11-30,matplotlib@3.11.2 seaborn@0.13.2
+macos,github.com/python/mypy_extensions,4,mypy-extensions@1.2.0,6.2,2026-11-23,black@26.12.0 isort@9.0.2 mypy@2.4.1 pylint@4.2.0
+macos,github.com/python/typing_extensions,8,typing-extensions@4.16.0,8.7,2026-11-23,beautifulsoup4@4.15.0 celery@5.7.0 fastapi@0.168.0 httpx@0.29.0 mypy@2.4.1 pydantic@2.14.4 sqlalchemy@2.1.10 torch@2.15.0
+macos,github.com/python/tzdata,4,tzdata@2026.6,6.9,2026-11-23,matplotlib@3.11.2 pandas@3.1.2 python-dateutil@4.0.0 seaborn@0.13.2
+macos,github.com/tartley/colorama,1,colorama@0.4.6,4.1,2026-11-30,tox@4.68.3
+macos,github.com/tox-dev/filelock,3,filelock@4.5.3,8.8,2026-12-23T09:15:55Z,pre-commit@4.7.0 torch@2.15.0 tox@4.68.3
+macos,github.com/tox-dev/platformdirs,4,platformdirs@4.14.10,8.4,2026-12-22T16:43:16Z,black@26.12.0 pre-commit@4.7.0 pylint@4.2.0 tox@4.68.3
+macos,github.com/tox-dev/python-discovery,2,python-discovery@1.9.12,8.2,2026-12-23T16:42:47Z,pre-commit@4.7.0 tox@4.68.3
+macos,github.com/urllib3/urllib3,4,urllib3@2.8.0,8.8,2026-12-27T05:27:13Z,boto3@1.44.23 requests@2.34.2 sphinx-rtd-theme@3.1.0 twine@7.0.0
