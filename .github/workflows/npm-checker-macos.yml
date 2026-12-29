@@ -1,0 +1,79 @@
+name: npm checker on macOS Intel
+on:
+  push:
+    branches: [research/bear-mentorship]
+    paths:
+      - '.github/workflows/npm-checker-macos.yml'
+      - 'research/npm-sbom-check/**'
+      - 'research/platform-scope/native/locks/gulp/**'
+
+permissions:
+  contents: read
+
+jobs:
+  gulp:
+    # Exercise the standalone PR example separately from the arm64 study.
+    if: github.repository == 'sidharth-shangonda/wg-bear'
+    runs-on: macos-26-intel
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13.5'
+          architecture: x64
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22.22.3'
+          architecture: x64
+          package-manager-cache: false
+      - name: Test the checker from the committed sources
+        working-directory: research/npm-sbom-check
+        run: |
+          test "$(uname -m)" = x86_64
+          test "$(node -p 'process.platform + "-" + process.arch')" = darwin-x64
+          test "$(npm --version)" = 10.9.8
+          git ls-tree HEAD -- check.py test_check.py
+          python3 -S -m unittest -v
+      - name: Compare the frozen Gulp lock with a clean installation
+        shell: bash
+        env:
+          SYFT_CHECK_FOR_APP_UPDATE: 'false'
+        run: |
+          set -euo pipefail
+          checker="$PWD/research/npm-sbom-check/check.py"
+          work=$(mktemp -d)
+          mkdir "$work/input"
+          cp research/platform-scope/native/locks/gulp/{package.json,package-lock.json} "$work/input/"
+          cd "$work"
+          curl -fsSL --retry 2 --max-time 90 -o syft.tar.gz https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_amd64.tar.gz
+          echo '2c9a9b71cc4437e3cf32a4f1ff05867cb4afc8a8f7fa93ee1dc4dcd6de632cc4  syft.tar.gz' | shasum -a 256 -c -
+          tar -xzf syft.tar.gz syft
+          cd input
+          echo '5f2975a9e405f482daf1f0670af7c1be17192b5c15290627621052a2cb9928c6  package-lock.json' | shasum -a 256 -c -
+          ../syft scan dir:. -q -o cyclonedx-json@1.6 > ../syft.json
+          npm ci --omit=dev --include=optional --include=peer --ignore-scripts --no-audit --no-fund
+          npm query '*' --json --ignore-scripts > ../query.json
+          npm sbom --sbom-format=cyclonedx --omit=dev --include=optional --include=peer --ignore-scripts > ../npm.json
+          cd ..
+          python3 "$checker" query.json npm.json --root node_modules/gulp --strict
+          # A raw scan must report the four specific differences, not an input error.
+          status=0
+          python3 "$checker" query.json syft.json --root node_modules/gulp > comparison.json || status=$?
+          test "$status" = 1
+          cat comparison.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path("comparison.json").read_bytes())
+          assert report["installed_edges"] == 190 and report["matched_edges"] == 188
+          assert not report["missing_components"]
+          assert report["missing_links"] == [
+              ["chokidar@3.6.0", "fsevents@2.3.3"], ["sver@1.8.4", "semver@6.3.2"]
+          ]
+          assert report["extra_links"] == [
+              ["chokidar@3.6.0", "glob-parent@6.0.2"], ["glob-stream@8.0.4", "glob-parent@5.1.2"]
+          ]
+          PY

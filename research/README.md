@@ -5,7 +5,7 @@
 [Shared dependencies across 53 PyPI projects](platform-scope/shared/) ·
 [Native npm comparisons](platform-scope/native/) ·
 [GUAC validation](platform-scope/) ·
-[OpenSSF draft #127](https://github.com/ossf/wg-bear/pull/127)
+[OpenSSF PR #127](https://github.com/ossf/wg-bear/pull/127)
 
 ## Two examples reviewers can check
 

@@ -4,7 +4,7 @@
 
 **[New analysis of shared dependencies](shared/README.md)** ·
 **[Native npm results](native/README.md)** ·
-**[OpenSSF draft #127](https://github.com/ossf/wg-bear/pull/127)**
+**[OpenSSF PR #127](https://github.com/ossf/wg-bear/pull/127)**
 
 The target changes which low-scoring repository appears most often.
 Seven projects select Colorama on Windows. Only tox selects it on Linux and
