@@ -3,8 +3,14 @@
 **Independent study for BEAR · 53 PyPI projects · CPython 3.13.5 · updated 29 December 2026**
 
 **[New analysis of shared dependencies](shared/README.md)** ·
+**[Scorecard recheck](shared/RECHECK.md)** ·
 **[Native npm results](native/README.md)** ·
 **[OpenSSF PR #127](https://github.com/ossf/wg-bear/pull/127)**
+
+The [Scorecard recheck](shared/RECHECK.md) recovered one missing score.
+With that result included, 14 of 53 projects on Windows and eight on each
+other platform use a shared repository scoring below 5.
+The original analysis below keeps the initial data for comparison.
 
 The target changes which low-scoring repository appears most often.
 Seven projects select Colorama on Windows. Only tox selects it on Linux and

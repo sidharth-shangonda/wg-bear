@@ -3,6 +3,7 @@
 **Independent research by Sidharth Shangonda · 29 December 2026**
 
 [Shared dependencies across 53 PyPI projects](platform-scope/shared/) ·
+[Scorecard recheck](platform-scope/shared/RECHECK.md) ·
 [Native npm comparisons](platform-scope/native/) ·
 [GUAC validation](platform-scope/) ·
 [OpenSSF PR #127](https://github.com/ossf/wg-bear/pull/127)

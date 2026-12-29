@@ -2,6 +2,10 @@
 
 **BEAR question 3 · 53 PyPI projects · 29 December 2026**
 
+**[Scorecard recheck](RECHECK.md)** · Two fresh requests recovered a score of
+4.5 for mccabe. Including that result gives 14 projects on Windows and eight
+each on Linux and macOS. The table below preserves the original snapshot.
+
 Seven of the 53 projects select Colorama 0.4.6 on Windows. On Linux and macOS,
 only tox selects it. This changes both the highest-ranked shared dependency
 and the number of projects that depend on a shared, low-scoring repository.
